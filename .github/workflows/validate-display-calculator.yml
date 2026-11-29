@@ -1,4 +1,4 @@
-name: Validate public display calculator against 123 assets
+name: Validate public portfolio arithmetic and publication
 
 on:
   push:
@@ -29,6 +29,12 @@ jobs:
         run: node tools/validate_full_portfolio_offer.cjs
       - name: Validate full public buyer showroom including strategic acquisition economics
         run: node tools/validate_buyer_showroom.cjs
+      - name: Validate committed price bridge and public files
+        run: |
+          python -m pip install --disable-pip-version-check pypdf
+          python tools/validate_portfolio_source_refresh.py
+          python tools/validate_publication.py
+          python tools/validate_disclosure.py
       - name: Verify page generator syntax and portfolio documentation
         run: |
           python -c "import ast,pathlib; ast.parse(pathlib.Path('tools/build_pages.py').read_text(encoding='utf-8'))"

@@ -3,7 +3,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlparse,unquote
-import json,re
+import json,re,subprocess
 
 ROOT=Path(__file__).resolve().parents[1]
 FIELDS={'ref','slug','title','referenceName','categoryId','buyerGroupIds','summary','overview','potentialBuyers','capabilities','outputTypes','maturity','maturityNote','availability','askingReferenceEUR','materialBoundaries','offeredScope','excludedScope','profileUrl','displayUrl','factsheetUrl','briefUrl'}
@@ -17,7 +17,7 @@ def validate():
  data=json.loads((ROOT/'assets/buyer-catalogue.json').read_text());assert set(data)=={'schema','brand','currency','categories','buyerGroups','projects'}
  for c in data['categories']:assert set(c)=={'id','title','description'}
  for g in data['buyerGroups']:assert set(g)=={'id','title'}
- assert len(data['projects'])==len({x['ref'] for x in data['projects']})==len({x['referenceName'].casefold() for x in data['projects']})==128
+ assert len(data['projects'])==len({x['ref'] for x in data['projects']})==len({x['referenceName'].casefold() for x in data['projects']})==127
  for a in data['projects']:
   assert set(a)==FIELDS,a['ref'];assert len(a['potentialBuyers'])>=3 and len(a['capabilities'])>=3 and a['outputTypes'];assert a['askingReferenceEUR']>0
   for key in ['profileUrl','displayUrl','factsheetUrl','briefUrl']:
@@ -29,6 +29,7 @@ def validate():
  assert {f.name for f in ROOT.glob('.github/workflows/*')}=={'validate-display-calculator.yml'}
  assert json.loads((ROOT/'displays/assets/buyer-catalogue.json').read_text())==data
  provenance=set(re.findall(r'\b[a-f0-9]{40}\b',(ROOT/'assets/portfolio-reassessment-20261107.json').read_text()))
+ provenance.update(re.findall(r'\b[a-f0-9]{40}\b',subprocess.check_output(['git','show','fa14fdaef1e2719dedd58576135b0ff101464aae:assets/portfolio-reassessment-20261107.json'],cwd=ROOT,text=True)))
  pages=links=0
  for p in ROOT.rglob('*.html'):
   if '.git' in p.parts:continue
@@ -46,5 +47,5 @@ def validate():
   assert set(a)=={'ref','legacySlug','slug'}
   for folder in [ROOT/'projects',ROOT/'displays/products']:
    s=(folder/a['legacySlug']/'index.html').read_text();assert 'noindex,follow' in s and a['slug'] in s
- return dict(result='PASS',approvedPublicProjectRecords=128,perProjectSpecificBuyerProfiles=128,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=13,privateAssetPortfolioEntries=128,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
+ return dict(result='PASS',approvedPublicProjectRecords=127,perProjectSpecificBuyerProfiles=127,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=13,privateAssetPortfolioEntries=127,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
 if __name__=='__main__':print(json.dumps(validate(),indent=2))

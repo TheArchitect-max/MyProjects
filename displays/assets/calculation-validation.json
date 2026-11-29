@@ -1,6 +1,6 @@
 {
   "schema": "pricing-calculation-check-1",
-  "basisDate": "2026-11-19",
+  "basisDate": "2026-11-29",
   "status": "PASS",
   "scope": "Arithmetic consistency of disclosed seller inputs, model outputs, cost budgets, currency conversion and totals. This is not independent validation of assumed effort, market value, product performance, ownership or transfer readiness.",
   "displayCurrency": {
@@ -12,102 +12,102 @@
     "rounding": "ECB 18 November 2026 EUR/USD 1.0968; half-up to whole USD. EUR is authoritative. Portfolio conversion rounds the aggregate; USD is not a valuation."
   },
   "summary": {
-    "projects": 128,
-    "modelOutputs": 512,
-    "usdConversions": 1024,
-    "costBudgets": 179,
-    "conditionalReferences": 57,
+    "projects": 127,
+    "modelOutputs": 508,
+    "usdConversions": 1016,
+    "costBudgets": 183,
+    "conditionalReferences": 56,
     "portfolioTotals": 8
   },
   "totals": [
     {
       "key": "sellerAskEUR",
-      "sumEUR": 25866000,
-      "publishedEUR": 25866000,
-      "convertedUSD": 28369829,
-      "publishedUSD": 28369829,
-      "sumRoundedProjectUSD": 28369832,
+      "sumEUR": 25959000,
+      "publishedEUR": 25959000,
+      "convertedUSD": 28471831,
+      "publishedUSD": 28471831,
+      "sumRoundedProjectUSD": 28471834,
       "usdRoundingDifference": -3,
       "match": true
     },
     {
       "key": "negotiationLowEUR",
-      "sumEUR": 20666100,
-      "publishedEUR": 20666100,
-      "convertedUSD": 22666578,
-      "publishedUSD": 22666578,
-      "sumRoundedProjectUSD": 22666582,
+      "sumEUR": 20740500,
+      "publishedEUR": 20740500,
+      "convertedUSD": 22748180,
+      "publishedUSD": 22748180,
+      "sumRoundedProjectUSD": 22748184,
       "usdRoundingDifference": -4,
       "match": true
     },
     {
       "key": "negotiationHighEUR",
-      "sumEUR": 32385500,
-      "publishedEUR": 32385500,
-      "convertedUSD": 35520416,
-      "publishedUSD": 35520416,
-      "sumRoundedProjectUSD": 35520431,
+      "sumEUR": 32501750,
+      "publishedEUR": 32501750,
+      "convertedUSD": 35647919,
+      "publishedUSD": 35647919,
+      "sumRoundedProjectUSD": 35647934,
       "usdRoundingDifference": -15,
       "match": true
     },
     {
       "key": "replacementCostEUR",
-      "sumEUR": 108811500,
-      "publishedEUR": 108811500,
-      "convertedUSD": 119344453,
-      "publishedUSD": 119344453,
-      "sumRoundedProjectUSD": 119344456,
+      "sumEUR": 109127500,
+      "publishedEUR": 109127500,
+      "convertedUSD": 119691042,
+      "publishedUSD": 119691042,
+      "sumRoundedProjectUSD": 119691045,
       "usdRoundingDifference": -3,
       "match": true
     },
     {
       "key": "marketComparableProxyEUR",
-      "sumEUR": 122665181,
-      "publishedEUR": 122665181,
-      "convertedUSD": 134539171,
-      "publishedUSD": 134539171,
-      "sumRoundedProjectUSD": 134539174,
+      "sumEUR": 123026294,
+      "publishedEUR": 123026294,
+      "convertedUSD": 134935239,
+      "publishedUSD": 134935239,
+      "sumRoundedProjectUSD": 134935242,
       "usdRoundingDifference": -3,
       "match": true
     },
     {
       "key": "incomeLicensingProxyEUR",
-      "sumEUR": 143845215,
-      "publishedEUR": 143845215,
-      "convertedUSD": 157769432,
-      "publishedUSD": 157769432,
-      "sumRoundedProjectUSD": 157769431,
-      "usdRoundingDifference": 1,
+      "sumEUR": 144284578,
+      "publishedEUR": 144284578,
+      "convertedUSD": 158251325,
+      "publishedUSD": 158251325,
+      "sumRoundedProjectUSD": 158251325,
+      "usdRoundingDifference": 0,
       "match": true
     },
     {
       "key": "probabilityAdjustedStrategicValueEUR",
-      "sumEUR": 133772868,
-      "publishedEUR": 133772868,
-      "convertedUSD": 146722082,
-      "publishedUSD": 146722082,
-      "sumRoundedProjectUSD": 146722081,
-      "usdRoundingDifference": 1,
+      "sumEUR": 134120776,
+      "publishedEUR": 134120776,
+      "convertedUSD": 147103667,
+      "publishedUSD": 147103667,
+      "sumRoundedProjectUSD": 147103667,
+      "usdRoundingDifference": 0,
       "match": true
     },
     {
       "key": "triangulatedEconomicReferenceEUR",
-      "sumEUR": 127325462,
-      "publishedEUR": 127325462,
-      "convertedUSD": 139650567,
-      "publishedUSD": 139650567,
-      "sumRoundedProjectUSD": 139650563,
-      "usdRoundingDifference": 4,
+      "sumEUR": 127686326,
+      "publishedEUR": 127686326,
+      "convertedUSD": 140046362,
+      "publishedUSD": 140046362,
+      "sumRoundedProjectUSD": 140046359,
+      "usdRoundingDifference": 3,
       "match": true
     }
   ],
   "fullPortfolioOffer": {
-    "projectCount": 128,
+    "projectCount": 127,
     "discountPercent": 10,
     "payablePercent": 90,
-    "individualAskingTotalEUR": 25866000,
-    "savingEUR": 2586600,
-    "packageAskingEUR": 23279400
+    "individualAskingTotalEUR": 25959000,
+    "savingEUR": 2595900,
+    "packageAskingEUR": 23363100
   },
   "projects": [
     {
@@ -2469,88 +2469,88 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 1258100,
-          "recomputedEUR": 1258100,
-          "formula": "round(1094000 × 1.15 × 1 × 1) = 1258100",
+          "publishedEUR": 1297775,
+          "recomputedEUR": 1297775,
+          "formula": "round(1128500 × 1.15 × 1 × 1) = 1297775",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 1550745,
-          "recomputedEUR": 1550745,
-          "formula": "round(1094000 × 1.35 × 1 × 1.05) = 1550745",
+          "publishedEUR": 1599649,
+          "recomputedEUR": 1599649,
+          "formula": "round(1128500 × 1.35 × 1 × 1.05) = 1599649",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 1269343,
-          "recomputedEUR": 1269343,
-          "formula": "round(1094000 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1) = 1269343",
+          "publishedEUR": 1309372,
+          "recomputedEUR": 1309372,
+          "formula": "round(1128500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1) = 1309372",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 1279539,
-          "recomputedEUR": 1279539,
-          "formula": "round(1094000 × 0.25 + 1258100 × 0.2 + 1550745 × 0.2 + 1269343 × 0.35) = 1279539",
+          "publishedEUR": 1319890,
+          "recomputedEUR": 1319890,
+          "formula": "round(1128500 × 0.25 + 1297775 × 0.2 + 1599649 × 0.2 + 1309372 × 0.35) = 1319890",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 328500,
-          "publishedUSD": 360299,
-          "convertedUSD": 360299,
+          "eur": 338500,
+          "publishedUSD": 371267,
+          "convertedUSD": 371267,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 262800,
-          "publishedUSD": 288239,
-          "convertedUSD": 288239,
+          "eur": 270800,
+          "publishedUSD": 297013,
+          "convertedUSD": 297013,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 410625,
-          "publishedUSD": 450374,
-          "convertedUSD": 450374,
+          "eur": 423125,
+          "publishedUSD": 464084,
+          "convertedUSD": 464084,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 1094000,
-          "publishedUSD": 1199899,
-          "convertedUSD": 1199899,
+          "eur": 1128500,
+          "publishedUSD": 1237739,
+          "convertedUSD": 1237739,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 1258100,
-          "publishedUSD": 1379884,
-          "convertedUSD": 1379884,
+          "eur": 1297775,
+          "publishedUSD": 1423400,
+          "convertedUSD": 1423400,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 1550745,
-          "publishedUSD": 1700857,
-          "convertedUSD": 1700857,
+          "eur": 1599649,
+          "publishedUSD": 1754495,
+          "convertedUSD": 1754495,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 1269343,
-          "publishedUSD": 1392215,
-          "convertedUSD": 1392215,
+          "eur": 1309372,
+          "publishedUSD": 1436119,
+          "convertedUSD": 1436119,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 1279539,
-          "publishedUSD": 1403398,
-          "convertedUSD": 1403398,
+          "eur": 1319890,
+          "publishedUSD": 1447655,
+          "convertedUSD": 1447655,
           "match": true
         }
       ],
@@ -2593,6 +2593,21 @@
           "allowance": 0.15,
           "recomputedWithAllowanceEUR": 10377.6,
           "publishedWithAllowanceEUR": 10377.6,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        },
+        {
+          "budgetIndex": 3,
+          "method": "320 hours × EUR 94/hour",
+          "recomputedDirectEUR": 30080,
+          "publishedDirectEUR": 30080,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 34592,
+          "publishedWithAllowanceEUR": 34592,
           "directMatch": true,
           "allowanceMatch": true,
           "workPackagesMatch": true,
@@ -6155,92 +6170,108 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 654500,
-          "recomputedEUR": 654500,
-          "formula": "round(850000 × 0.7 × 1 × 1.1) = 654500",
+          "publishedEUR": 707630,
+          "recomputedEUR": 707630,
+          "formula": "round(919000 × 0.7 × 1 × 1.1) = 707630",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 433500,
-          "recomputedEUR": 433500,
-          "formula": "round(850000 × 0.6 × 1 × 0.85) = 433500",
+          "publishedEUR": 468690,
+          "recomputedEUR": 468690,
+          "formula": "round(919000 × 0.6 × 1 × 0.85) = 468690",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 224144,
-          "recomputedEUR": 224144,
-          "formula": "round(850000 × 1.25 × 0.95 × 0.25 × 0.85 × 0.95 × 1.1) = 224144",
+          "publishedEUR": 242340,
+          "recomputedEUR": 242340,
+          "formula": "round(919000 × 1.25 × 0.95 × 0.25 × 0.85 × 0.95 × 1.1) = 242340",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 508550,
-          "recomputedEUR": 508550,
-          "formula": "round(850000 × 0.25 + 654500 × 0.2 + 433500 × 0.2 + 224144 × 0.35) = 508550",
+          "publishedEUR": 549833,
+          "recomputedEUR": 549833,
+          "formula": "round(919000 × 0.25 + 707630 × 0.2 + 468690 × 0.2 + 242340 × 0.35) = 549833",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 160000,
-          "publishedUSD": 175488,
-          "convertedUSD": 175488,
+          "eur": 180500,
+          "publishedUSD": 197972,
+          "convertedUSD": 197972,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 130000,
-          "publishedUSD": 142584,
-          "convertedUSD": 142584,
+          "eur": 146400,
+          "publishedUSD": 160572,
+          "convertedUSD": 160572,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 200000,
-          "publishedUSD": 219360,
-          "convertedUSD": 219360,
+          "eur": 225625,
+          "publishedUSD": 247466,
+          "convertedUSD": 247466,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 850000,
-          "publishedUSD": 932280,
-          "convertedUSD": 932280,
+          "eur": 919000,
+          "publishedUSD": 1007959,
+          "convertedUSD": 1007959,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 654500,
-          "publishedUSD": 717856,
-          "convertedUSD": 717856,
+          "eur": 707630,
+          "publishedUSD": 776129,
+          "convertedUSD": 776129,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 433500,
-          "publishedUSD": 475463,
-          "convertedUSD": 475463,
+          "eur": 468690,
+          "publishedUSD": 514059,
+          "convertedUSD": 514059,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 224144,
-          "publishedUSD": 245841,
-          "convertedUSD": 245841,
+          "eur": 242340,
+          "publishedUSD": 265799,
+          "convertedUSD": 265799,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 508550,
-          "publishedUSD": 557778,
-          "convertedUSD": 557778,
+          "eur": 549833,
+          "publishedUSD": 603057,
+          "convertedUSD": 603057,
           "match": true
         }
       ],
-      "budgetChecks": [],
+      "budgetChecks": [
+        {
+          "budgetIndex": 0,
+          "method": "640 hours × EUR 94/hour",
+          "recomputedDirectEUR": 60160,
+          "publishedDirectEUR": 60160,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 69184,
+          "publishedWithAllowanceEUR": 69184,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        }
+      ],
       "futureCheck": {
         "applicable": false
       }
@@ -6380,92 +6411,108 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 2173500,
-          "recomputedEUR": 2173500,
-          "formula": "round(1800000 × 1.15 × 1 × 1.05) = 2173500",
+          "publishedEUR": 2269496,
+          "recomputedEUR": 2269496,
+          "formula": "round(1879500 × 1.15 × 1 × 1.05) = 2269496",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 2673000,
-          "recomputedEUR": 2673000,
-          "formula": "round(1800000 × 1.35 × 1 × 1.1) = 2673000",
+          "publishedEUR": 2791058,
+          "recomputedEUR": 2791058,
+          "formula": "round(1879500 × 1.35 × 1 × 1.1) = 2791058",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 2192923,
-          "recomputedEUR": 2192923,
-          "formula": "round(1800000 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1.05) = 2192923",
+          "publishedEUR": 2289777,
+          "recomputedEUR": 2289777,
+          "formula": "round(1879500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1.05) = 2289777",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 2186823,
-          "recomputedEUR": 2186823,
-          "formula": "round(1800000 × 0.25 + 2173500 × 0.2 + 2673000 × 0.2 + 2192923 × 0.35) = 2186823",
+          "publishedEUR": 2283408,
+          "recomputedEUR": 2283408,
+          "formula": "round(1879500 × 0.25 + 2269496 × 0.2 + 2791058 × 0.2 + 2289777 × 0.35) = 2283408",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 425000,
-          "publishedUSD": 466140,
-          "convertedUSD": 466140,
+          "eur": 448500,
+          "publishedUSD": 491915,
+          "convertedUSD": 491915,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 340000,
-          "publishedUSD": 372912,
-          "convertedUSD": 372912,
+          "eur": 358800,
+          "publishedUSD": 393532,
+          "convertedUSD": 393532,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 535000,
-          "publishedUSD": 586788,
-          "convertedUSD": 586788,
+          "eur": 564375,
+          "publishedUSD": 619007,
+          "convertedUSD": 619007,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 1800000,
-          "publishedUSD": 1974240,
-          "convertedUSD": 1974240,
+          "eur": 1879500,
+          "publishedUSD": 2061436,
+          "convertedUSD": 2061436,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 2173500,
-          "publishedUSD": 2383895,
-          "convertedUSD": 2383895,
+          "eur": 2269496,
+          "publishedUSD": 2489183,
+          "convertedUSD": 2489183,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 2673000,
-          "publishedUSD": 2931746,
-          "convertedUSD": 2931746,
+          "eur": 2791058,
+          "publishedUSD": 3061232,
+          "convertedUSD": 3061232,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 2192923,
-          "publishedUSD": 2405198,
-          "convertedUSD": 2405198,
+          "eur": 2289777,
+          "publishedUSD": 2511427,
+          "convertedUSD": 2511427,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 2186823,
-          "publishedUSD": 2398507,
-          "convertedUSD": 2398507,
+          "eur": 2283408,
+          "publishedUSD": 2504442,
+          "convertedUSD": 2504442,
           "match": true
         }
       ],
-      "budgetChecks": [],
+      "budgetChecks": [
+        {
+          "budgetIndex": 0,
+          "method": "736 hours × EUR 94/hour",
+          "recomputedDirectEUR": 69184,
+          "publishedDirectEUR": 69184,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 79561.6,
+          "publishedWithAllowanceEUR": 79561.6,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        }
+      ],
       "futureCheck": {
         "applicable": false
       }
@@ -8860,88 +8907,88 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 3383616,
-          "recomputedEUR": 3383616,
-          "formula": "round(3461500 × 1.15 × 1 × 0.85) = 3383616",
+          "publishedEUR": 3393391,
+          "recomputedEUR": 3393391,
+          "formula": "round(3471500 × 1.15 × 1 × 0.85) = 3393391",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 3972071,
-          "recomputedEUR": 3972071,
-          "formula": "round(3461500 × 1.35 × 1 × 0.85) = 3972071",
+          "publishedEUR": 3983546,
+          "recomputedEUR": 3983546,
+          "formula": "round(3471500 × 1.35 × 1 × 0.85) = 3983546",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 3413853,
-          "recomputedEUR": 3413853,
-          "formula": "round(3461500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 0.85) = 3413853",
+          "publishedEUR": 3423715,
+          "recomputedEUR": 3423715,
+          "formula": "round(3471500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 0.85) = 3423715",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 3531361,
-          "recomputedEUR": 3531361,
-          "formula": "round(3461500 × 0.25 + 3383616 × 0.2 + 3972071 × 0.2 + 3413853 × 0.35) = 3531361",
+          "publishedEUR": 3541563,
+          "recomputedEUR": 3541563,
+          "formula": "round(3471500 × 0.25 + 3393391 × 0.2 + 3983546 × 0.2 + 3423715 × 0.35) = 3541563",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 971000,
-          "publishedUSD": 1064993,
-          "convertedUSD": 1064993,
+          "eur": 974000,
+          "publishedUSD": 1068283,
+          "convertedUSD": 1068283,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 776800,
-          "publishedUSD": 851994,
-          "convertedUSD": 851994,
+          "eur": 779200,
+          "publishedUSD": 854627,
+          "convertedUSD": 854627,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 1213750,
-          "publishedUSD": 1331241,
-          "convertedUSD": 1331241,
+          "eur": 1217500,
+          "publishedUSD": 1335354,
+          "convertedUSD": 1335354,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 3461500,
-          "publishedUSD": 3796573,
-          "convertedUSD": 3796573,
+          "eur": 3471500,
+          "publishedUSD": 3807541,
+          "convertedUSD": 3807541,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 3383616,
-          "publishedUSD": 3711150,
-          "convertedUSD": 3711150,
+          "eur": 3393391,
+          "publishedUSD": 3721871,
+          "convertedUSD": 3721871,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 3972071,
-          "publishedUSD": 4356567,
-          "convertedUSD": 4356567,
+          "eur": 3983546,
+          "publishedUSD": 4369153,
+          "convertedUSD": 4369153,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 3413853,
-          "publishedUSD": 3744314,
-          "convertedUSD": 3744314,
+          "eur": 3423715,
+          "publishedUSD": 3755131,
+          "convertedUSD": 3755131,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 3531361,
-          "publishedUSD": 3873197,
-          "convertedUSD": 3873197,
+          "eur": 3541563,
+          "publishedUSD": 3884386,
+          "convertedUSD": 3884386,
           "match": true
         }
       ],
@@ -9044,6 +9091,21 @@
           "allowance": 0.15,
           "recomputedWithAllowanceEUR": 19458,
           "publishedWithAllowanceEUR": 19458,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        },
+        {
+          "budgetIndex": 7,
+          "method": "96 hours × EUR 94/hour",
+          "recomputedDirectEUR": 9024,
+          "publishedDirectEUR": 9024,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 10377.6,
+          "publishedWithAllowanceEUR": 10377.6,
           "directMatch": true,
           "allowanceMatch": true,
           "workPackagesMatch": true,
@@ -10877,88 +10939,88 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 968875,
-          "recomputedEUR": 968875,
-          "formula": "round(842500 × 1.15 × 1 × 1) = 968875",
+          "publishedEUR": 1168400,
+          "recomputedEUR": 1168400,
+          "formula": "round(1016000 × 1.15 × 1 × 1) = 1168400",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 1251113,
-          "recomputedEUR": 1251113,
-          "formula": "round(842500 × 1.35 × 1 × 1.1) = 1251113",
+          "publishedEUR": 1508760,
+          "recomputedEUR": 1508760,
+          "formula": "round(1016000 × 1.35 × 1 × 1.1) = 1508760",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 977533,
-          "recomputedEUR": 977533,
-          "formula": "round(842500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1) = 977533",
+          "publishedEUR": 1178841,
+          "recomputedEUR": 1178841,
+          "formula": "round(1016000 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 1) = 1178841",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 996759,
-          "recomputedEUR": 996759,
-          "formula": "round(842500 × 0.25 + 968875 × 0.2 + 1251113 × 0.2 + 977533 × 0.35) = 996759",
+          "publishedEUR": 1202026,
+          "recomputedEUR": 1202026,
+          "formula": "round(1016000 × 0.25 + 1168400 × 0.2 + 1508760 × 0.2 + 1178841 × 0.35) = 1202026",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 192500,
-          "publishedUSD": 211134,
-          "convertedUSD": 211134,
+          "eur": 244000,
+          "publishedUSD": 267619,
+          "convertedUSD": 267619,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 154000,
-          "publishedUSD": 168907,
-          "convertedUSD": 168907,
+          "eur": 195200,
+          "publishedUSD": 214095,
+          "convertedUSD": 214095,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 240625,
-          "publishedUSD": 263918,
-          "convertedUSD": 263918,
+          "eur": 305000,
+          "publishedUSD": 334524,
+          "convertedUSD": 334524,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 842500,
-          "publishedUSD": 924054,
-          "convertedUSD": 924054,
+          "eur": 1016000,
+          "publishedUSD": 1114349,
+          "convertedUSD": 1114349,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 968875,
-          "publishedUSD": 1062662,
-          "convertedUSD": 1062662,
+          "eur": 1168400,
+          "publishedUSD": 1281501,
+          "convertedUSD": 1281501,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 1251113,
-          "publishedUSD": 1372221,
-          "convertedUSD": 1372221,
+          "eur": 1508760,
+          "publishedUSD": 1654808,
+          "convertedUSD": 1654808,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 977533,
-          "publishedUSD": 1072158,
-          "convertedUSD": 1072158,
+          "eur": 1178841,
+          "publishedUSD": 1292953,
+          "convertedUSD": 1292953,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 996759,
-          "publishedUSD": 1093245,
-          "convertedUSD": 1093245,
+          "eur": 1202026,
+          "publishedUSD": 1318382,
+          "convertedUSD": 1318382,
           "match": true
         }
       ],
@@ -11007,6 +11069,36 @@
           "adoptedIncrementMatch": true,
           "resultingAnchorMatch": true,
           "match": true
+        },
+        {
+          "budgetIndex": 3,
+          "method": "392 hours × EUR 94/hour",
+          "recomputedDirectEUR": 36848,
+          "publishedDirectEUR": 36848,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 42375.2,
+          "publishedWithAllowanceEUR": 42375.2,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        },
+        {
+          "budgetIndex": 4,
+          "method": "1220 hours × EUR 94/hour",
+          "recomputedDirectEUR": 114680,
+          "publishedDirectEUR": 114680,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 131882,
+          "publishedWithAllowanceEUR": 131882,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
         }
       ],
       "futureCheck": {
@@ -11020,88 +11112,88 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 67320,
-          "recomputedEUR": 67320,
-          "formula": "round(80000 × 0.9 × 0.85 × 1.1) = 67320",
+          "publishedEUR": 85412,
+          "recomputedEUR": 85412,
+          "formula": "round(101500 × 0.9 × 0.85 × 1.1) = 85412",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 62100,
-          "recomputedEUR": 62100,
-          "formula": "round(80000 × 0.9 × 0.75 × 1.15) = 62100",
+          "publishedEUR": 78789,
+          "recomputedEUR": 78789,
+          "formula": "round(101500 × 0.9 × 0.75 × 1.15) = 78789",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 33380,
-          "recomputedEUR": 33380,
-          "formula": "round(80000 × 1.75 × 0.75 × 0.4 × 0.85 × 0.85 × 1.1) = 33380",
+          "publishedEUR": 42350,
+          "recomputedEUR": 42350,
+          "formula": "round(101500 × 1.75 × 0.75 × 0.4 × 0.85 × 0.85 × 1.1) = 42350",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 57567,
-          "recomputedEUR": 57567,
-          "formula": "round(80000 × 0.25 + 67320 × 0.2 + 62100 × 0.2 + 33380 × 0.35) = 57567",
+          "publishedEUR": 73038,
+          "recomputedEUR": 73038,
+          "formula": "round(101500 × 0.25 + 85412 × 0.2 + 78789 × 0.2 + 42350 × 0.35) = 73038",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 24000,
-          "publishedUSD": 26323,
-          "convertedUSD": 26323,
-          "match": true
-        },
-        {
-          "key": "negotiationLowEUR",
-          "eur": 19200,
-          "publishedUSD": 21059,
-          "convertedUSD": 21059,
-          "match": true
-        },
-        {
-          "key": "negotiationHighEUR",
           "eur": 30000,
           "publishedUSD": 32904,
           "convertedUSD": 32904,
           "match": true
         },
         {
+          "key": "negotiationLowEUR",
+          "eur": 24000,
+          "publishedUSD": 26323,
+          "convertedUSD": 26323,
+          "match": true
+        },
+        {
+          "key": "negotiationHighEUR",
+          "eur": 37500,
+          "publishedUSD": 41130,
+          "convertedUSD": 41130,
+          "match": true
+        },
+        {
           "key": "replacementCostEUR",
-          "eur": 80000,
-          "publishedUSD": 87744,
-          "convertedUSD": 87744,
+          "eur": 101500,
+          "publishedUSD": 111325,
+          "convertedUSD": 111325,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 67320,
-          "publishedUSD": 73837,
-          "convertedUSD": 73837,
+          "eur": 85412,
+          "publishedUSD": 93680,
+          "convertedUSD": 93680,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 62100,
-          "publishedUSD": 68111,
-          "convertedUSD": 68111,
+          "eur": 78789,
+          "publishedUSD": 86416,
+          "convertedUSD": 86416,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 33380,
-          "publishedUSD": 36611,
-          "convertedUSD": 36611,
+          "eur": 42350,
+          "publishedUSD": 46449,
+          "convertedUSD": 46449,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 57567,
-          "publishedUSD": 63139,
-          "convertedUSD": 63139,
+          "eur": 73038,
+          "publishedUSD": 80108,
+          "convertedUSD": 80108,
           "match": true
         }
       ],
@@ -11159,6 +11251,21 @@
           "allowance": 0.15,
           "recomputedWithAllowanceEUR": 10377.6,
           "publishedWithAllowanceEUR": 10377.6,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        },
+        {
+          "budgetIndex": 4,
+          "method": "200 hours × EUR 94/hour",
+          "recomputedDirectEUR": 18800,
+          "publishedDirectEUR": 18800,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 21620,
+          "publishedWithAllowanceEUR": 21620,
           "directMatch": true,
           "allowanceMatch": true,
           "workPackagesMatch": true,
@@ -15382,159 +15489,12 @@
         "deltaEUR": 0,
         "match": true
       }
-    },
-    {
-      "ref": "TA-IP-128",
-      "status": "PASS",
-      "rangeMatches": true,
-      "modelChecks": [
-        {
-          "key": "marketComparableProxyEUR",
-          "publishedEUR": 55080,
-          "recomputedEUR": 55080,
-          "formula": "round(72000 × 0.9 × 0.85 × 1) = 55080",
-          "match": true
-        },
-        {
-          "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 48600,
-          "recomputedEUR": 48600,
-          "formula": "round(72000 × 0.9 × 0.75 × 1) = 48600",
-          "match": true
-        },
-        {
-          "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 27311,
-          "recomputedEUR": 27311,
-          "formula": "round(72000 × 1.75 × 0.75 × 0.4 × 0.85 × 0.85 × 1) = 27311",
-          "match": true
-        },
-        {
-          "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 48295,
-          "recomputedEUR": 48295,
-          "formula": "round(72000 × 0.25 + 55080 × 0.2 + 48600 × 0.2 + 27311 × 0.35) = 48295",
-          "match": true
-        }
-      ],
-      "usdChecks": [
-        {
-          "key": "sellerAskEUR",
-          "eur": 21500,
-          "publishedUSD": 23581,
-          "convertedUSD": 23581,
-          "match": true
-        },
-        {
-          "key": "negotiationLowEUR",
-          "eur": 17200,
-          "publishedUSD": 18865,
-          "convertedUSD": 18865,
-          "match": true
-        },
-        {
-          "key": "negotiationHighEUR",
-          "eur": 26875,
-          "publishedUSD": 29477,
-          "convertedUSD": 29477,
-          "match": true
-        },
-        {
-          "key": "replacementCostEUR",
-          "eur": 72000,
-          "publishedUSD": 78970,
-          "convertedUSD": 78970,
-          "match": true
-        },
-        {
-          "key": "marketComparableProxyEUR",
-          "eur": 55080,
-          "publishedUSD": 60412,
-          "convertedUSD": 60412,
-          "match": true
-        },
-        {
-          "key": "incomeLicensingProxyEUR",
-          "eur": 48600,
-          "publishedUSD": 53304,
-          "convertedUSD": 53304,
-          "match": true
-        },
-        {
-          "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 27311,
-          "publishedUSD": 29955,
-          "convertedUSD": 29955,
-          "match": true
-        },
-        {
-          "key": "triangulatedEconomicReferenceEUR",
-          "eur": 48295,
-          "publishedUSD": 52970,
-          "convertedUSD": 52970,
-          "match": true
-        }
-      ],
-      "budgetChecks": [
-        {
-          "budgetIndex": 0,
-          "method": "360 hours × EUR 94/hour",
-          "recomputedDirectEUR": 33840,
-          "publishedDirectEUR": 33840,
-          "allowance": 0.15,
-          "recomputedWithAllowanceEUR": 38916,
-          "publishedWithAllowanceEUR": 38916,
-          "directMatch": true,
-          "allowanceMatch": true,
-          "workPackagesMatch": true,
-          "adoptedIncrementMatch": true,
-          "resultingAnchorMatch": true,
-          "match": true
-        },
-        {
-          "budgetIndex": 1,
-          "method": "96 hours × EUR 94/hour",
-          "recomputedDirectEUR": 9024,
-          "publishedDirectEUR": 9024,
-          "allowance": 0.15,
-          "recomputedWithAllowanceEUR": 10377.6,
-          "publishedWithAllowanceEUR": 10377.6,
-          "directMatch": true,
-          "allowanceMatch": true,
-          "workPackagesMatch": true,
-          "adoptedIncrementMatch": true,
-          "resultingAnchorMatch": true,
-          "match": true
-        },
-        {
-          "budgetIndex": 2,
-          "method": "220 hours × EUR 94/hour",
-          "recomputedDirectEUR": 20680,
-          "publishedDirectEUR": 20680,
-          "allowance": 0.15,
-          "recomputedWithAllowanceEUR": 23782,
-          "publishedWithAllowanceEUR": 23782,
-          "directMatch": true,
-          "allowanceMatch": true,
-          "workPackagesMatch": true,
-          "adoptedIncrementMatch": true,
-          "resultingAnchorMatch": true,
-          "match": true
-        }
-      ],
-      "futureCheck": {
-        "applicable": true,
-        "publishedEUR": 57452,
-        "recomputedEUR": 57452,
-        "deltaEUR": 9157,
-        "match": true
-      }
     }
   ],
   "publicFiles": {
     "pricingCatalogue": {
       "path": "assets/pricing-catalogue.json",
-      "sha256": "e24335a90d18fbae08ccce67150d50582673c123f7564b49718c2d76ebb5be3a"
+      "sha256": "49fd997f213f118ceda00c5a6b18aa2501315f02433e1543a03feea9f27e4aaa"
     },
     "calculationModule": {
       "path": "assets/pricing-math.js",

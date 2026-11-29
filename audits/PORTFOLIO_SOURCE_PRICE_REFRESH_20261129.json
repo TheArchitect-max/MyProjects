@@ -1,0 +1,428 @@
+{
+  "schema": "incremental-portfolio-source-review-1",
+  "basisDate": "2026-11-29",
+  "baselineCommitSha": "fa14fdaef1e2719dedd58576135b0ff101464aae",
+  "inventory": {
+    "accessibleRepositories": 134,
+    "previousListedAssets": 128,
+    "retainedAssets": 127,
+    "retiredAssets": 1,
+    "newAssetsAdded": 0,
+    "mainOrCandidateChanged": 12,
+    "unchangedSourceSituations": 115,
+    "repricedAssets": 6
+  },
+  "retired": {
+    "ref": "TA-IP-128",
+    "askingEUR": 21500,
+    "recreationEUR": 72000,
+    "reason": "Previous repository identity absent from complete accessible inventory; excluded from current offering."
+  },
+  "baselineAskingEUR": 25866000,
+  "baselineRecreationEUR": 108811500,
+  "additionAskingEUR": 114500,
+  "additionRecreationEUR": 388000,
+  "currentAskingEUR": 25959000,
+  "currentRecreationEUR": 109127500,
+  "offer": {
+    "projectCount": 127,
+    "discountPercent": 10,
+    "payablePercent": 90,
+    "individualAskingTotalEUR": 25959000,
+    "savingEUR": 2595900,
+    "packageAskingEUR": 23363100
+  },
+  "scope": "Existing assets only; no new repository, source code, future roadmap or external rights included. Candidate work distinguished from accepted release. Engineering-equivalent estimates, not actual hours.",
+  "changedProjects": [
+    {
+      "ref": "TA-IP-004",
+      "title": "Continuum State Integrity Platform",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Documentation and prepared CI configuration only; no new implementation allowance.",
+      "currentMainSha": "da6e1951fa4ffda0fb3b3b090670459810225cde",
+      "currentCandidateSha": "e2b7ede569b9c4d71b0859e108c43c5377abaf8b",
+      "openCandidateCount": 1,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    },
+    {
+      "ref": "TA-IP-018",
+      "title": "Verifiable Execution Control Platform",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Additional dependency-update PRs; no distinct first-party implementation allowance.",
+      "currentMainSha": "af6a8275e80f5e1736884e05bf67afa32b2ddf3c",
+      "currentCandidateSha": "50c257ba18a1b728833031a2ea1d3acf524cb6e2",
+      "openCandidateCount": 4,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    },
+    {
+      "ref": "TA-IP-021",
+      "title": "Songwriting Intelligence & Creative Production Platform",
+      "baselineMainSha": "2883d4c731d44eab92ce8f257bd665e0f9459498",
+      "baselineCandidateSha": null,
+      "currentMainSha": "45fc0408225d06d5347916d44dfaf062dadfbd95",
+      "currentCandidateSha": null,
+      "baselineAskingEUR": 328500,
+      "baselineRecreationEUR": 1094000,
+      "askingIncrementEUR": 10000,
+      "recreationIncrementEUR": 34500,
+      "currentAskingEUR": 338500,
+      "currentRecreationEUR": 1128500,
+      "additionalWork": [
+        {
+          "sourceEdition": "NEW_MAIN_DELTA_20261129",
+          "comparisonBaseSha": "2883d4c731d44eab92ce8f257bd665e0f9459498",
+          "comparisonHeadSha": "45fc0408225d06d5347916d44dfaf062dadfbd95",
+          "workPackages": [
+            {
+              "scope": "Versioned offer catalogue and immutable offer binding",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Transactional reservation, replay and settlement changes",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Session and adapter compatibility",
+              "lowEffortHours": 36
+            },
+            {
+              "scope": "Offer integrity regression and release qualification",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Offline offer economics model",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Bounded inputs and CLI integration",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Economic scenario and negative-path qualification",
+              "lowEffortHours": 36
+            }
+          ],
+          "assumedHours": 320,
+          "recreationIncrementEUR": 34500,
+          "askingIncrementEUR": 10000
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_SCOPED_ACCEPTANCE"
+    },
+    {
+      "ref": "TA-IP-022",
+      "title": "Distributed AI Resource Fabric",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Earlier overlapping development heads and prepared qualification tooling; latest already priced candidate unchanged.",
+      "currentMainSha": "be6d41b81149a8772784b3282fcf67239dec520c",
+      "currentCandidateSha": "b7c602ed7eb5b8dae29734a3571e9a460e3e4d83",
+      "openCandidateCount": 7,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    },
+    {
+      "ref": "TA-IP-033",
+      "title": "LegalOps NL",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Older overlapping matter-graph candidate; already priced latest candidate unchanged.",
+      "currentMainSha": "c3b7fd5438cb984cb0ebbf271349a9ee8c6a12b9",
+      "currentCandidateSha": "aa0e931eb1761692c65bf0e133d5f1df78d4a05d",
+      "openCandidateCount": 2,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    },
+    {
+      "ref": "TA-IP-052",
+      "title": "Vision Evidence Governed Multimodal Perception Framework",
+      "baselineMainSha": "87c94086b12aee738d7b9581f65305f06b919bf2",
+      "baselineCandidateSha": null,
+      "currentMainSha": "758c2b45afebb329085f8698111c359fd26ce63e",
+      "currentCandidateSha": null,
+      "baselineAskingEUR": 160000,
+      "baselineRecreationEUR": 850000,
+      "askingIncrementEUR": 20500,
+      "recreationIncrementEUR": 69000,
+      "currentAskingEUR": 180500,
+      "currentRecreationEUR": 919000,
+      "additionalWork": [
+        {
+          "sourceEdition": "NEW_MAIN_DELTA_20261129",
+          "comparisonBaseSha": "87c94086b12aee738d7b9581f65305f06b919bf2",
+          "comparisonHeadSha": "758c2b45afebb329085f8698111c359fd26ce63e",
+          "workPackages": [
+            {
+              "scope": "Quantitative comparison foundation",
+              "lowEffortHours": 100
+            },
+            {
+              "scope": "Source metadata qualification",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Original-asset qualification and provenance",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Measurement adapter and representation controls",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Measurement consistency and precision audit",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Integrated release tooling, regressions and evidence packaging",
+              "lowEffortHours": 116
+            }
+          ],
+          "assumedHours": 640,
+          "recreationIncrementEUR": 69000,
+          "askingIncrementEUR": 20500
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_SCOPED_ACCEPTANCE"
+    },
+    {
+      "ref": "TA-IP-054",
+      "title": "GoldenNet Signal Intelligence Platform",
+      "baselineMainSha": "c90b7cf5c20a17e0e9bbca5704c8d4041a4a27ba",
+      "baselineCandidateSha": null,
+      "currentMainSha": "910a7e7304174f9431faeed2f17529639109f405",
+      "currentCandidateSha": null,
+      "baselineAskingEUR": 425000,
+      "baselineRecreationEUR": 1800000,
+      "askingIncrementEUR": 23500,
+      "recreationIncrementEUR": 79500,
+      "currentAskingEUR": 448500,
+      "currentRecreationEUR": 1879500,
+      "additionalWork": [
+        {
+          "sourceEdition": "NEW_MAIN_DELTA_20261129",
+          "comparisonBaseSha": "c90b7cf5c20a17e0e9bbca5704c8d4041a4a27ba",
+          "comparisonHeadSha": "910a7e7304174f9431faeed2f17529639109f405",
+          "workPackages": [
+            {
+              "scope": "Benchmark integrity and reference replay",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "External source qualification and benchmark admission",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Bounded industrial observation intake",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Persistent observation journal",
+              "lowEffortHours": 104
+            },
+            {
+              "scope": "Segmented observation packages and verification",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Transactional segment orchestration and idempotent recovery",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Integrated regression, concurrency and release qualification",
+              "lowEffortHours": 96
+            }
+          ],
+          "assumedHours": 736,
+          "recreationIncrementEUR": 79500,
+          "askingIncrementEUR": 23500
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_SCOPED_ACCEPTANCE"
+    },
+    {
+      "ref": "TA-IP-077",
+      "title": "Bio-Inspired Neural Dynamics & Active Inference Simulation Platform",
+      "baselineMainSha": "5d351464f7e27f84526c5e8826d3e7dc10a9b59a",
+      "baselineCandidateSha": "8713bc1d1b1c979fd5bac8628e08acc144d23346",
+      "currentMainSha": "a82875dec554f25bade526fd02905495466e1e89",
+      "currentCandidateSha": null,
+      "baselineAskingEUR": 971000,
+      "baselineRecreationEUR": 3461500,
+      "askingIncrementEUR": 3000,
+      "recreationIncrementEUR": 10000,
+      "currentAskingEUR": 974000,
+      "currentRecreationEUR": 3471500,
+      "additionalWork": [
+        {
+          "sourceEdition": "NEW_MAIN_DELTA_20261129",
+          "comparisonBaseSha": "8713bc1d1b1c979fd5bac8628e08acc144d23346",
+          "comparisonHeadSha": "a82875dec554f25bade526fd02905495466e1e89",
+          "workPackages": [
+            {
+              "scope": "Metadata suitability and subject-group diagnostic",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Report schema and command interfaces",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Reproducibility, negative-path and acceptance tooling",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 96,
+          "recreationIncrementEUR": 10000,
+          "askingIncrementEUR": 3000
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_SCOPED_ACCEPTANCE"
+    },
+    {
+      "ref": "TA-IP-080",
+      "title": "TrueLane Studio: Apex Architect",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Older overlapping holdout candidate; already priced latest candidate unchanged.",
+      "currentMainSha": "5b2a71883af9ce2fa86c4bfa6d5398ac38c572d0",
+      "currentCandidateSha": "975e4c0a3e147ff34ca65a95cdb303dc3fda213e",
+      "openCandidateCount": 2,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    },
+    {
+      "ref": "TA-IP-094",
+      "title": "LEARNPIANO",
+      "baselineMainSha": "02eb8889a3fe85442d4398d1542cff32d278a67c",
+      "baselineCandidateSha": "33917306d72e1cf436f7cb432878b40f1079fd39",
+      "currentMainSha": "5dfea1b3859379bd3d32a8254065b79c664c112a",
+      "currentCandidateSha": "31f7bed2440d70653f8fd2666c578b9418a50e67",
+      "baselineAskingEUR": 192500,
+      "baselineRecreationEUR": 842500,
+      "askingIncrementEUR": 51500,
+      "recreationIncrementEUR": 173500,
+      "currentAskingEUR": 244000,
+      "currentRecreationEUR": 1016000,
+      "additionalWork": [
+        {
+          "sourceEdition": "NEW_MAIN_DELTA_20261129",
+          "comparisonBaseSha": "33917306d72e1cf436f7cb432878b40f1079fd39",
+          "comparisonHeadSha": "5dfea1b3859379bd3d32a8254065b79c664c112a",
+          "workPackages": [
+            {
+              "scope": "Private library identity, backup and compensating recovery",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Comparable saved practice attempts, curriculum and history integration",
+              "lowEffortHours": 144
+            },
+            {
+              "scope": "Bounded member broker, original-source normalization and qualification",
+              "lowEffortHours": 120
+            }
+          ],
+          "assumedHours": 392,
+          "recreationIncrementEUR": 42000,
+          "askingIncrementEUR": 12500
+        },
+        {
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261129",
+          "comparisonBaseSha": "33917306d72e1cf436f7cb432878b40f1079fd39",
+          "comparisonHeadSha": "31f7bed2440d70653f8fd2666c578b9418a50e67",
+          "workPackages": [
+            {
+              "scope": "Distinct S1J source screening and rights-intake research tooling",
+              "lowEffortHours": 140
+            },
+            {
+              "scope": "Empirical timing and alignment diagnostics",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Spectral feature and allocation research implementations",
+              "lowEffortHours": 200
+            },
+            {
+              "scope": "Independent-source qualification controls",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Transfer and causal-streaming diagnostics",
+              "lowEffortHours": 192
+            },
+            {
+              "scope": "Instrument and acoustic representation studies",
+              "lowEffortHours": 144
+            },
+            {
+              "scope": "Generated event-learning and bounded correction experiments",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Reproducible research adapters and qualification fixtures",
+              "lowEffortHours": 144
+            }
+          ],
+          "assumedHours": 1220,
+          "recreationIncrementEUR": 131500,
+          "askingIncrementEUR": 39000
+        }
+      ],
+      "acceptance": "WRITTEN_CANDIDATE_NOT_RELEASE_ACCEPTED"
+    },
+    {
+      "ref": "TA-IP-095",
+      "title": "Evidence-Governed Intelligence Platform",
+      "baselineMainSha": "bd07e21cbfccf9999dfb2a6ec79697283d22bd24",
+      "baselineCandidateSha": null,
+      "currentMainSha": "bd07e21cbfccf9999dfb2a6ec79697283d22bd24",
+      "currentCandidateSha": "d52d5c931f9fcd9cf8008477a09a416f8f1c64ae",
+      "baselineAskingEUR": 24000,
+      "baselineRecreationEUR": 80000,
+      "askingIncrementEUR": 6000,
+      "recreationIncrementEUR": 21500,
+      "currentAskingEUR": 30000,
+      "currentRecreationEUR": 101500,
+      "additionalWork": [
+        {
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261129",
+          "comparisonBaseSha": "bd07e21cbfccf9999dfb2a6ec79697283d22bd24",
+          "comparisonHeadSha": "d52d5c931f9fcd9cf8008477a09a416f8f1c64ae",
+          "workPackages": [
+            {
+              "scope": "Immutable agent profile and permission contracts",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Bounded governance-aware dispatch runtime",
+              "lowEffortHours": 72
+            },
+            {
+              "scope": "Audit binding and adversarial safety tests",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Integration qualification and release documentation",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 200,
+          "recreationIncrementEUR": 21500,
+          "askingIncrementEUR": 6000
+        }
+      ],
+      "acceptance": "WRITTEN_CANDIDATE_NOT_RELEASE_ACCEPTED"
+    },
+    {
+      "ref": "TA-IP-104",
+      "title": "Mission-to-Execution Engineering Framework",
+      "decision": "NO_NEW_PRICED_IMPLEMENTATION",
+      "reason": "Earlier overlapping work packages; already priced latest candidate unchanged.",
+      "currentMainSha": "1a945bda33d2bbcf77a003a0df1418af138d75d6",
+      "currentCandidateSha": "958880b2511dda82e2d5413d7abf0ae83550b5f4",
+      "openCandidateCount": 4,
+      "askingIncrementEUR": 0,
+      "recreationIncrementEUR": 0
+    }
+  ]
+}

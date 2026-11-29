@@ -2,15 +2,15 @@
 
 TA-IP-052 | Reference name: Viola
 
-Assessment date: 2026-11-19
+Assessment date: 2026-11-29
 
 ## Product overview
 
-A multimodal perception research asset for repeatable, evidence-governed studies.
+Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Quantitative comparison foundation and source qualification; Original-asset provenance and measurement adapters; Exhaustive measurement consistency and precision audit.
 
-Identified edition: 35.0.0
+Identified edition: 40.0.0 · WP5 engineering accepted
 
-Evaluate the completed v35.0.0 software release for your intended workflow. Research evidence is feature-specific and does not establish biological equivalence.
+Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
 
 ## Potential acquirers
 
@@ -25,6 +25,9 @@ Evaluate the completed v35.0.0 software release for your intended workflow. Rese
 - Review benchmark evidence
 - Preserve source provenance
 - Control scientific claim promotion
+- Quantitative comparison foundation and source qualification
+- Original-asset provenance and measurement adapters
+- Exhaustive measurement consistency and precision audit
 
 ## Output types
 
@@ -34,31 +37,31 @@ Evaluate the completed v35.0.0 software release for your intended workflow. Rese
 
 ## Material scope boundaries
 
-- Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately.
+- Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
+- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — A multimodal perception research asset for repeatable, evidence-governed studies. The offered edition and material boundaries govern review.
-- Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Technical scope: V — Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
+- Evidence and validation: E3 — Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
+Offered first-party scope: Agreed first-party 40.0.0 · WP5 engineering accepted source, documentation and retained evidence; subject to separate rights and recipient acceptance.
 
 Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
-- Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
-- A detailed component inventory and licensing report are required for the agreed delivery scope.
-- A security assessment or an explicit statement of its absence is required before acceptance.
-- An explicit delivery manifest and handover scope remain to be agreed.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
+- Review component obligations, transferable rights and independent security requirements.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -67,16 +70,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 160,000 | 175,488 |
-| Negotiation reference - low | 130,000 | 142,584 |
-| Negotiation reference - high | 200,000 | 219,360 |
-| Recreation cost estimate | 850,000 | 932,280 |
-| Marketability cost scenario | 654,500 | 717,856 |
-| Monetisation cost scenario | 433,500 | 475,463 |
-| Risk-adjusted strategic reference | 224,144 | 245,841 |
-| Weighted economic reference | 508,550 | 557,778 |
+| Seller asking reference | 180,500 | 197,972 |
+| Negotiation reference - low | 146,400 | 160,572 |
+| Negotiation reference - high | 225,625 | 247,466 |
+| Recreation cost estimate | 919,000 | 1,007,959 |
+| Marketability cost scenario | 707,630 | 776,129 |
+| Monetisation cost scenario | 468,690 | 514,059 |
+| Risk-adjusted strategic reference | 242,340 | 265,799 |
+| Weighted economic reference | 549,833 | 603,057 |
 
-Published baseline retained once: recreation EUR 850,000, seller ask EUR 160,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -84,16 +87,17 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 160,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
+- Quantitative comparison foundation; Source metadata qualification; Original-asset qualification and provenance; Measurement adapter and representation controls; Measurement consistency and precision audit; Integrated release tooling, regressions and evidence packaging — 640 assumed hours; NEW_MAIN_DELTA_20261129
 
 ## Individual source review
 
-Reviewed first-party work: Twelve perception representations and modular model contracts; Evidence-governed inference and release qualification; Representation adapters, runtime interfaces and reports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance.
 
-Remaining limits: 8/12 feature evidence is not complete biological qualification, real sensory equivalence, animal-model generalization or independently measured production accuracy.
+Remaining limits: Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
 
-Price decision: Retain the published EUR 160,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

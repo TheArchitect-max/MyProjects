@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the approved public buyer records for confidential evidence leakage."""
 from pathlib import Path
-import json,re
+import json,re,subprocess
 from pypdf import PdfReader
 ROOT=Path(__file__).resolve().parents[1]
 PRIVATE=re.compile(r'\b[a-f0-9]{40}\b|\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY|keyBase64|libfile_[a-z0-9]+|\b(?:MAE|RMSE|holdout_case_ids|secret_key)\b',re.I)
@@ -11,6 +11,7 @@ SOURCE_PATH=re.compile(r'\b(?:src|tests|scripts|notebooks|apps|tools)/[^\s"<>]+\
 def validate():
  catalogue=json.loads((ROOT/'assets/buyer-catalogue.json').read_text());dossiers=json.loads((ROOT/'assets/buyer-dossiers.json').read_text())
  known_source_hashes=set(SOURCE_HASH.findall((ROOT/'assets/portfolio-reassessment-20261107.json').read_text()))
+ known_source_hashes.update(SOURCE_HASH.findall(subprocess.check_output(['git','show','fa14fdaef1e2719dedd58576135b0ff101464aae:assets/portfolio-reassessment-20261107.json'],cwd=ROOT,text=True)))
  for file in (ROOT/'assets').glob('*.json'):
   raw=file.read_text();source_hashes=set(SOURCE_HASH.findall(raw))
   if file.name=='portfolio-reassessment-20261107.json':
@@ -42,7 +43,7 @@ def validate():
   for field in ['productPosition','offeredEdition','developmentEdition']:
    assert not RAW_RESULTS.search(a[field]),(a['ref'],field)
   assert not any('potential sensitive filenames' in x.lower() for x in a['sellerConditions']),a['ref']
- for a in json.loads((ROOT/'assets/portfolio-identity-ledger.json').read_text())['assets'][128:]:
+ for a in json.loads((ROOT/'assets/portfolio-identity-ledger.json').read_text())['assets'][127:]:
   folder=ROOT/'displays/products'/a['slug']
   for name in ['index.html','product-brief.md']:
    text=(folder/name).read_text()
@@ -50,5 +51,5 @@ def validate():
    assert not PRIVATE.search(SOURCE_HASH.sub('[SOURCE_PROVENANCE]',text)),(a['id'],name)
  assert not list(ROOT.glob('**/*Recovery_Key*'))
  assert not (ROOT/'audit-20261021').exists()
- return {'result':'PASS','publicAssets':128,'publicDocumentsChecked':384,'registeredSourceHashCount':len(known_source_hashes),'privateImplementationPathsAbsent':True,'credentialsAndPersonalContactsAbsent':True,'rawBenchmarkMetricsAbsent':True,'recoveryKeyAbsent':True}
+ return {'result':'PASS','publicAssets':127,'publicDocumentsChecked':381,'registeredSourceHashCount':len(known_source_hashes),'privateImplementationPathsAbsent':True,'credentialsAndPersonalContactsAbsent':True,'rawBenchmarkMetricsAbsent':True,'recoveryKeyAbsent':True}
 if __name__=='__main__':print(json.dumps(validate(),indent=2))
