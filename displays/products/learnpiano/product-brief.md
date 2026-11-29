@@ -2,15 +2,15 @@
 
 TA-IP-094 | Reference name: Elise
 
-Assessment date: 2026-11-19
+Assessment date: 2026-11-29
 
 ## Product overview
 
-Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline.
+Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. Loss-aware private library backup and conservative recovery; Context-bound saved-progress comparison and adaptive practice curriculum; V17 metadata/source qualification and separately scoped acoustic research.
 
-Identified edition: V13 active product / V17 synthetic research through S1F
+Identified edition: V13 active product / R22 practice / V17 S1I source qualification
 
-Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline.
+Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
 
 ## Potential acquirers
 
@@ -25,7 +25,9 @@ Adds browser practice-evidence/coaching work and synthetic-only V17 reference, f
 - Browser practice evidence and bounded coaching integration
 - Synthetic V17 reference/parity and readiness tooling
 - Source-hold enforcement and release-boundary regression
-- Written development: V17 temporal-alignment integrity and synthetic drift diagnostics
+- Loss-aware private library backup and conservative recovery
+- Context-bound saved-progress comparison and adaptive practice curriculum
+- V17 metadata/source qualification and separately scoped acoustic research
 
 ## Output types
 
@@ -35,29 +37,31 @@ Adds browser practice-evidence/coaching work and synthetic-only V17 reference, f
 
 ## Material scope boundaries
 
-- V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed.
+- V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline. V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed.
-- Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Technical scope: V — Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Evidence and validation: E3 — Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
+Offered first-party scope: Agreed first-party main work and separately identified written candidate, distinct source manifests and acceptance status; further work and third-party entitlements excluded.
 
-Development: V17 temporal-alignment integrity and synthetic drift diagnostics. Written first-party work; release acceptance remains unresolved.
+Development: V17 S1J empirical alignment and bounded acoustic research through R66; separate written candidate, source admission and promotion HOLD.
 
 ## Conditions before handover
 
-- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
-- Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
-- A detailed component inventory and licensing report are required for the agreed delivery scope.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Review component obligations, transferable rights and independent security requirements.
 
 ## Qualification objectives
 
-- V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed.
+- V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -66,16 +70,16 @@ Development: V17 temporal-alignment integrity and synthetic drift diagnostics. W
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 192,500 | 211,134 |
-| Negotiation reference - low | 154,000 | 168,907 |
-| Negotiation reference - high | 240,625 | 263,918 |
-| Recreation cost estimate | 842,500 | 924,054 |
-| Marketability cost scenario | 968,875 | 1,062,662 |
-| Monetisation cost scenario | 1,251,113 | 1,372,221 |
-| Risk-adjusted strategic reference | 977,533 | 1,072,158 |
-| Weighted economic reference | 996,759 | 1,093,245 |
+| Seller asking reference | 244,000 | 267,619 |
+| Negotiation reference - low | 195,200 | 214,095 |
+| Negotiation reference - high | 305,000 | 334,524 |
+| Recreation cost estimate | 1,016,000 | 1,114,349 |
+| Marketability cost scenario | 1,168,400 | 1,281,501 |
+| Monetisation cost scenario | 1,508,760 | 1,654,808 |
+| Risk-adjusted strategic reference | 1,178,841 | 1,292,953 |
+| Weighted economic reference | 1,202,026 | 1,318,382 |
 
-Published baseline retained once: recreation EUR 817,000, seller ask EUR 185,000. Additional identified work adds recreation EUR 25,500 and ask EUR 7,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -83,17 +87,19 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 185,000; add EUR 7,500 for V17 temporal-alignment integrity and synthetic drift diagnostics. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 - V17 temporal-alignment integrity and synthetic drift diagnostics — 240 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Private library identity, backup and compensating recovery; Comparable saved practice attempts, curriculum and history integration; Bounded member broker, original-source normalization and qualification — 392 assumed hours; NEW_MAIN_DELTA_20261129
+- Distinct S1J source screening and rights-intake research tooling; Empirical timing and alignment diagnostics; Spectral feature and allocation research implementations; Independent-source qualification controls; Transfer and causal-streaming diagnostics; Instrument and acoustic representation studies; Generated event-learning and bounded correction experiments; Reproducible research adapters and qualification fixtures — 1220 assumed hours; WRITTEN_CANDIDATE_DELTA_20261129
 
 ## Individual source review
 
-Reviewed first-party work: Native piano transcription, spectral analysis and note decoding; Frozen model, MIDI, notation and practice-intelligence workflows; Browser audio, learning interface and project exports. Written development: V17 temporal-alignment integrity and synthetic drift diagnostics. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending.
 
-Remaining limits: V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed.
+Remaining limits: V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
 
-Price decision: Preserved seller asking baseline EUR 185,000; add EUR 7,500 for V17 temporal-alignment integrity and synthetic drift diagnostics. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

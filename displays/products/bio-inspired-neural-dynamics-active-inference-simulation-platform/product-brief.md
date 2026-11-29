@@ -2,15 +2,15 @@
 
 TA-IP-077 | Reference name: Iona
 
-Assessment date: 2026-11-19
+Assessment date: 2026-11-29
 
 ## Product overview
 
-Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow.
+Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.
 
-Identified edition: 2.9.16 / bounded CPU research software
+Identified edition: 2.9.18 · bounded CPU research software
 
-Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow.
+Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 
 ## Potential acquirers
 
@@ -25,7 +25,9 @@ Corrects published DANDI metadata parsing and exact source-identity checks in th
 - Publisher metadata schema and identity reconciliation
 - Failure-path and recorded-response regression
 - Evidence and source-acceptance reconciliation
-- Written development: Complete published-asset inventory and metadata reconciliation
+- Published-asset metadata inventory and source reconciliation
+- Metadata-only benchmark suitability and subject-group separation checks
+- Bounded suitability reporting, replay and verification
 
 ## Output types
 
@@ -35,29 +37,31 @@ Corrects published DANDI metadata parsing and exact source-identity checks in th
 
 ## Material scope boundaries
 
-- Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open.
+- Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow. Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open.
-- Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Technical scope: V — Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Evidence and validation: E2 — Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
+Offered first-party scope: Agreed first-party 2.9.18 · bounded CPU research software source, documentation and retained evidence; subject to separate rights and recipient acceptance.
 
-Development: Complete published-asset inventory and metadata reconciliation. Written first-party work; release acceptance remains unresolved.
+Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
-- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
-- Freeze the exact source edition, agreed first-party work, rights and exclusions.
-- Resolve exact numerical replay and full downstream qualification in the recipient environment without weakening retained checks.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Review component obligations, transferable rights and independent security requirements.
 
 ## Qualification objectives
 
-- Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open.
+- Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -66,16 +70,16 @@ Development: Complete published-asset inventory and metadata reconciliation. Wri
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 971,000 | 1,064,993 |
-| Negotiation reference - low | 776,800 | 851,994 |
-| Negotiation reference - high | 1,213,750 | 1,331,241 |
-| Recreation cost estimate | 3,461,500 | 3,796,573 |
-| Marketability cost scenario | 3,383,616 | 3,711,150 |
-| Monetisation cost scenario | 3,972,071 | 4,356,567 |
-| Risk-adjusted strategic reference | 3,413,853 | 3,744,314 |
-| Weighted economic reference | 3,531,361 | 3,873,197 |
+| Seller asking reference | 974,000 | 1,068,283 |
+| Negotiation reference - low | 779,200 | 854,627 |
+| Negotiation reference - high | 1,217,500 | 1,335,354 |
+| Recreation cost estimate | 3,471,500 | 3,807,541 |
+| Marketability cost scenario | 3,393,391 | 3,721,871 |
+| Monetisation cost scenario | 3,983,546 | 4,369,153 |
+| Risk-adjusted strategic reference | 3,423,715 | 3,755,131 |
+| Weighted economic reference | 3,541,563 | 3,884,386 |
 
-Published baseline retained once: recreation EUR 3,442,500, seller ask EUR 965,500. Additional identified work adds recreation EUR 19,000 and ask EUR 5,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -83,17 +87,18 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 965,500; add EUR 5,500 for Complete published-asset inventory and metadata reconciliation. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 - Complete published-asset inventory and metadata reconciliation — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Metadata suitability and subject-group diagnostic; Report schema and command interfaces; Reproducibility, negative-path and acceptance tooling — 96 assumed hours; NEW_MAIN_DELTA_20261129
 
 ## Individual source review
 
-Reviewed first-party work: Composable neural dynamics and multi-source model runtime; Identity, evidence governance and metadata admission; Dataset adapters, profile interfaces and research reports. Written development: Complete published-asset inventory and metadata reconciliation. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN.
 
-Remaining limits: Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open.
+Remaining limits: Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 
-Price decision: Preserved seller asking baseline EUR 965,500; add EUR 5,500 for Complete published-asset inventory and metadata reconciliation. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

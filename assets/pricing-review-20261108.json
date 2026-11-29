@@ -1,25 +1,25 @@
 {
   "schema": "dated-seller-reference-fx-review-1",
-  "assessmentDate": "2026-11-19",
-  "financialAnchorDate": "2026-11-19",
+  "assessmentDate": "2026-11-29",
+  "financialAnchorDate": "2026-11-29",
   "fxReferenceDate": "2026-11-18",
   "ecbEURUSD": 1.0968,
   "ecbSourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html",
-  "basis": "128 retained projects: the EUR 25,274,000 published seller baseline is retained, with EUR 592,000 of separately scoped additions. Current combined seller asking references: EUR 25,866,000. Seller assumptions; no independently established market valuation.",
+  "basis": "127 retained projects: the EUR 25,866,000 seller reference total dated 19 November is reduced by the EUR 21,500 retired asset and increased by EUR 114,500 for newly identified scope. Current combined seller asking references: EUR 25,959,000. Seller assumptions; no independently established market valuation.",
   "coverage": {
-    "FULL_SCOPED_BUDGET": 32,
+    "FULL_SCOPED_BUDGET": 31,
     "PARTIAL_SCOPED_BUDGET": 59,
     "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN": 37
   },
   "totalsEUR": {
-    "sellerAskEUR": 25866000,
-    "negotiationLowEUR": 20666100,
-    "negotiationHighEUR": 32385500,
-    "replacementCostEUR": 108811500,
-    "marketComparableProxyEUR": 122665181,
-    "incomeLicensingProxyEUR": 143845215,
-    "probabilityAdjustedStrategicValueEUR": 133772868,
-    "triangulatedEconomicReferenceEUR": 127325462
+    "sellerAskEUR": 25959000,
+    "negotiationLowEUR": 20740500,
+    "negotiationHighEUR": 32501750,
+    "replacementCostEUR": 109127500,
+    "marketComparableProxyEUR": 123026294,
+    "incomeLicensingProxyEUR": 144284578,
+    "probabilityAdjustedStrategicValueEUR": 134120776,
+    "triangulatedEconomicReferenceEUR": 127686326
   },
   "projects": [
     {
@@ -432,15 +432,15 @@
       "classification": "Developed software",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 328500,
-      "askingReferenceUSD": 360299,
-      "recreationCostEUR": 1094000,
+      "askingReferenceEUR": 338500,
+      "askingReferenceUSD": 371267,
+      "recreationCostEUR": 1128500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
       "previousAskingReferenceEUR": 328500,
-      "changeEUR": 0,
-      "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 328,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "changeEUR": 10000,
+      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
+      "pricingRationale": "Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-022",
@@ -1052,15 +1052,15 @@
       "classification": "Developed software",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 160000,
-      "askingReferenceUSD": 175488,
-      "recreationCostEUR": 850000,
+      "askingReferenceEUR": 180500,
+      "askingReferenceUSD": 197972,
+      "recreationCostEUR": 919000,
       "costEvidenceStatus": "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
       "previousAskingReferenceEUR": 160000,
-      "changeEUR": 0,
-      "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 160,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "changeEUR": 20500,
+      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
+      "pricingRationale": "Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-053",
@@ -1092,15 +1092,15 @@
       "classification": "Developed software",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 425000,
-      "askingReferenceUSD": 466140,
-      "recreationCostEUR": 1800000,
+      "askingReferenceEUR": 448500,
+      "askingReferenceUSD": 491915,
+      "recreationCostEUR": 1879500,
       "costEvidenceStatus": "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
       "previousAskingReferenceEUR": 425000,
-      "changeEUR": 0,
-      "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 425,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "changeEUR": 23500,
+      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
+      "pricingRationale": "Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-055",
@@ -1552,15 +1552,15 @@
       "classification": "Developed software",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 971000,
-      "askingReferenceUSD": 1064993,
-      "recreationCostEUR": 3461500,
+      "askingReferenceEUR": 974000,
+      "askingReferenceUSD": 1068283,
+      "recreationCostEUR": 3471500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 965500,
-      "changeEUR": 5500,
+      "previousAskingReferenceEUR": 971000,
+      "changeEUR": 3000,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 965,500; add EUR 5,500 for Complete published-asset inventory and metadata reconciliation. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "pricingRationale": "Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-078",
@@ -1892,15 +1892,15 @@
       "classification": "Developed software",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 192500,
-      "askingReferenceUSD": 211134,
-      "recreationCostEUR": 842500,
+      "askingReferenceEUR": 244000,
+      "askingReferenceUSD": 267619,
+      "recreationCostEUR": 1016000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 185000,
-      "changeEUR": 7500,
+      "previousAskingReferenceEUR": 192500,
+      "changeEUR": 51500,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 185,000; add EUR 7,500 for V17 temporal-alignment integrity and synthetic drift diagnostics. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "pricingRationale": "Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-095",
@@ -1912,15 +1912,15 @@
       "classification": "Prototype",
       "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 24000,
-      "askingReferenceUSD": 26323,
-      "recreationCostEUR": 80000,
+      "askingReferenceEUR": 30000,
+      "askingReferenceUSD": 32904,
+      "recreationCostEUR": 101500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
       "previousAskingReferenceEUR": 24000,
-      "changeEUR": 0,
-      "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 24,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "changeEUR": 6000,
+      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
+      "pricingRationale": "Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
     },
     {
       "id": "TA-IP-096",
@@ -2561,36 +2561,16 @@
       "changeEUR": 8000,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
       "pricingRationale": "Preserved seller asking baseline EUR 19,000; add EUR 8,000 for Accessible same-origin decision UI and response-state handling. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
-    },
-    {
-      "id": "TA-IP-128",
-      "alias": "Leonora",
-      "title": "Art Direction & Visual Design Research Framework",
-      "slug": "art-direction-visual-design-research-framework",
-      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/",
-      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/art-direction-visual-design-research-framework/",
-      "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
-      "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
-      "askingReferenceEUR": 21500,
-      "askingReferenceUSD": 23581,
-      "recreationCostEUR": 72000,
-      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
-      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 11500,
-      "changeEUR": 10000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 11,500; add EUR 10,000 for Native screen-reader test-plan and evidence-intake implementation; Adversarial receipt controls and source-bound regression fixtures; Scoped CPU evidence reconciliation and original qualification documentation; Native screen-reader operator capture, resumable workflow and fail-closed receipt reconciliation. Added recreation allowance EUR 33,500, from 316 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
     }
   ],
   "totalsUSD": {
-    "sellerAskUSD": 28369829,
-    "negotiationLowUSD": 22666578,
-    "negotiationHighUSD": 35520416,
-    "replacementCostUSD": 119344453,
-    "marketComparableProxyUSD": 134539171,
-    "incomeLicensingProxyUSD": 157769432,
-    "probabilityAdjustedStrategicValueUSD": 146722082,
-    "triangulatedEconomicReferenceUSD": 139650567
+    "sellerAskUSD": 28471831,
+    "negotiationLowUSD": 22748180,
+    "negotiationHighUSD": 35647919,
+    "replacementCostUSD": 119691042,
+    "marketComparableProxyUSD": 134935239,
+    "incomeLicensingProxyUSD": 158251325,
+    "probabilityAdjustedStrategicValueUSD": 147103667,
+    "triangulatedEconomicReferenceUSD": 140046362
   }
 }
