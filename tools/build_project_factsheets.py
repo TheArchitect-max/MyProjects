@@ -25,14 +25,16 @@ def heading(t):return para(t,'heading')
 def bullets(xs):return [para('• '+x) for x in xs]
 def footer(canvas,doc):
  canvas.saveState();canvas.setStrokeColor(colors.HexColor('#b1a48e'));canvas.line(18*mm,16*mm,192*mm,16*mm);canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#555555'));canvas.drawString(18*mm,11*mm,'THEARCHITECT_MAX | SOFTWARE IP | BUYER INFORMATION');canvas.drawRightString(192*mm,11*mm,str(doc.page));canvas.restoreState()
+refresh_refs={x['ref'] for x in json.loads((R/'audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261129.json').read_text())['changedProjects']}
 for a in c['projects']:
+ if a['ref'] not in refresh_refs:continue
  ref=a['ref'];v=d[ref];z=p[ref];r=q[ref];s=[]
  def page(label,title):s.extend([para(ref+' / '+a['referenceName']+' / '+label,'label'),para(title,'title')])
  page('INDEPENDENT IP ASSET',a['title']);s.extend([para(a['summary']),heading('Product overview'),para(a['overview']),heading('Potential acquirers'),*bullets(a['potentialBuyers']),heading('Documented functions'),*bullets(a['capabilities']),heading('Available output types'),para(' / '.join(a['outputTypes'])),PageBreak()])
  page('ACQUISITION SCOPE','Defined work. Separate written terms.')
  s.extend([heading('Seller asking reference / AS IS'),para(f"EUR {z['values']['sellerAskEUR']:,} · indicative USD {z['valuesUSD']['sellerAskUSD']:,}"),para('Identified edition: '+v['version']),para(a['maturity']+' · '+v['transferPosition']),heading('Current scope and conditions'),para(v['offeredEdition']),*bullets(a['materialBoundaries']),heading('Conditions before handover'),*bullets(v['sellerConditions']),para(v['rightsPosition'],'small'),PageBreak()])
  page('FINANCIAL REFERENCES','Prices & sources.')
- s.append(para('Price basis: '+prices['basisDate']+'. EUR is authoritative; market value is not established.'))
+ s.append(para('Price basis: '+z['basisDate']+'. EUR is authoritative; market value is not established.'))
  data=[[para('Price / model reference','small'),para('EUR','small'),para('USD - indicative','small')]]
  for f in prices['fields']:data.append([para(f['label'],'small'),para(f"{z['values'][f['key']]:,}",'small'),para(f"{z['valuesUSD'][f['key'].replace('EUR','USD')]:,}",'small')])
  table=Table(data,colWidths=[100*mm,33*mm,36*mm],repeatRows=1);table.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#eeeae3')),('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,-1),.3,colors.HexColor('#d7d2c9')),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),5)]));s.extend([table,heading('Cost basis'),para(z['costBasisNote']),para(z['assessment']['costEvidenceNote'],'small')])
@@ -43,11 +45,11 @@ for a in c['projects']:
   if src['id']in z['sourceIds']:s.append(para(src['publisher']+' — '+src['title'],'small'))
  s.extend([para('External publishers inform method and rate context, not individual asset valuations. Effort and model factors are seller assumptions.','small'),para('EUR 1 = USD '+str(prices['displayCurrency']['rate'])+'; ECB '+prices['displayCurrency']['date']+'.','small'),para(a['profileUrl']+'#pricing','small'),PageBreak()])
  page('PROJECT EVIDENCE','Individual source review.')
- s.extend([para('Reviewed 19 November 2026. Main and every open source head reconciled with retained project-specific implementation inspection; no fresh execution of private product tests.'),heading('Retained source evidence'),para(r['developmentEvidence']),heading('Remaining limits'),para(r['currentLimitations']),heading('Development position'),para(r['currentCandidateSummary']),heading('Acquisition evidence profile')])
+ s.extend([para('Reviewed '+r['checkedOn']+'. Main and every open source head reconciled with retained project-specific implementation inspection; no fresh execution of private product tests.'),heading('Retained source evidence'),para(r['developmentEvidence']),heading('Remaining limits'),para(r['currentLimitations']),heading('Development position'),para(r['currentCandidateSummary']),heading('Acquisition evidence profile')])
  for x in v['assessmentCriteria']:s.append(para(x['label']+': '+x['grade']+' — '+x['criterion'],'small'))
  s.extend([heading('Buyer information and next step'),para('Quote '+ref+' and the project title. Agree the exact first-party edition, rights, delivery manifest and recipient acceptance separately.','small'),para(a['profileUrl'],'small')])
  path=R/'displays/products'/a['slug']/'factsheet.pdf';doc=SimpleDocTemplate(str(path),pagesize=A4,leftMargin=18*mm,rightMargin=18*mm,topMargin=19*mm,bottomMargin=23*mm,title=a['title']+' — '+ref,author='THEARCHITECT_MAX',invariant=1);doc.build(s,onFirstPage=footer,onLaterPages=footer)
 for alias in read('route-aliases.json')['aliases']:
  target=R/'displays/products'/alias['legacySlug']/'factsheet.pdf'
- if target.exists():target.write_bytes((R/'displays/products'/alias['slug']/'factsheet.pdf').read_bytes())
-print('Built 128 deterministic factsheets with current project, evidence and pricing records.')
+ if target.exists() and alias['ref'] in refresh_refs:target.write_bytes((R/'displays/products'/alias['slug']/'factsheet.pdf').read_bytes())
+print('Built refreshed project factsheets with current project, evidence and pricing records.')

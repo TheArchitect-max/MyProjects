@@ -2961,7 +2961,7 @@
         "Model qualification records"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Source-reported WP8 R2 CPU acceptance: 34/34 steps, 20/20 gates, 249/249 tests, 21/21 WP8 tests. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
+      "maturityNote": "Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
       "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
       "askingReferenceEUR": 448500,
       "materialBoundaries": [
@@ -5111,7 +5111,7 @@
         "Auditable governance workflow packages"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Source-reported R8 internal CPU qualification: 392 tests, nine successful commands; external CI prepared, not executed or accepted here. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
+      "maturityNote": "Source-reported R8 internal CPU qualification: internal CPU regression and command qualification; external CI prepared, not executed or accepted here. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
       "availability": "Defined AS IS first-party main and separately identified written development",
       "askingReferenceEUR": 30000,
       "materialBoundaries": [

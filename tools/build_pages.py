@@ -14,11 +14,11 @@ def shell(title,summary,canonical,interview_url=''):
   fallback = ' · <a href="'+escape(interview_url,quote=True)+'">Read the interview with Harm Booij</a>'
  elif canonical == BASE:
   fallback = ' · <a href="/MyProjects/interviews/">Interviews with Harm Booij</a>'
- html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#070604"><meta name="color-scheme" content="dark"><title>'+escape(title)+' — THEARCHITECT_MAX</title><meta name="description" content="'+escape(summary,quote=True)+'"><meta property="og:title" content="'+escape(title,quote=True)+'"><meta property="og:description" content="'+escape(summary,quote=True)+'"><meta property="og:type" content="website"><link rel="canonical" href="'+canonical+'"><link rel="stylesheet" href="/MyProjects/assets/im4.css?v=im36"><link rel="stylesheet" href="/MyProjects/assets/buyer-showroom.css?v=seller14">'+('<link rel="stylesheet" href="/MyProjects/assets/connections-review.css?v=connections1">' if canonical.endswith('/connections.html') else '')+'</head><body><div id="app"'+attribute+'><main id="main"><section class="page-hero"><div class="shell"><p class="eyebrow">THEARCHITECT_MAX</p><h1>Software IP acquisition catalogue.</h1><p>Review independent assets, their purpose and buyer information.</p></div></section></main></div><script src="/MyProjects/assets/pricing-math.js?v=calc16" defer></script><script src="/MyProjects/assets/im.js?v=showroom42-interviews-20261120" defer></script><script src="/MyProjects/assets/audio-player.js?v=music3" defer></script><noscript><p><a href="/MyProjects/displays/">Open the complete project presentation collection</a>'+fallback+'</p></noscript></body></html>\n'
+ html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#070604"><meta name="color-scheme" content="dark"><title>'+escape(title)+' — THEARCHITECT_MAX</title><meta name="description" content="'+escape(summary,quote=True)+'"><meta property="og:title" content="'+escape(title,quote=True)+'"><meta property="og:description" content="'+escape(summary,quote=True)+'"><meta property="og:type" content="website"><link rel="canonical" href="'+canonical+'"><link rel="stylesheet" href="/MyProjects/assets/im4.css?v=im36"><link rel="stylesheet" href="/MyProjects/assets/buyer-showroom.css?v=seller14">'+('<link rel="stylesheet" href="/MyProjects/assets/connections-review.css?v=connections1">' if canonical.endswith('/connections.html') else '')+'</head><body><div id="app"'+attribute+'><main id="main"><section class="page-hero"><div class="shell"><p class="eyebrow">THEARCHITECT_MAX</p><h1>Software IP acquisition catalogue.</h1><p>Review independent assets, their purpose and buyer information.</p></div></section></main></div><script src="/MyProjects/assets/pricing-math.js?v=calc16" defer></script><script src="/MyProjects/assets/im.js?v=showroom46-source-refresh-20261129" defer></script><script src="/MyProjects/assets/audio-player.js?v=music3" defer></script><noscript><p><a href="/MyProjects/displays/">Open the complete project presentation collection</a>'+fallback+'</p></noscript></body></html>\n'
  if canonical.endswith('/musk.html'):
-  return html.replace('seller14','seller16-quality-reference-20261121').replace('showroom42-interviews-20261120','showroom44-quality-reference-20261121')
+  return html.replace('seller14','seller16-quality-reference-20261121').replace('showroom46-source-refresh-20261129','showroom46-source-refresh-20261129')
  if canonical == BASE:
-  return html.replace('seller14','seller17-completion-20261121').replace('showroom42-interviews-20261120','showroom45-completion-20261121')
+  return html.replace('seller14','seller17-completion-20261121').replace('showroom46-source-refresh-20261129','showroom46-source-refresh-20261129')
  return html
 
 def redirect(url,ref=''):
@@ -80,7 +80,7 @@ def main():
  for name,target in aliases.items():(ROOT/name).write_text(redirect(BASE+target))
  (ROOT/'404.html').write_text(shell('IP collection','Find a project in the acquisition catalogue.',BASE+'portfolio.html'))
  inventory=json.loads((ROOT/'assets/portfolio-identity-ledger.json').read_text())
- assert len(inventory['assets'])==128 and len({a['id'] for a in inventory['assets']})==128
+ assert len(inventory['assets'])==127 and len({a['id'] for a in inventory['assets']})==127
  urls.extend([BASE+'interviews/', *(BASE+path for path in interviews.values())])
  site_links=set(urls)
  for a in inventory['assets']:
@@ -91,6 +91,6 @@ def main():
   if link not in site_links:urls.append(link);site_links.add(link)
  (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+escape(u)+'</loc></url>' for u in urls)+'</urlset>\n')
  (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /MyProjects/\nSitemap: '+BASE+'sitemap.xml\n')
- print('Built hub pages and 128 priced project profiles with complete sitemap coverage.')
+ print('Built hub pages and 127 priced project profiles with complete sitemap coverage.')
 
 if __name__=='__main__':main()
