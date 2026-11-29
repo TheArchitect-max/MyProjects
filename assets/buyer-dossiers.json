@@ -1,6 +1,6 @@
 {
   "schema": "public-buyer-dossiers-1",
-  "basisDate": "2026-11-19",
+  "basisDate": "2026-11-29",
   "purpose": "Version, qualification, rights and handover information for initial acquisition review. Evidence applies to the identified edition and tested scope.",
   "definitions": {
     "purpose": "Seller-side evidence, transfer and acquisition-documentation readiness. This is not buyer due diligence and does not replace buyer-specific legal, technical, security or financial review.",
@@ -1646,23 +1646,23 @@
     },
     {
       "ref": "TA-IP-021",
-      "version": "3.34.0",
+      "version": "3.36.0 · offline development acceptance",
       "developmentEdition": "",
-      "productPosition": "Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.",
-      "offeredEdition": "Specifically agreed first-party 3.34.0 source, documentation and retained evidence: Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.",
+      "productPosition": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
+      "offeredEdition": "Agreed first-party 3.36.0 · offline development acceptance source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "V",
-          "criterion": "Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. The offered edition and material boundaries govern review."
+          "criterion": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E2",
-          "criterion": "The retained 3.32 acceptance covers its recorded source and runtime matrix. Current 3.33 local replay reports a failed regression: a prior test still expects the previous CLI target. Full new-release acceptance remains open. Independent recipient and intended-use acceptance remain separate."
+          "criterion": "Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -1684,10 +1684,9 @@
         }
       ],
       "sellerConditions": [
-        "Freeze the 3.34.0 first-party delivery and reconcile source-specific acceptance records.",
-        "Agree the exact qualified baseline and development-candidate delivery scope.",
-        "Complete compatibility, integration, operator/security and recipient acceptance for the intended environment.",
-        "Review component obligations, transferable rights and the final delivery manifest."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -1695,8 +1694,8 @@
         "Independent penetration test not assumed unless separately evidenced."
       ],
       "qualificationObjectives": [
-        "Agree a source-specific delivery edition and evaluate the documented functions against your intended use.",
-        "Close the listed technical, rights and handover conditions before recipient acceptance."
+        "Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -1711,20 +1710,22 @@
       "productDetails": [
         {
           "title": "Offered work and qualification",
-          "text": "Evidence-linked songwriting and controlled revision software with private workspace, recovery and deployment-assurance foundations, plus accepted offline editorial handoff and review-ledger mechanics.",
+          "text": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator.",
           "items": [
-            "Retained v3.34 acceptance is 24/24 offline CPU gates at its recorded code checkpoint. Historical v3.33 test failure was corrected and requalified; it is not a current unresolved failure.",
-            "The editorial export is a plaintext local review artifact, not publication, an ownership certificate, generated music or autonomous distribution. Author control and separate publication decisions remain required.",
-            "Real model/payment/email integrations, hosting, customer-data migration, independent penetration testing and production authorization require separate acceptance."
+            "Version-bound offer catalogues and immutable checkout reservations",
+            "Replay-safe offer settlement and browser session controls",
+            "Offline offer cost, capacity and break-even scenario evaluation",
+            "Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review.",
+            "Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance."
           ]
         },
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
           "items": [
-            "Offered work: Specifically agreed first-party 3.34.0 source, documentation and retained evidence: Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.",
-            "Development: No open development candidate at the reviewed snapshot.",
-            "Limits: Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified."
+            "Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "No separate open development candidate at the checked snapshot.",
+            "Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance."
           ]
         }
       ]
@@ -4107,23 +4108,23 @@
     },
     {
       "ref": "TA-IP-052",
-      "version": "35.0.0",
+      "version": "40.0.0 · WP5 engineering accepted",
       "developmentEdition": "",
-      "productPosition": "Evaluate the completed v35.0.0 software release for your intended workflow. Research evidence is feature-specific and does not establish biological equivalence.",
-      "offeredEdition": "Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.",
+      "productPosition": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
+      "offeredEdition": "Agreed first-party 40.0.0 · WP5 engineering accepted source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "V",
-          "criterion": "A multimodal perception research asset for repeatable, evidence-governed studies. The offered edition and material boundaries govern review."
+          "criterion": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E3",
-          "criterion": "Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate."
+          "criterion": "Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -4145,10 +4146,9 @@
         }
       ],
       "sellerConditions": [
-        "Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.",
-        "A detailed component inventory and licensing report are required for the agreed delivery scope.",
-        "A security assessment or an explicit statement of its absence is required before acceptance.",
-        "An explicit delivery manifest and handover scope remain to be agreed."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -4156,8 +4156,8 @@
         "Independent penetration test not assumed unless separately evidenced."
       ],
       "qualificationObjectives": [
-        "Agree a source-specific delivery edition and evaluate the documented functions against your intended use.",
-        "Close the listed technical, rights and handover conditions before recipient acceptance."
+        "Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -4171,12 +4171,23 @@
       },
       "productDetails": [
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Offered work and qualification",
+          "text": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit.",
           "items": [
-            "Offered work: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.",
-            "Development: No open development candidate at the reviewed snapshot.",
-            "Limits: 8/12 feature evidence is not complete biological qualification, real sensory equivalence, animal-model generalization or independently measured production accuracy."
+            "Quantitative comparison foundation and source qualification",
+            "Original-asset provenance and measurement adapters",
+            "Exhaustive measurement consistency and precision audit",
+            "Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance.",
+            "Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established."
+          ]
+        },
+        {
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "items": [
+            "Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "No separate open development candidate at the checked snapshot.",
+            "Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established."
           ]
         }
       ]
@@ -4268,23 +4279,23 @@
     },
     {
       "ref": "TA-IP-054",
-      "version": "0.10.0",
+      "version": "0.18.0 · WP8 CPU accepted",
       "developmentEdition": "",
-      "productPosition": "Available software for evaluation against your intended use. Deployment suitability is assessed separately.",
-      "offeredEdition": "Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.",
+      "productPosition": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
+      "offeredEdition": "Agreed first-party 0.18.0 · WP8 CPU accepted source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "V",
-          "criterion": "A signal-intelligence product for condition review and maintenance research. The offered edition and material boundaries govern review."
+          "criterion": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E4",
-          "criterion": "E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate."
+          "criterion": "Source-reported WP8 R2 CPU acceptance: 34/34 steps, 20/20 gates, 249/249 tests, 21/21 WP8 tests. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -4306,8 +4317,9 @@
         }
       ],
       "sellerConditions": [
-        "Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.",
-        "A detailed component inventory and licensing report are required for the agreed delivery scope."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -4315,8 +4327,8 @@
         "Independent penetration test not assumed unless separately evidenced."
       ],
       "qualificationObjectives": [
-        "Agree a source-specific delivery edition and evaluate the documented functions against your intended use.",
-        "Close the listed technical, rights and handover conditions before recipient acceptance."
+        "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -4330,12 +4342,23 @@
       },
       "productDetails": [
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Offered work and qualification",
+          "text": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration.",
           "items": [
-            "Offered work: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.",
-            "Development: No open development candidate at the reviewed snapshot.",
-            "Limits: Official NASA C-MAPSS and IMS predictive metrics NOT ESTABLISHED without independently recorded source-run evidence; no field predictive-maintenance or safety certification."
+            "Benchmark source and admission integrity, replay and evidence review",
+            "Bounded observation ingestion, journalling and segmented persistence",
+            "Transactional local segment orchestration, idempotency and audit",
+            "Source-reported WP8 R2 CPU acceptance: 34/34 steps, 20/20 gates, 249/249 tests, 21/21 WP8 tests.",
+            "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified."
+          ]
+        },
+        {
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "items": [
+            "Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "No separate open development candidate at the checked snapshot.",
+            "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified."
           ]
         }
       ]
@@ -6062,23 +6085,23 @@
     },
     {
       "ref": "TA-IP-077",
-      "version": "2.9.16 / bounded CPU research software",
-      "developmentEdition": "Complete published-asset inventory and metadata reconciliation. Written first-party work; release acceptance remains unresolved.",
-      "productPosition": "Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow.",
-      "offeredEdition": "The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
+      "version": "2.9.18 · bounded CPU research software",
+      "developmentEdition": "",
+      "productPosition": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
+      "offeredEdition": "Agreed first-party 2.9.18 · bounded CPU research software source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "V",
-          "criterion": "Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow. Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open."
+          "criterion": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E2",
-          "criterion": "Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate."
+          "criterion": "Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -6100,9 +6123,9 @@
         }
       ],
       "sellerConditions": [
-        "Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.",
-        "Freeze the exact source edition, agreed first-party work, rights and exclusions.",
-        "Resolve exact numerical replay and full downstream qualification in the recipient environment without weakening retained checks."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -6110,7 +6133,8 @@
         "Independent penetration test not assumed unless separately evidenced."
       ],
       "qualificationObjectives": [
-        "Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open."
+        "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -6125,20 +6149,22 @@
       "productDetails": [
         {
           "title": "Offered work and qualification",
-          "text": "Developed neural-research software for finite synthetic qualification comparisons and bounded, data-free external benchmark entry checks.",
+          "text": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment.",
           "items": [
-            "Retained qualification applies to its identified source and environment. Full replay in a different local environment still has unresolved numerical discrepancies; recipient-environment acceptance remains open.",
-            "Cross-qualification results are finite synthetic comparisons. Data-free source-entry checks assess declarations and local integrity; they do not admit a real dataset or establish source authenticity or legal clearance.",
-            "External scientific benchmarking remains closed. No unique biological mechanism, EEG/BCI validity, causal or clinical finding, AGI or production readiness is established."
+            "Published-asset metadata inventory and source reconciliation",
+            "Metadata-only benchmark suitability and subject-group separation checks",
+            "Bounded suitability reporting, replay and verification",
+            "Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN.",
+            "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed."
           ]
         },
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
           "items": [
-            "Offered work: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
-            "Development: Complete published-asset inventory and metadata reconciliation. Written first-party work; release acceptance remains unresolved.",
-            "Limits: Metadata identity is not admission of an authentic neural dataset or biological validation. Complete asset inventory is a separate open development proposal; clinical and production qualification remain open."
+            "Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "No separate open development candidate at the checked snapshot.",
+            "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed."
           ]
         }
       ]
@@ -7384,23 +7410,23 @@
     },
     {
       "ref": "TA-IP-094",
-      "version": "V13 active product / V17 synthetic research through S1F",
-      "developmentEdition": "V17 temporal-alignment integrity and synthetic drift diagnostics. Written first-party work; release acceptance remains unresolved.",
-      "productPosition": "Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline.",
-      "offeredEdition": "The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
+      "version": "V13 active product / R22 practice / V17 S1I source qualification",
+      "developmentEdition": "V17 S1J empirical alignment and bounded acoustic research through R66; separate written candidate, source admission and promotion HOLD.",
+      "productPosition": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
+      "offeredEdition": "Agreed first-party main work and separately identified written candidate, distinct source manifests and acceptance status; further work and third-party entitlements excluded.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "V",
-          "criterion": "Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline. V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed."
+          "criterion": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E3",
-          "criterion": "Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate."
+          "criterion": "Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -7422,9 +7448,9 @@
         }
       ],
       "sellerConditions": [
-        "Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.",
-        "Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.",
-        "A detailed component inventory and licensing report are required for the agreed delivery scope."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -7432,7 +7458,8 @@
         "Independent penetration test not assumed unless separately evidenced."
       ],
       "qualificationObjectives": [
-        "V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed."
+        "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -7446,12 +7473,23 @@
       },
       "productDetails": [
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Offered work and qualification",
+          "text": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line.",
           "items": [
-            "Offered work: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
-            "Development: V17 temporal-alignment integrity and synthetic drift diagnostics. Written first-party work; release acceptance remains unresolved.",
-            "Limits: V16 confirmation failed and is historical. V17 remains the active improvement line, with source admission, real training and fresh paired V13/V16 comparison on HOLD. No real-piano accuracy improvement is claimed."
+            "Loss-aware private library backup and conservative recovery",
+            "Context-bound saved-progress comparison and adaptive practice curriculum",
+            "V17 metadata/source qualification and separately scoped acoustic research",
+            "Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending.",
+            "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed."
+          ]
+        },
+        {
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "items": [
+            "Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "V17 S1J empirical alignment and bounded acoustic research through R66; separate written candidate, source admission and promotion HOLD.",
+            "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed."
           ]
         }
       ]
@@ -7459,22 +7497,22 @@
     {
       "ref": "TA-IP-095",
       "version": "R7 / package 0.5.0.dev1",
-      "developmentEdition": "",
-      "productPosition": "Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.",
-      "offeredEdition": "Specifically agreed first-party R7 / package 0.5.0.dev1 source, documentation and retained evidence: Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.",
+      "developmentEdition": "R8 / 0.6.0.dev1 bounded agent runtime; written candidate, release acceptance pending.",
+      "productPosition": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
+      "offeredEdition": "Agreed first-party main work and separately identified written candidate, distinct source manifests and acceptance status; further work and third-party entitlements excluded.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
           "axis": "technicalMaturity",
           "label": "Technical scope",
           "grade": "P",
-          "criterion": "Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. The offered edition and material boundaries govern review."
+          "criterion": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established."
         },
         {
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E2",
-          "criterion": "Current local replay passes its executed tests. The repository qualification also checks protected earlier contracts, requirement coverage and the bounded R4-R6 example flows. Independent recipient and intended-use acceptance remain separate."
+          "criterion": "Source-reported R8 internal CPU qualification: 392 tests, nine successful commands; external CI prepared, not executed or accepted here. No fresh source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -7496,16 +7534,14 @@
         }
       ],
       "sellerConditions": [
-        "Freeze the R7 / package 0.5.0.dev1 first-party delivery and reconcile source-specific acceptance records.",
-        "Freeze the exact source edition, agreed first-party work, rights and exclusions.",
-        "Agree persistence and integration boundaries separately from the internally qualified in-memory reference implementation.",
-        "Review source-specific reproducibility, component and security evidence under agreed confidentiality.",
-        "Complete intended-use and recipient-environment acceptance before relying on the identified outputs."
+        "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
+        "Verify intended-use technical and recipient acceptance; R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
+        "Review component obligations, transferable rights and independent security requirements."
       ],
       "buyerConditions": [],
       "qualificationObjectives": [
-        "Evaluate bounded evidence and provenance workflows against representative recipient cases.",
-        "Agree source-specific rights, delivery and acceptance conditions before transfer."
+        "R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
+        "Agree an edition-specific evidence and recipient acceptance review."
       ],
       "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
       "componentEvidence": {
@@ -7520,20 +7556,22 @@
       "productDetails": [
         {
           "title": "Offered work and qualification",
-          "text": "An in-memory evidence-governed reference implementation combining provenance, policy and authority checks with current risk controls and a separately authorized experiment lifecycle. R7 adds the bounded digital-twin layer.",
+          "text": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate.",
           "items": [
-            "Source R7 qualification reports 334 passing tests, protected earlier contracts and a verified source manifest.",
-            "Actor identities, reviewer independence, evidence truth and actual external rollback remain trusted-host responsibilities. A promotion record does not execute deployment or establish a causal scientific finding.",
-            "The implementation is in memory. Durable persistence, concurrency guarantees, authentication infrastructure, real-world monitoring, physical-twin calibration and later modules and production acceptance remain open."
+            "Immutable agent profiles, narrowable scope and explicit budgets",
+            "Governed proposal and dispatch against live policy, evidence and risk",
+            "Named trusted tool binding and attributable dispatch reservations",
+            "Source-reported R8 internal CPU qualification: 392 tests, nine successful commands; external CI prepared, not executed or accepted here.",
+            "R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established."
           ]
         },
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Source review - 29 November 2026",
+          "text": "Source references and new first-party implementation reconciled against the previous publication.",
           "items": [
-            "Offered work: Specifically agreed first-party R7 / package 0.5.0.dev1 source, documentation and retained evidence: Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.",
-            "Development: No open development candidate at the reviewed snapshot.",
-            "Limits: Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance."
+            "Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+            "R8 / 0.6.0.dev1 bounded agent runtime; written candidate, release acceptance pending.",
+            "R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established."
           ]
         }
       ]
@@ -10057,78 +10095,6 @@
             "Offered work: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
             "Development: Accessible same-origin decision UI and response-state handling. Written first-party work; release acceptance remains unresolved.",
             "Limits: Internal exhaustive agreement is bounded to admitted rules and does not establish external certification or a casino-beating system. The P2B interface is an open candidate; production hosting and customer readiness are unqualified."
-          ]
-        }
-      ]
-    },
-    {
-      "ref": "TA-IP-128",
-      "version": "R5-S3 WP3A / scoped CPU tooling accepted",
-      "developmentEdition": "Native screen-reader operator capture, resumable workflow and fail-closed receipt reconciliation. Written first-party work; release acceptance remains unresolved.",
-      "productPosition": "An art-direction research framework with an implemented HTML/CSS design-system prototype, original comparative studies and source-bound browser evidence.",
-      "offeredEdition": "First-party design-system and original research baseline, added scoped-accepted WP3A evidence-intake tooling and separately written WP3B operator tooling. Genuine native human AT and complete WCAG qualification remain HOLD.",
-      "transferPosition": "Conditional handover",
-      "assessmentCriteria": [
-        {
-          "axis": "technicalMaturity",
-          "label": "Technical scope",
-          "grade": "P",
-          "criterion": "Present scope: Original visual design system and comparative design studies. Intended-use qualification remains separate."
-        },
-        {
-          "axis": "evidenceMaturity",
-          "label": "Evidence and validation",
-          "grade": "E3",
-          "criterion": "Source-specific validation and retained evidence identified; underlying software was not executed in this website review."
-        },
-        {
-          "axis": "ipRightsMaturity",
-          "label": "Rights and component obligations",
-          "grade": "R1",
-          "criterion": "First-party declarations and identified notices inform review; complete source/third-party rights clearance remains separate."
-        },
-        {
-          "axis": "commercialMaturity",
-          "label": "Commercial basis",
-          "grade": "C2",
-          "criterion": "Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value."
-        },
-        {
-          "axis": "transferReadiness",
-          "label": "Delivery and handover",
-          "grade": "T1",
-          "criterion": "Delivery package, rights and recipient acceptance must be independently agreed and completed."
-        }
-      ],
-      "sellerConditions": [
-        "Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.",
-        "Confirm the provisional portfolio reference and alias against the source-side identity before transfer.",
-        "Scoped native/browser acceptance does not establish complete WCAG 2.2 AA, authentic assistive-technology acceptance, print/textile fidelity, trademark clearance or market validation. Manual accessibility research remains HOLD."
-      ],
-      "buyerConditions": [
-        "Independent legal title/FTO opinions, security certification and buyer-specific acceptance remain separate."
-      ],
-      "qualificationObjectives": [
-        "Scoped native/browser acceptance does not establish complete WCAG 2.2 AA, authentic assistive-technology acceptance, print/textile fidelity, trademark clearance or market validation. Manual accessibility research remains HOLD."
-      ],
-      "rightsPosition": "The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.",
-      "componentEvidence": {
-        "dependencyManifestIdentified": false,
-        "dependencyLockIdentified": false,
-        "componentInventoryIdentified": false,
-        "licenceNoticesIdentified": true,
-        "thirdPartyDisclosureIdentified": true,
-        "securityDocumentationIdentified": false,
-        "interpretation": "Identified documentary indicators are initial diligence inputs; they do not establish complete component clearance, legal title, security or recipient acceptance."
-      },
-      "productDetails": [
-        {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
-          "items": [
-            "Offered work: First-party design-system and original research baseline, added scoped-accepted WP3A evidence-intake tooling and separately written WP3B operator tooling. Genuine native human AT and complete WCAG qualification remain HOLD.",
-            "Development: Native screen-reader operator capture, resumable workflow and fail-closed receipt reconciliation. Written first-party work; release acceptance remains unresolved.",
-            "Limits: Scoped native/browser acceptance does not establish complete WCAG 2.2 AA, authentic assistive-technology acceptance, print/textile fidelity, trademark clearance or market validation. Manual accessibility research remains HOLD."
           ]
         }
       ]

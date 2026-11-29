@@ -1,22 +1,22 @@
 {
   "schema": "thearchitect-portfolio-identity-ledger-1",
-  "basisDate": "2026-11-19",
-  "scope": "128 separate private project repositories; 121 source-side portfolio identities and seven provisional aliases. Three publication repositories are excluded.",
+  "basisDate": "2026-11-29",
+  "scope": "127 existing private source-linked assets; 121 source-side portfolio identities and six provisional aliases. Other repositories are excluded from this publication.",
   "inventory": {
-    "totalGitHubRepositories": 131,
-    "privateRepositories": 129,
+    "totalGitHubRepositories": 134,
+    "privateRepositories": 132,
     "publicRepositories": 2,
-    "distinctPrivateIPAssets": 128,
-    "publishedIndividualAskingReferences": 128,
+    "distinctPrivateIPAssets": 127,
+    "publishedIndividualAskingReferences": 127,
     "newUnpricedAssets": 0,
     "verifiedSourceIdentities": 121,
-    "provisionalPortfolioIdentities": 7
+    "provisionalPortfolioIdentities": 6
   },
   "exclusions": {
     "publicRepositoryCount": 2,
     "sellerExcludedPrivateArchiveCount": 0,
     "confidentialPublicationRepositoryCount": 1,
-    "policy": "Two public publication repositories are excluded, as is the private confidential strategic acquisition portfolio (not an independent saleable asset). The earlier private literary archive is absent from the current connected inventory. No excluded private source paths are disclosed."
+    "policy": "Two public publication repositories, the confidential acquisition-publication repository and four other private repositories outside this existing catalogue update are excluded. No excluded private source paths are disclosed."
   },
   "assets": [
     {
@@ -269,7 +269,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions."
+      "description": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator."
     },
     {
       "id": "TA-IP-022",
@@ -641,7 +641,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A multimodal perception research asset for repeatable, evidence-governed studies."
+      "description": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit."
     },
     {
       "id": "TA-IP-053",
@@ -665,7 +665,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A signal-intelligence product for condition review and maintenance research."
+      "description": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration."
     },
     {
       "id": "TA-IP-055",
@@ -941,7 +941,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Corrects published DANDI metadata parsing and exact source-identity checks in the computational-neuroscience source-admission workflow."
+      "description": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment."
     },
     {
       "id": "TA-IP-078",
@@ -1145,7 +1145,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Adds browser practice-evidence/coaching work and synthetic-only V17 reference, feature-parity and statistical-readiness tooling while preserving the active V13 transcription baseline."
+      "description": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line."
     },
     {
       "id": "TA-IP-095",
@@ -1157,7 +1157,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Evidence-governed digital-twin layer added to the existing risk and experimentation contracts."
+      "description": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate."
     },
     {
       "id": "TA-IP-096",
@@ -1544,18 +1544,6 @@
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": false,
       "description": "A mathematically bounded decision engine and training foundation with a provider-independent backend transport."
-    },
-    {
-      "id": "TA-IP-128",
-      "alias": "Leonora",
-      "title": "Art Direction & Visual Design Research Framework",
-      "slug": "art-direction-visual-design-research-framework",
-      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/art-direction-visual-design-research-framework/",
-      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/",
-      "maturity": "Prototype",
-      "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
-      "description": "An art-direction research framework with an implemented HTML/CSS design-system prototype, original comparative studies and source-bound browser evidence."
     }
   ]
 }
