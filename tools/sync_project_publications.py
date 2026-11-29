@@ -136,7 +136,7 @@ for a in c['projects']:
  if isinstance(fut.get('milestoneConditionedEconomicReferenceEUR'),int):body+='<div class="price-future"><h3>Milestone-conditioned reference</h3><p>'+money(fut['milestoneConditionedEconomicReferenceEUR'])+'; model change '+money(fut['sensitivityDeltaEUR'])+'. '+E(fut['targetMilestone'])+'</p><p>Conditional maturity sensitivity, not a current asking price, forecast or established market value.</p></div>'
  body+='<div class="price-cost-basis"><h3>Cost basis</h3><p>'+E(price['costBasisNote'])+'</p><p>'+E(price['assessment']['costEvidenceLabel'])+'. '+E(price['assessment']['costEvidenceNote'])+'</p></div>'
  for b in price['costBudgets']:
-  if b.get('economicAssessmentAt')==date:body+='<h3>Individually scoped estimate</h3>'+ul(x['scope']+' — '+str(x['lowEffortHours'])+' assumed hours' for x in b['workPackages'])
+  if b.get('economicAssessmentAt')==price['basisDate']:body+='<h3>Individually scoped estimate</h3>'+ul(x['scope']+' — '+str(x['lowEffortHours'])+' assumed hours' for x in b['workPackages'])
  body+='<h3>Sources and application</h3><p>External publishers provide method and rate context, not individual asset valuations.</p><ul class="price-source-links">'+''.join('<li><a href="'+x['url']+'" target="_blank" rel="noopener">'+E(x['publisher']+' · '+x['title'])+' ↗</a><small>'+E(x['application'])+'</small></li>' for x in p['sources'] if x['id'] in price['sourceIds'])+'</ul><p class="small">Indicative USD conversion: EUR 1 = USD '+str(fx['rate'])+'; ECB '+fx['date']+'. EUR is authoritative.</p><a class="button secondary" href="'+BASE+'valuation.html#methodology">Full price method &amp; source register ↗</a>'
  s=re.sub(r'<section id="pricing".*?</section>',lambda _:section('pricing','07 / PRICES &amp; SOURCES','Prices &amp; sources',body),s,count=1,flags=re.S)
  # Replace historical in-page source snapshots, retaining dated historical register files separately.
@@ -176,7 +176,7 @@ write('assets/pricing-review-20261108.json',financial)
 for filename,attr in [('portfolio-register.html','data-search'),('portfolio-evaluation.html','data-filter'),('portfolio-pricing-review.html','data-search')]:
  file=R/filename;s=file.read_text();table=[]
  table_start=s.index('<tbody>');table_end=s.index('</tbody>',table_start)+len('</tbody>')
- def current_collection_prose(part):return re.sub(r'(?<![\\d,])128(?![\\d,])','127',part).replace('seven portfolio','six portfolio').replace('Seven portfolio','Six portfolio').replace('121 + 7','121 + 6').replace('121 PASS / 7 provisional','121 PASS / 6 provisional').replace('19 NOVEMBER 2026','29 NOVEMBER 2026').replace('19 November 2026','29 November 2026').replace('19 November financial','29 November financial').replace('19 November inventory','29 November inventory').replace('57 / 56 / 16','57 / 54 / 16').replace('57 / 55 / 16','57 / 54 / 16').replace('<strong>55</strong>labelled prototypes','<strong>54</strong>labelled prototypes')
+ def current_collection_prose(part):return re.sub(r'(?<![\d,])128(?![\d,])','127',part).replace('seven portfolio','six portfolio').replace('Seven portfolio','Six portfolio').replace('121 + 7','121 + 6').replace('121 PASS / 7 provisional','121 PASS / 6 provisional').replace('19 NOVEMBER 2026','29 NOVEMBER 2026').replace('19 November 2026','29 November 2026').replace('19 November financial','29 November financial').replace('19 November inventory','29 November inventory').replace('57 / 56 / 16','57 / 54 / 16').replace('57 / 55 / 16','57 / 54 / 16').replace('<strong>55</strong>labelled prototypes','<strong>54</strong>labelled prototypes')
  s=current_collection_prose(s[:table_start])+s[table_start:table_end]+current_collection_prose(s[table_end:])
  for a in c['projects']:
   q=P[a['ref']];r=Q[a['ref']];title='<a href="'+a['displayUrl']+'">'+E(a['title'])+'</a>';cells=[a['ref'],E(a['referenceName']),title,a['maturity']]
@@ -185,7 +185,7 @@ for filename,attr in [('portfolio-register.html','data-search'),('portfolio-eval
   else:cells=[a['ref'],title+'<small>'+E(a['referenceName'])+'</small>',money(q['values']['sellerAskEUR'])+'<small>'+dollars(q['valuesUSD']['sellerAskUSD'])+'</small><small>'+r['priceDecision'].replace('_',' ')+'</small>',money(q['values']['replacementCostEUR']),q['assessment']['costEvidenceStatus'].replace('_',' '),'Source ID verified' if r['sourceIdentity']=='PASS' else 'Portfolio alias provisional']
   table.append('<tr '+attr+'="'+E(' '.join([a['ref'],a['referenceName'],a['title'],a['maturity']]).lower(),quote=True)+'">'+''.join('<td>'+x+'</td>' for x in cells)+'</tr>')
  s=re.sub(r'<tbody>.*?</tbody>',lambda _:'<tbody>'+''.join(table)+'</tbody>',s,flags=re.S,count=1)
- s=s.replace('10 NOVEMBER 2026','19 NOVEMBER 2026').replace('10 November 2026','19 November 2026')
+ s=s.replace('10 NOVEMBER 2026','29 NOVEMBER 2026').replace('10 November 2026','29 November 2026')
  if 'register' in filename:s=s.replace('<strong>119</strong>previously priced profiles','<strong>128</strong>priced profiles').replace('<strong>4</strong>unpriced assets','<strong>0</strong>unpriced assets').replace('Both new projects require','All projects require')
  if 'pricing' in filename:
   start=s.index('<main>');tablepos=s.index('<div class="table',start)
@@ -208,7 +208,7 @@ for filename,attr in [('portfolio-register.html','data-search'),('portfolio-eval
  s=s.replace('Maturity labels for TA-IP-001–119 are carried forward from their dated public dossiers and are not newly recertified here.','Published maturity labels are project-specific documentary descriptors, not a uniform production certification.')
  s=s.replace('TA-IP-122 through TA-IP-129','TA-IP-122 through TA-IP-127')
  if 'pricing' in filename:s=s.replace('<label for="search">','<p><a href="'+BASE+'displays/price-reconciliation.csv">Download each project baseline, addition and current asking reference (CSV)</a></p><label for="search">',1)
- s=s.replace('<strong>56</strong>labelled prototypes','<strong>55</strong>labelled prototypes').replace('129 individually assessed','128 individually assessed').replace('129 individually reviewed','128 individually reviewed')
+ s=s.replace('<strong>56</strong>labelled prototypes','<strong>54</strong>labelled prototypes').replace('129 individually assessed','127 individually assessed').replace('129 individually reviewed','127 individually reviewed')
  file.write_text(s)
 for file in ['buyer-catalogue.json','buyer-dossiers.json','pricing-catalogue.json','evaluation-sources.json']:(R/'displays/assets'/file).write_bytes((R/'assets'/file).read_bytes())
 # The published calculator must be identical to the 128-asset canonical calculator.
