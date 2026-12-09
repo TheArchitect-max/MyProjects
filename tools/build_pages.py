@@ -82,7 +82,7 @@ def main():
  inventory=json.loads((ROOT/'assets/portfolio-identity-ledger.json').read_text())
  assert len(inventory['assets'])==141 and len({a['id'] for a in inventory['assets']})==141
  urls.extend([BASE+'interviews/', *(BASE+path for path in interviews.values())])
- urls.append(BASE+'strategy.html') # standalone, non-generated strategy publication
+ urls.extend([BASE+'strategy.html',BASE+'source-review-20261210.html']) # standalone, non-generated strategy publication
  site_links=set(urls)
  for a in inventory['assets']:
   for link in [a['profileUrl'],a['displayUrl']]:

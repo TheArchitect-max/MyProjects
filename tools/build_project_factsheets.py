@@ -2,7 +2,7 @@
 """Deterministic project factsheets from the same public buyer and price records."""
 from pathlib import Path
 from html import escape
-import json
+import json,sys
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,Table,TableStyle
 from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
@@ -25,7 +25,7 @@ def heading(t):return para(t,'heading')
 def bullets(xs):return [para('• '+x) for x in xs]
 def footer(canvas,doc):
  canvas.saveState();canvas.setStrokeColor(colors.HexColor('#b1a48e'));canvas.line(18*mm,16*mm,192*mm,16*mm);canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#555555'));canvas.drawString(18*mm,11*mm,'THEARCHITECT_MAX | SOFTWARE IP | BUYER INFORMATION');canvas.drawRightString(192*mm,11*mm,str(doc.page));canvas.restoreState()
-refresh_refs={x['ref'] for x in json.loads((R/'assets/buyer-catalogue.json').read_text())['projects']}
+refresh_refs={'TA-IP-094','TA-IP-110','TA-IP-135'} if '--source-status-only' in sys.argv else {x['ref'] for x in json.loads((R/'assets/buyer-catalogue.json').read_text())['projects']}
 for a in c['projects']:
  if a['ref'] not in refresh_refs:continue
  ref=a['ref'];v=d[ref];z=p[ref];r=q[ref];s=[]
