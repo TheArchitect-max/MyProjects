@@ -12,13 +12,13 @@
 
 ## Asset identity and information
 
-The public catalogue contains 141 individually identified software and research IP assets. Each asset has one current TA-IP reference, canonical project title and feminine reference name. Individual presentations link to the asset dossier, factsheet PDF and product brief. Compatibility routes preserve earlier links without creating additional assets. Public repositories, publication infrastructure and seller-excluded literary archives are excluded from the asset count. All 141 projects are linked to distinct private repositories. Source-side identity records confirm 121 portfolio assignments. TA-IP-122–127 and TA-IP-129–142 retain provisional portfolio aliases.
+The public catalogue contains 141 individually identified software and research IP assets. Each asset has one current TA-IP reference, canonical project title and feminine reference name. Individual presentations link to the asset dossier, factsheet PDF and product brief. Compatibility routes preserve earlier links without creating additional assets. Only the two public publication repositories are excluded. Private supporting assets are included for unique first-party scope only. All 141 projects are linked to distinct private repositories. Source-side identity records confirm 121 portfolio assignments. TA-IP-122–127 and TA-IP-129–142 retain provisional portfolio aliases.
 
 ## Financial references
 
 All eight financial references are presented in EUR and indicative USD, with a dated exchange rate, stated cost assumptions, conditional scenarios and reproducible arithmetic. Individual asking references are seller inputs. Recreation estimates are assumed equivalent engineering costs, not recorded expenditure or an absolute minimum. Market value is not established; final consideration depends on the agreed work, rights and delivery. Portfolio totals are sums of individual references. The full-portfolio asking offer applies a fixed **10% discount** to the sum of current individual asking references for all listed projects acquired in one transaction. The amount updates with the catalogue. Selected groups are quoted separately, and availability, scope, rights and final consideration require written agreement.
 
-141 retained project sources: the 19 November individual seller references are preserved once, minus EUR 21,500 for the retired asset plus EUR 114,500 in separately scoped new work. Current combined asking references: EUR 25,959,000; reproduction references: EUR 109,141,500; full-portfolio offer: EUR 23,363,100. See [the dated reconciliation ledger](audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261129.json). Historical ledgers remain snapshots.
+127 retained project sources and 14 newly included private projects: the 29 November seller references of EUR 25,959,000 are preserved once, plus EUR 34,500 for new work in existing projects and EUR 209,000 for newly listed unique scope. Current combined asking references: EUR 26,202,500; reproduction references: EUR 109,954,500; full-portfolio offer: EUR 23,582,250. See [the dated reconciliation ledger](audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261209.json). Historical ledgers remain snapshots. All 127 existing main heads were compared; five changed and 122 were unchanged. Private product execution was not rerun.
 
 ## Controlled acquisition review
 
@@ -30,7 +30,7 @@ The current interface and publication generator use `assets/application-combinat
 
 ## Musk company-specific acquisition economics
 
-The existing [Strategic fit / Musk company contexts](https://thearchitect-max.github.io/MyProjects/musk.html#economic-case) page now includes a separately labelled buyer-side financial screening. It derives 14 SpaceX/xAI/Starlink assets, 26 unique workstream assets, and all 141 assets from the source-backed catalogues; estimates buyer cash-flow capacity and the alternative buy-versus-build threshold; and preserves all existing recreation and seller asking references. All buyer benefits and integration costs are transparent scenario inputs, not buyer evidence or certified market value. See [method, exact inputs and test boundaries](MUSK_STRATEGIC_ACQUISITION_ECONOMICS_2026-11-20.md).
+The existing [Strategic fit / Musk company contexts](https://thearchitect-max.github.io/MyProjects/musk.html#economic-case) page now includes a separately labelled buyer-side financial screening. It derives 14 SpaceX/xAI/Starlink assets, 26 unique workstream assets, and all 141 assets from the source-backed catalogues; estimates buyer cash-flow capacity and the alternative buy-versus-build threshold; and derives current recreation and seller asking references from the authoritative catalogue. All buyer benefits and integration costs are transparent scenario inputs, not buyer evidence or certified market value. See [method, exact inputs and test boundaries](MUSK_STRATEGIC_ACQUISITION_ECONOMICS_2026-11-20.md).
 
 ## Portfolio-wide complete product realization commitment
 
