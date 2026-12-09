@@ -42,6 +42,11 @@ def validate():
    assert url.path.startswith('/MyProjects/'),(relative,link);target=ROOT/unquote(url.path.removeprefix('/MyProjects/'))
    if target.is_dir() or url.path.endswith('/'):target=target/'index.html'
    assert target.is_file(),(relative,link);links+=1
+ from xml.etree import ElementTree as ET
+ ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+ locs=[e.text for e in ET.parse(ROOT/'displays/sitemap.xml').findall('s:url/s:loc',ns)]
+ assert len(locs)==len(set(locs))==142
+ assert set(locs)=={'https://thearchitect-max.github.io/MyProjects/displays/'}|{a['displayUrl'] for a in data['projects']}
  aliases=json.loads((ROOT/'assets/route-aliases.json').read_text())['aliases'];assert len(aliases)==len({a['legacySlug'] for a in aliases}) and len(aliases)>=9
  for a in aliases:
   assert set(a)=={'ref','legacySlug','slug'}

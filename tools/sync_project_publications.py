@@ -227,3 +227,9 @@ with (R/'displays/price-reconciliation.csv').open('w',encoding='utf-8-sig',newli
   x=bychange.get(a['ref'],{});v=P[a['ref']]['values'];da=x.get('askingIncrementEUR',0);dr=x.get('recreationIncrementEUR',0)
   scope='; '.join(y['scope'] for b in x.get('additionalWork',[]) for y in b['workPackages']) or x.get('reason','No new charged work in this review.')
   w.writerow([a['ref'],a['title'],v['sellerAskEUR']-da,da,v['sellerAskEUR'],v['replacementCostEUR']-dr,dr,v['replacementCostEUR'],x.get('decision','BASELINE_PLUS_SCOPED_WORK' if da else 'BASELINE_RETAINED'),scope,x.get('acceptance','NO_NEW_ACCEPTANCE_CLAIM')])
+
+# Keep the display sitemap aligned with canonical product routes, not old profile URLs.
+from xml.sax.saxutils import escape as xml_escape
+urls=[BASE+"displays/"]+[a["displayUrl"] for a in c["projects"]]
+assert len(urls)==len(set(urls))
+(R/"displays/sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml_escape(u)+'</loc></url>' for u in urls)+'</urlset>\n')
