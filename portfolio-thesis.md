@@ -6,9 +6,9 @@
 
 The portfolio represents an extensive collection of independently initiated software engineering and research projects spanning advanced computational technologies, artificial intelligence, autonomous systems, scientific modeling, digital infrastructure, and specialized engineering applications.
 
-As of December 9, 2026, the identity register contains **141 private software and research IP asset candidates**. There are 141 individually assessed seller asking references; twenty portfolio aliases remain provisional pending source-side identity registration.
+As of December 9, 2026, the identity register contains **141 private software and research IP asset candidates**. There are 141 individually assessed seller asking references; all 141 feminine portfolio aliases are verified in the respective source repositories.
 
-**Catalogue scope:** Each of the **141 assets** is associated with one private source repository and one unique feminine portfolio alias. Source identity was previously confirmed for 121; twenty portfolio IDs remain provisional. Only the two public publication repositories are excluded. Private supporting work is priced separately without duplicating underlying assets. The agreed first-party work, rights and transfer perimeter govern each acquisition.
+**Catalogue scope:** Each of the **141 assets** is associated with one private source repository and one unique feminine portfolio alias. All 141 source identities were verified against the central register on 9 December 2026. Only the two public publication repositories are excluded. Private supporting work is priced separately without duplicating underlying assets. The agreed first-party work, rights and transfer perimeter govern each acquisition.
 
 The portfolio is characterized by technological diversity, independently managed development initiatives, and an overarching emphasis on intellectual property creation, engineering methodologies, and long-term technological independence.
 
