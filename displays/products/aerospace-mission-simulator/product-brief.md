@@ -86,7 +86,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 216,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 
 ## Individual source review
@@ -95,7 +95,7 @@ Reviewed first-party work: Mission routes, leg estimates and aerospace simulatio
 
 Remaining limits: Not flight-tested, certified, hardware-calibrated or operationally safe; new complete v2.9 checkout qualification must be distinguished from v2.8 historical PASS.
 
-Price decision: Retain the published EUR 216,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

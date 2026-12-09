@@ -85,7 +85,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 650,000; add EUR 6,000 for Evidence-selected provider routing and admission rules. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Evidence-selected provider routing and admission rules — 200 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -95,7 +95,7 @@ Reviewed first-party work: Audio model staging and production request domain; Di
 
 Remaining limits: No production-admitted default provider or full licensed model stack; ACE-Step prequalification is not serving approval, DiffRhythm restrictions remain; A34 is not merged.
 
-Price decision: Preserved seller asking baseline EUR 650,000; add EUR 6,000 for Evidence-selected provider routing and admission rules. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

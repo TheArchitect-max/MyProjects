@@ -80,7 +80,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 19,000; add EUR 8,000 for Accessible same-origin decision UI and response-state handling. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Accessible same-origin decision UI and response-state handling — 260 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -90,7 +90,7 @@ Reviewed first-party work: Exact three-card poker rules and independent decision
 
 Remaining limits: Internal exhaustive agreement is bounded to admitted rules and does not establish external certification or a casino-beating system. The P2B interface is an open candidate; production hosting and customer readiness are unqualified.
 
-Price decision: Preserved seller asking baseline EUR 19,000; add EUR 8,000 for Accessible same-origin decision UI and response-state handling. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

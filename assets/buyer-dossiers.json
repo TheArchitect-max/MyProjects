@@ -1,7 +1,7 @@
 {
   "schema": "public-buyer-dossiers-1",
-  "basisDate": "2026-11-29",
-  "purpose": "Version, qualification, rights and handover information for initial acquisition review. Evidence applies to the identified edition and tested scope.",
+  "basisDate": "2026-12-09",
+  "purpose": "Current version, qualification, rights and delivery position for all 141 private project repositories. Supporting assets are distinct scoped work products; no duplicate game or software IP.",
   "definitions": {
     "purpose": "Seller-side evidence, transfer and acquisition-documentation readiness. This is not buyer due diligence and does not replace buyer-specific legal, technical, security or financial review.",
     "evidenceMaturity": {
@@ -41,10 +41,10 @@
   "projects": [
     {
       "ref": "TA-IP-001",
-      "version": "0.1.0",
-      "developmentEdition": "STELLA observation association, calibration, archive and CPU research implementation. Written first-party work; release acceptance remains unresolved.",
+      "version": "v0.6.11",
+      "developmentEdition": "",
       "productPosition": "A research workbench for organising aerial observations and retaining uncertain events for review.",
-      "offeredEdition": "The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
+      "offeredEdition": "Previously priced written development merged; additional evidence-replay tooling is separately budgeted. Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -79,10 +79,11 @@
         }
       ],
       "sellerConditions": [
-        "Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.",
         "Reconcile the identifier in development documentation with the authoritative portfolio identifier TA-IP-001 before freezing the delivery package.",
         "Complete the agreed component inventory, obligations review and recipient acceptance of the bounded software package.",
-        "Keep physical calibration, independently qualified annotations, field performance and the blocked v1.0/Horizon programme outside the demonstrated scope."
+        "Keep physical calibration, independently qualified annotations, field performance and the blocked v1.0/Horizon programme outside the demonstrated scope.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.",
+        "Freeze the agreed merged edition and review remaining field qualification separately."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -104,12 +105,10 @@
       },
       "productDetails": [
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Source review - 2026-12-09",
+          "text": "Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost.",
           "items": [
-            "Offered work: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
-            "Development: STELLA observation association, calibration, archive and CPU research implementation. Written first-party work; release acceptance remains unresolved.",
-            "Limits: Written STELLA development remains unmerged. Retained candidate evidence does not resolve independent field calibration, source-head qualification, physical observation claims, legal title or buyer acceptance."
+            "Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development."
           ]
         }
       ]
@@ -1646,10 +1645,10 @@
     },
     {
       "ref": "TA-IP-021",
-      "version": "3.36.0 · offline development acceptance",
-      "developmentEdition": "",
+      "version": "v3.37.0 / separate v3.38 written candidate",
+      "developmentEdition": "Separately scoped written development, acceptance unresolved.",
       "productPosition": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
-      "offeredEdition": "Agreed first-party 3.36.0 · offline development acceptance source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification. Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -1686,7 +1685,8 @@
       "sellerConditions": [
         "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
         "Verify intended-use technical and recipient acceptance; Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
-        "Review component obligations, transferable rights and independent security requirements."
+        "Review component obligations, transferable rights and independent security requirements.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -1720,12 +1720,10 @@
           ]
         },
         {
-          "title": "Source review - 29 November 2026",
-          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "title": "Source review - 2026-12-09",
+          "text": "Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification.",
           "items": [
-            "Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
-            "No separate open development candidate at the checked snapshot.",
-            "Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance."
+            "Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment."
           ]
         }
       ]
@@ -4279,10 +4277,10 @@
     },
     {
       "ref": "TA-IP-054",
-      "version": "0.18.0 · WP8 CPU accepted",
+      "version": "v0.21.0",
       "developmentEdition": "",
       "productPosition": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
-      "offeredEdition": "Agreed first-party 0.18.0 · WP8 CPU accepted source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance. No physical storage bound, external dataset admission or field qualification.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -4319,7 +4317,8 @@
       "sellerConditions": [
         "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
         "Verify intended-use technical and recipient acceptance; Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
-        "Review component obligations, transferable rights and independent security requirements."
+        "Review component obligations, transferable rights and independent security requirements.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -4353,12 +4352,10 @@
           ]
         },
         {
-          "title": "Source review - 29 November 2026",
-          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "title": "Source review - 2026-12-09",
+          "text": "File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance.",
           "items": [
-            "Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
-            "No separate open development candidate at the checked snapshot.",
-            "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified."
+            "No physical storage bound, external dataset admission or field qualification."
           ]
         }
       ]
@@ -6085,10 +6082,10 @@
     },
     {
       "ref": "TA-IP-077",
-      "version": "2.9.18 · bounded CPU research software",
+      "version": "P3t R7",
       "developmentEdition": "",
       "productPosition": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
-      "offeredEdition": "Agreed first-party 2.9.18 · bounded CPU research software source, documentation and retained evidence; subject to separate rights and recipient acceptance.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -6125,7 +6122,8 @@
       "sellerConditions": [
         "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
         "Verify intended-use technical and recipient acceptance; Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
-        "Review component obligations, transferable rights and independent security requirements."
+        "Review component obligations, transferable rights and independent security requirements.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -6159,12 +6157,10 @@
           ]
         },
         {
-          "title": "Source review - 29 November 2026",
-          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "title": "Source review - 2026-12-09",
+          "text": "Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records.",
           "items": [
-            "Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
-            "No separate open development candidate at the checked snapshot.",
-            "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed."
+            "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification."
           ]
         }
       ]
@@ -7410,10 +7406,10 @@
     },
     {
       "ref": "TA-IP-094",
-      "version": "V13 active product / R22 practice / V17 S1I source qualification",
-      "developmentEdition": "V17 S1J empirical alignment and bounded acoustic research through R66; separate written candidate, source admission and promotion HOLD.",
+      "version": "Separate written V17 development candidate",
+      "developmentEdition": "Separately scoped written development, acceptance unresolved.",
       "productPosition": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
-      "offeredEdition": "Agreed first-party main work and separately identified written candidate, distinct source manifests and acceptance status; further work and third-party entitlements excluded.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -7450,7 +7446,8 @@
       "sellerConditions": [
         "Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.",
         "Verify intended-use technical and recipient acceptance; V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
-        "Review component obligations, transferable rights and independent security requirements."
+        "Review component obligations, transferable rights and independent security requirements.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions."
       ],
       "buyerConditions": [
         "Independent legal ownership/title opinion not performed by this internal audit.",
@@ -7484,12 +7481,10 @@
           ]
         },
         {
-          "title": "Source review - 29 November 2026",
-          "text": "Source references and new first-party implementation reconciled against the previous publication.",
+          "title": "Source review - 2026-12-09",
+          "text": "Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.",
           "items": [
-            "Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
-            "V17 S1J empirical alignment and bounded acoustic research through R66; separate written candidate, source admission and promotion HOLD.",
-            "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed."
+            "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope."
           ]
         }
       ]
@@ -8722,10 +8717,10 @@
     },
     {
       "ref": "TA-IP-110",
-      "version": "0.18.0 / merged S1-WP3 bounded public-source collector",
+      "version": "W2C7-Q / bounded research baseline",
       "developmentEdition": "",
       "productPosition": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
-      "offeredEdition": "Existing first-party main-source work: Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software. Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance. No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -8762,7 +8757,8 @@
       "sellerConditions": [
         "Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.",
         "Freeze the exact first-party research-software edition, delivery manifest and rights.",
-        "Qualify numerical methods and scientific assumptions for the recipient use; software checks do not validate physical claims."
+        "Qualify numerical methods and scientific assumptions for the recipient use; software checks do not validate physical claims.",
+        "Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions."
       ],
       "buyerConditions": [],
       "qualificationObjectives": [
@@ -8789,12 +8785,10 @@
           ]
         },
         {
-          "title": "Source review - 19 November 2026",
-          "text": "Current main and open development source identities reconciled with the retained project-specific inspection.",
+          "title": "Source review - 2026-12-09",
+          "text": "New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance.",
           "items": [
-            "Offered work: Existing first-party main-source work: Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software. Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.",
-            "Development: No open development candidate at the reviewed snapshot.",
-            "Limits: Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress."
+            "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD."
           ]
         }
       ]
@@ -10095,6 +10089,986 @@
             "Offered work: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.",
             "Development: Accessible same-origin decision UI and response-state handling. Written first-party work; release acceptance remains unresolved.",
             "Limits: Internal exhaustive agreement is bounded to admitted rules and does not establish external certification or a casino-beating system. The P2B interface is an open candidate; production hosting and customer readiness are unqualified."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-129",
+      "version": "P0 specification candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Governance specification for evidence-led engineering, research and controlled development.",
+      "offeredEdition": "Unique present work only: Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "P0 HOLD; no accepted executable engine or service."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "P0 HOLD; no accepted executable engine or service."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Governance specification for evidence-led engineering, research and controlled development.",
+          "items": [
+            "P0 HOLD; no accepted executable engine or service."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-130",
+      "version": "P3-WP4 R7 bounded synthesis acceptance",
+      "developmentEdition": "",
+      "productPosition": "Research platform for bounded specification-driven discovery, candidate search and verification.",
+      "offeredEdition": "Unique present work only: Representation, contracts and bounded expression evaluation; Search, indexing and native acceleration; Restricted solver integration and independent replay; Benchmark and resource comparison infrastructure; Bounded certificate, strategy and interface work; Qualification, regression and documentation",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "V",
+          "criterion": "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E3",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Research platform for bounded specification-driven discovery, candidate search and verification.",
+          "items": [
+            "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-131",
+      "version": "R0 accepted; R1 offline core candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Provider-neutral integration architecture with an initial offline execution core and policy contracts.",
+      "offeredEdition": "Unique present work only: R0 architecture, governance and integration specifications; R1 offline contracts, execution core and qualification",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Provider-neutral integration architecture with an initial offline execution core and policy contracts.",
+          "items": [
+            "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-132",
+      "version": "WP11C1 / 2D campaign design qualification",
+      "developmentEdition": "",
+      "productPosition": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation.",
+      "offeredEdition": "Unique present work only: Original core game and mechanics foundation; Campaign systems and tactical rules; Authored environments and campaign layout; Original visual production and design tooling; Distinct design simulation and qualification work; Current design documentation and bounded delivery preparation",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "P",
+          "criterion": "Overall design and production remain HOLD. No finished commercial game or independent 3D product included."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E2",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Overall design and production remain HOLD. No finished commercial game or independent 3D product included."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation.",
+          "items": [
+            "Overall design and production remain HOLD. No finished commercial game or independent 3D product included."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-133",
+      "version": "D2-06c accepted scoped vertical slice",
+      "developmentEdition": "",
+      "productPosition": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions.",
+      "offeredEdition": "Unique present work only: Narrative world, simulation and game-state foundations; Independent 2D engine, navigation and interaction; Original artwork generation and visual consistency tooling; Lighting, civic interaction and investigative systems; Vertical slice, tutorial and persistence; Bounded verification and delivery engineering",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "P",
+          "criterion": "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E2",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions.",
+          "items": [
+            "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-134",
+      "version": "P0/P1 v0.1.0 written candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Product-development and commercial-realization research architecture with an initial offline dossier validator.",
+      "offeredEdition": "Unique present work only: Product charter, research and data contracts; Offline dossier and coverage implementation; Regression and qualification preparation",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Product-development and commercial-realization research architecture with an initial offline dossier validator.",
+          "items": [
+            "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-135",
+      "version": "v1.0.0rc4 / P10 WP3 private engineering acceptance",
+      "developmentEdition": "",
+      "productPosition": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+      "offeredEdition": "Unique present work only: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "V",
+          "criterion": "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E3",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+          "items": [
+            "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-136",
+      "version": "Physical design research and concept definition",
+      "developmentEdition": "",
+      "productPosition": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints.",
+      "offeredEdition": "Unique present work only: Original spatial concept and design canon; Human-use and preliminary engineering specifications; Design research, risks and documentation",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints.",
+          "items": [
+            "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-137",
+      "version": "Private acquisition-documentation and portfolio review tooling",
+      "developmentEdition": "",
+      "productPosition": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+      "offeredEdition": "Unique present work only: Unique portfolio record and reference tooling; Independent validation and reconciliation utilities; Distinct acquisition workflow documentation",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "P",
+          "criterion": "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E2",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+          "items": [
+            "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-138",
+      "version": "P0 accepted; P1 asset-registry candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Commercial intelligence research architecture with a written offline asset-registry implementation.",
+      "offeredEdition": "Unique present work only: P0 original commercial and governance specification; P1 registry, CLI and validation candidate",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Commercial intelligence research architecture with a written offline asset-registry implementation.",
+          "items": [
+            "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-139",
+      "version": "R9/R10 bounded native baseline; remediation candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Offline Git-history exploration and visual analysis tool with local interactive output.",
+      "offeredEdition": "Unique present work only: Git history traversal, analysis and data model; Interactive viewer and navigation; Export and offline packaging; Security boundary, native qualification and documentation; Separate written offline-locality remediation candidate",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "V",
+          "criterion": "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E3",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Offline Git-history exploration and visual analysis tool with local interactive output.",
+          "items": [
+            "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-140",
+      "version": "D09 qualified; D10 lighting candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt.",
+      "offeredEdition": "Unique present work only: Original mechanics, scores and game-state engine; Player experience, accessibility and replay controls; Original visual and acoustic production work; Cinematic, campaign and presentation integration; Native qualification, delivery and documentation; Separate D10 lighting candidate",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "P",
+          "criterion": "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E2",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt.",
+          "items": [
+            "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-141",
+      "version": "R0 foundation documentation candidate",
+      "developmentEdition": "Separately identified written candidate; acceptance unresolved.",
+      "productPosition": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan.",
+      "offeredEdition": "Unique present work only: Original architecture and interface definitions; Privacy, risk and governance specification; Phased research and structural verification material",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan.",
+          "items": [
+            "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists."
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "TA-IP-142",
+      "version": "Studio organisation and independent catalogue documentation",
+      "developmentEdition": "",
+      "productPosition": "Game-studio development and presentation framework for original premium artistic 2D game IP.",
+      "offeredEdition": "Unique present work only: Original studio strategy and production standards; Standalone showcase and portfolio presentation; IP boundary and catalogue governance",
+      "transferPosition": "Scope closure required",
+      "assessmentCriteria": [
+        {
+          "axis": "technicalMaturity",
+          "label": "Technical scope",
+          "grade": "R",
+          "criterion": "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded."
+        },
+        {
+          "axis": "evidenceMaturity",
+          "label": "Evidence and validation",
+          "grade": "E1",
+          "criterion": "Documentary source review and identified source-native records; no fresh independent execution."
+        },
+        {
+          "axis": "ipRightsMaturity",
+          "label": "Rights and component obligations",
+          "grade": "R0",
+          "criterion": "Independent rights and dependency clearance not established."
+        },
+        {
+          "axis": "commercialMaturity",
+          "label": "Commercial basis",
+          "grade": "C2",
+          "criterion": "Scoped seller asking estimate and disclosed arithmetic; no established market value."
+        },
+        {
+          "axis": "transferReadiness",
+          "label": "Delivery and handover",
+          "grade": "T1",
+          "criterion": "Delivery edition and component obligations require recipient review."
+        }
+      ],
+      "sellerConditions": [
+        "Agree exact first-party delivery edition, transfer rights and manifest.",
+        "Close or explicitly retain the listed qualification boundaries.",
+        "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded."
+      ],
+      "buyerConditions": [
+        "Independent legal title, freedom-to-operate and security qualification not established."
+      ],
+      "qualificationObjectives": [
+        "Review the presently identified work and agree project-specific acceptance before deployment or transfer."
+      ],
+      "rightsPosition": "Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.",
+      "componentEvidence": {
+        "dependencyManifestIdentified": false,
+        "dependencyLockIdentified": false,
+        "componentInventoryIdentified": false,
+        "licenceNoticesIdentified": false,
+        "thirdPartyDisclosureIdentified": false,
+        "securityDocumentationIdentified": false,
+        "interpretation": "No completed release-specific component or legal clearance is established by this catalogue review."
+      },
+      "productDetails": [
+        {
+          "title": "Source review - 2026-12-09",
+          "text": "Game-studio development and presentation framework for original premium artistic 2D game IP.",
+          "items": [
+            "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded."
           ]
         }
       ]

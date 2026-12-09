@@ -17,7 +17,7 @@ def validate():
  data=json.loads((ROOT/'assets/buyer-catalogue.json').read_text());assert set(data)=={'schema','brand','currency','categories','buyerGroups','projects'}
  for c in data['categories']:assert set(c)=={'id','title','description'}
  for g in data['buyerGroups']:assert set(g)=={'id','title'}
- assert len(data['projects'])==len({x['ref'] for x in data['projects']})==len({x['referenceName'].casefold() for x in data['projects']})==127
+ assert len(data['projects'])==len({x['ref'] for x in data['projects']})==len({x['referenceName'].casefold() for x in data['projects']})==141
  for a in data['projects']:
   assert set(a)==FIELDS,a['ref'];assert len(a['potentialBuyers'])>=3 and len(a['capabilities'])>=3 and a['outputTypes'];assert a['askingReferenceEUR']>0
   for key in ['profileUrl','displayUrl','factsheetUrl','briefUrl']:
@@ -47,5 +47,5 @@ def validate():
   assert set(a)=={'ref','legacySlug','slug'}
   for folder in [ROOT/'projects',ROOT/'displays/products']:
    s=(folder/a['legacySlug']/'index.html').read_text();assert 'noindex,follow' in s and a['slug'] in s
- return dict(result='PASS',approvedPublicProjectRecords=127,perProjectSpecificBuyerProfiles=127,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=13,privateAssetPortfolioEntries=127,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
+ return dict(result='PASS',approvedPublicProjectRecords=141,perProjectSpecificBuyerProfiles=141,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=13,privateAssetPortfolioEntries=141,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
 if __name__=='__main__':print(json.dumps(validate(),indent=2))

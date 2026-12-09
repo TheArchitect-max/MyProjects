@@ -85,7 +85,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 75,000; add EUR 13,500 for Written tenant registry and durable static-job control plane. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Written tenant registry and durable static-job control plane — 420 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -95,7 +95,7 @@ Reviewed first-party work: Software AST, import and asset-engineering domain; In
 
 Remaining limits: Does not build, install or execute analyzed third-party source and records those gates NOT_RUN. No private SaaS account/tenant production service or independently cleared title/FTO/market price.
 
-Price decision: Preserved seller asking baseline EUR 75,000; add EUR 13,500 for Written tenant registry and durable static-job control plane. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

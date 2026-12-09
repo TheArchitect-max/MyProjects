@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 102,000; add EUR 4,500 for S03A rights-aware dataset screening and admission records. Added recreation allowance EUR 15,000, from 140 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - S03A rights-aware dataset screening and admission records — 140 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Network recovery planners and resilience graph models
 
 Remaining limits: The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.
 
-Price decision: Preserved seller asking baseline EUR 102,000; add EUR 4,500 for S03A rights-aware dataset screening and admission records. Added recreation allowance EUR 15,000, from 140 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 253,000; add EUR 7,500 for Independent replay admission and portable-archive verification controls. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Independent replay admission and portable-archive verification controls — 240 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Dynamics, uncertainty and parameter-profile models; E
 
 Remaining limits: The package still identifies 0.14.0; portable-archive WP1 is merged development. Independent replay admission is pending. Simulation output is not physical certification or evidence for speculative dynamics.
 
-Price decision: Preserved seller asking baseline EUR 253,000; add EUR 7,500 for Independent replay admission and portable-archive verification controls. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

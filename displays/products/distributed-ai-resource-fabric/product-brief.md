@@ -87,7 +87,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 500,000; add EUR 22,500 for Written distributed execution, model manifests, cgroup and GPU qualification tooling. Added recreation allowance EUR 75,500, from 700 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Written distributed execution, model manifests, cgroup and GPU qualification tooling — 700 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -97,7 +97,7 @@ Reviewed first-party work: Distributed workload and resource-control domain; Exe
 
 Remaining limits: Single T4 admission is not two-host distributed inference/VRAM pooling; pending multi-host tests and real worker failover remain unqualified.
 
-Price decision: Preserved seller asking baseline EUR 500,000; add EUR 22,500 for Written distributed execution, model manifests, cgroup and GPU qualification tooling. Added recreation allowance EUR 75,500, from 700 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

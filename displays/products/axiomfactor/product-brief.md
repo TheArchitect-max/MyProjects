@@ -84,7 +84,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 152,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 
 ## Individual source review
@@ -93,7 +93,7 @@ Reviewed first-party work: Factoring, order recovery and bounded cryptanalysis r
 
 Remaining limits: No demonstrated quantum cryptanalytic break of modern cryptography, no calibrated real quantum hardware performance; ECDLP/secp256k1 modules absent.
 
-Price decision: Retain the published EUR 152,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

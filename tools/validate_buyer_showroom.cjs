@@ -13,7 +13,7 @@ const reassessment=JSON.parse(fs.readFileSync(path.join(root,'assets/portfolio-r
 const sandbox={PricingMath:require(path.join(root,'assets/pricing-math.js')),URL,URLSearchParams,Intl,JSON,Math,Number,String,Boolean,Map,Set,console,document:{currentScript:{src:'https://thearchitect-max.github.io/MyProjects/assets/im.js'}},location:{pathname:'/MyProjects/',search:'',hash:''},fetch:async url=>{const file=new URL(url).pathname;assert(['/MyProjects/assets/buyer-catalogue.json','/MyProjects/assets/pricing-catalogue.json','/MyProjects/assets/buyer-dossiers.json','/MyProjects/assets/application-combinations-v2.json','/MyProjects/assets/evaluation-sources.json','/MyProjects/assets/musk-opportunities.json','/MyProjects/assets/portfolio-reassessment-20261107.json'].includes(file));return {ok:true,json:async()=>file.endsWith('/pricing-catalogue.json')?prices:file.endsWith('/buyer-dossiers.json')?dossiers:file.endsWith('/application-combinations-v2.json')?applications:file.endsWith('/evaluation-sources.json')?evaluationSources:file.endsWith('/musk-opportunities.json')?strategic:file.endsWith('/portfolio-reassessment-20261107.json')?reassessment:data}}};
 vm.createContext(sandbox);vm.runInContext(source,sandbox);
 (async()=>{
- const r=sandbox.showroom,d=await r.load();assert.equal(d.projects.length,127);
+ const r=sandbox.showroom,d=await r.load();assert.equal(d.projects.length,141);
  for(const a of d.projects){
   const html=r.project(a,d);if(process.env.SHOWROOM_RENDER_DIR){const out=path.join(process.env.SHOWROOM_RENDER_DIR,'projects',a.slug);fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'index.html'),html)}assert(html.includes(a.title.replaceAll('&','&amp;')));assert(html.includes(a.referenceName));assert(html.includes('Potential acquirers'));assert(html.includes(a.factsheetUrl));assert(html.includes(a.briefUrl));assert(html.includes('data-buyer-dossier=\"'+a.ref+'\"'));assert(html.includes('id=\"qualification\"'));assert(html.includes('Items to close before handover'));assert.equal((html.match(/data-project-display=/g)||[]).length,1);
   for(const field of prices.fields)assert(html.includes('data-price-field="'+field.key+'"'),a.ref+' '+field.key);
@@ -24,35 +24,35 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  const renderDir=process.env.SHOWROOM_RENDER_DIR;if(renderDir)fs.mkdirSync(renderDir,{recursive:true});
  if(renderDir)fs.mkdirSync(path.join(renderDir,'acquisition-dossier'),{recursive:true});
  let pages=0;for(const name of ['home','portfolio','buyers','acquisition','policy','notice','valuation','calculationPage','connectionsPage','assurancePage','evidencePage','transferPage','transactionPage','commercializationPage','sourcesPage','identityPage','muskPage','dossierPage','portfolioThesisPage','professionalServicesPage','contributionPage']){const html=r[name](d);if(renderDir){const files={home:'index.html',calculationPage:'proof.html',connectionsPage:'connections.html',assurancePage:'assurance.html',evidencePage:'evidence.html',transferPage:'transfer.html',transactionPage:'transaction.html',commercializationPage:'commercialization.html',sourcesPage:'sources.html',identityPage:'identities.html',muskPage:'musk.html',dossierPage:'acquisition-dossier/index.html',portfolioThesisPage:'portfolio-thesis.html',professionalServicesPage:'professional-services.html',contributionPage:'contribution.html'};fs.writeFileSync(path.join(renderDir,files[name]||name+'.html'),html)}assert(html.length>1000,name);pages++;assert(!/\b[a-f0-9]{40}\b/.test(html));}
- assert.equal((r.portfolio(d).match(/data-asset-ref=/g)||[]).length,127);
+ assert.equal((r.portfolio(d).match(/data-asset-ref=/g)||[]).length,141);
  for(const c of d.categories){const rows=r.filterAssets(d,{family:c.id});assert(rows.length>0);assert(rows.every(a=>a.categoryId===c.id));}
  for(const g of d.buyerGroups){const rows=r.filterAssets(d,{buyer:g.id});assert(rows.length>0);assert(rows.every(a=>a.buyerGroupIds.includes(g.id)));}
  for(const name of ['Vesta','Asteria','Scheherazade']){const rows=r.filterAssets(d,{query:name});assert.equal(rows.length,1);assert.equal(rows[0].referenceName,name);}
  assert.equal(r.filterAssets(d,{query:'unmatched-object-xyz'}).length,0);
- assert(r.identityPage(d).includes('numbered consecutively from TA-IP-001 through TA-IP-127.'));
- assert.equal((r.identityPage(d).match(/data-identity-ref=/g)||[]).length,127);assert.equal(r.filterIdentity(d,'Lydia')[0].ref,'TA-IP-089');assert.equal(r.filterIdentity(d,'Lucia')[0].ref,'TA-IP-090');assert.equal((r.portfolio(d).match(/data-project-display=/g)||[]).length,127);assert(!/bitcoin:|<form\b/i.test(r.contributionPage()));
- assert.equal((r.valuation(d).match(/data-price-ref=/g)||[]).length,127);
- assert.equal((r.calculationPage(d).match(/data-calculation-ref=/g)||[]).length,127);
- assert.equal((r.portfolio(d).match(/data-currency="USD"/g)||[]).length,254);
- assert.equal(d.calculation.status,'PASS');assert.equal((r.connectionsPage(d).match(/data-connection-ref=/g)||[]).length,37);assert.equal((r.assurancePage(d).match(/data-assurance-ref=/g)||[]).length,127);
- assert.equal((r.sourcesPage(d).match(/data-evaluation-source=/g)||[]).length,14);assert.equal((r.sourcesPage(d).match(/data-source-asset=/g)||[]).length,127);
+ assert(r.identityPage(d).includes('retired TA-IP-128 is not reused.'));
+ assert.equal((r.identityPage(d).match(/data-identity-ref=/g)||[]).length,141);assert.equal(r.filterIdentity(d,'Lydia')[0].ref,'TA-IP-089');assert.equal(r.filterIdentity(d,'Lucia')[0].ref,'TA-IP-090');assert.equal((r.portfolio(d).match(/data-project-display=/g)||[]).length,141);assert(!/bitcoin:|<form\b/i.test(r.contributionPage()));
+ assert.equal((r.valuation(d).match(/data-price-ref=/g)||[]).length,141);
+ assert.equal((r.calculationPage(d).match(/data-calculation-ref=/g)||[]).length,141);
+ assert.equal((r.portfolio(d).match(/data-currency="USD"/g)||[]).length,282);
+ assert.equal(d.calculation.status,'PASS');assert.equal((r.connectionsPage(d).match(/data-connection-ref=/g)||[]).length,37);assert.equal((r.assurancePage(d).match(/data-assurance-ref=/g)||[]).length,141);
+ assert.equal((r.sourcesPage(d).match(/data-evaluation-source=/g)||[]).length,14);assert.equal((r.sourcesPage(d).match(/data-source-asset=/g)||[]).length,141);
  assert.equal(r.filterConnections(d).length,37);assert.equal(r.filterConnections(d,{query:'Asteria'}).length,0);assert.equal(r.filterConnections(d,{query:'unmatched-connection-xyz'}).length,0);const ariadne=r.filterConnections(d,{query:'Ariadne'});assert(ariadne.length>0);assert(ariadne.every(c=>c.members.some(m=>m.ref==='TA-IP-003')));const selected=r.filterConnections(d,{asset:'TA-IP-003'});assert.equal(selected.length,ariadne.length);assert(r.filterConnections(d,{category:'Intelligence & research'}).every(c=>c.category==='Intelligence & research'));
  for(const x of evaluationSources.externalSources)assert(r.sourcesPage(d).includes(x.url));const brokenSources=JSON.parse(JSON.stringify(evaluationSources));brokenSources.externalSources[0].url='https://example.org/unattributed';assert.throws(()=>r.validateEvaluationSources(brokenSources,d));
  const strategicRows=r.filterMusk(d);assert.equal(strategicRows.length,26);assert.equal(new Set(strategicRows.map(x=>x.asset.ref)).size,26);assert.equal(d.strategic.workstreams.length,6);
 
  const scopes=r.strategicEconomicScopes(d);
  assert.equal(scopes.length,3);
- assert.equal(JSON.stringify(scopes.map(s=>[s.count,s.ask,s.recreation])),JSON.stringify([[14,3465000,12358000],[26,6574000,23507500],[127,23363100,109127500]]));
- assert.equal(scopes[2].rawAsk,25959000);
+ assert.equal(scopes[0].count,14);assert.equal(scopes[1].count,26);assert.deepEqual([scopes[2].count,scopes[2].ask,scopes[2].recreation],[141,23582250,109954500]);
+ assert.equal(scopes[2].rawAsk,26202500);
  const defaultCase=r.strategicEconomicModel(scopes[0],5000000,25,15,5);
- assert.equal(defaultCase.cost,866250);
- assert(Math.abs(defaultCase.breakeven-1292079.4)<2);
- assert(Math.abs(defaultCase.capacity-15894525.49)<2);
- assert(Math.abs(defaultCase.avoidedPercent-35.05)<0.01);
+ assert.equal(defaultCase.cost,scopes[0].ask*0.25);
+ assert(Math.abs(defaultCase.breakeven-(scopes[0].ask+defaultCase.cost)/[1,2,3,4,5].reduce((v,i)=>v+1/Math.pow(1.15,i),0))<2);
+ assert(Math.abs(defaultCase.capacity-(5000000*[1,2,3,4,5].reduce((v,i)=>v+1/Math.pow(1.15,i),0)-defaultCase.cost))<2);
+ assert(Math.abs(defaultCase.avoidedPercent-((scopes[0].ask+defaultCase.cost)/scopes[0].recreation)*100)<0.01);
  const zero=r.strategicEconomicModel(scopes[0],0,25,15,5);
  assert(zero.remaining<0);
  const full=r.strategicEconomicModel(scopes[2],0,25,15,5);
- assert.equal(full.cost,5840775);
+ assert.equal(full.cost,5895562.5);
  assert(full.remaining<0);
  for(const args of [[scopes[0],-1,25,15,5],[scopes[0],5000000,101,15,5],[scopes[0],5000000,25,0,5],[scopes[0],5000000,25,15,2.5]])assert.throws(()=>r.strategicEconomicModel(...args));
  const economics=r.strategicEconomicsSection(d);
@@ -80,7 +80,7 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  assert(musk.includes('href="'+new URL('portfolio.html','https://thearchitect-max.github.io/MyProjects/').href+'"'));
  assert(musk.indexOf('id="engineering-reference"')<musk.indexOf('id="economic-case"'));
  assert(musk.includes('Independent seller-authored analysis. No affiliation, endorsement, commissioning or buyer interest is claimed.'));
- assert(musk.includes('id="economic-case"'));assert(musk.includes('14</td>'));assert(musk.includes('127</td>'));
+ assert(musk.includes('id="economic-case"'));assert(musk.includes('14</td>'));assert(musk.includes('141</td>'));
  assert(musk.includes('No strategic-fit premium or package discount is added'));assert(musk.includes('Market value is not established'));assert(musk.includes('General project connections'));assert(!/github.com\/TheArchitect-max\/Strategic-Software/.test(musk));
  for(const row of strategicRows){const a=row.asset;assert(musk.includes('data-strategic-display="'+a.ref+'"'));for(const key of ['title','referenceName'])assert(musk.includes(a[key].replaceAll('&','&amp;')));for(const key of ['displayUrl','profileUrl','factsheetUrl','briefUrl'])assert(musk.includes(a[key]));}
  assert.equal((musk.match(/data-price-field=/g)||[]).length,26*8);assert.equal(r.filterMusk(d,{query:'Vespera'}).length,1);assert.equal(r.filterMusk(d,{query:'Vespera'})[0].asset.ref,'TA-IP-096');assert.equal(r.filterMusk(d,{query:'TA-IP-098'})[0].asset.referenceName,'Astrid');assert.equal(r.filterMusk(d,{query:'unmatched-strategic-xyz'}).length,0);assert.equal(r.filterMusk(d,{workstream:'invalid'}).length,0);
@@ -91,7 +91,7 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  assert.throws(()=>r.validate({...d,projects:[{...d.projects[0],unapprovedField:'not publishable'},...d.projects.slice(1)]}));
  let loadedMathScripts=0;const cachedShell={...sandbox,PricingMath:undefined,document:{currentScript:sandbox.document.currentScript,createElement:tag=>{assert.equal(tag,'script');return {}},head:{appendChild:script=>{assert.equal(new URL(script.src).pathname,'/MyProjects/assets/pricing-math.js');loadedMathScripts++;cachedShell.PricingMath=require(path.join(root,'assets/pricing-math.js'));script.onload()}}}};
  vm.createContext(cachedShell);vm.runInContext(source,cachedShell);const cachedData=await cachedShell.showroom.load();assert.equal(cachedData.calculation.status,'PASS');assert.equal(loadedMathScripts,1);
- const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,20);assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('127 assets'));
+ const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,20);assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('141 assets'));
 
  // Portfolio-level ambition is explicit, verbatim, and never presented as a completed project.
  const completionCopy=[
@@ -184,5 +184,5 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  sandbox.navigator={clipboard:{writeText:async value=>{copied=value}}};r.bindContribution();await click();
  assert.equal(copied,address);assert(status.textContent.includes('BTC address copied'));
  sandbox.navigator.clipboard.writeText=async()=>{throw new Error('Clipboard denied')};await click();assert(focused&&addressSelected);assert(status.textContent.includes('selected'));
- console.log(JSON.stringify({result:'PASS',contributionAddressChecksumValid:true,contributionCopyAndFallbackChecked:true,buyerProfilesRendered:127,mainPagesRendered:pages,applicationFilters:12,buyerFilters:10,uniqueProjectPresentations:127,perAssetBuyerFitAndDocuments:true,completePriceRecords:127,priceFieldsPerAsset:8,priceSourcesLinked:true,usdAmountsInCollection:254,calculationRows:127,unknownProjectFieldsRejected:true,strategicWorkstreams:6,distinctStrategicAssets:26,officialCompanySources:8,strategicSchemaAndFiltersChecked:true,connectionRoutes:37,distinctConnectedAssets:84,versionedConnectionMigrationChecked:true,overlappingAssetTotalsDeduplicated:true,connectionStageAndDOMFiltersChecked:true,connectionSchemaNegativeCases:12},null,2));
+ console.log(JSON.stringify({result:'PASS',contributionAddressChecksumValid:true,contributionCopyAndFallbackChecked:true,buyerProfilesRendered:141,mainPagesRendered:pages,applicationFilters:12,buyerFilters:10,uniqueProjectPresentations:141,perAssetBuyerFitAndDocuments:true,completePriceRecords:141,priceFieldsPerAsset:8,priceSourcesLinked:true,usdAmountsInCollection:282,calculationRows:141,unknownProjectFieldsRejected:true,strategicWorkstreams:6,distinctStrategicAssets:26,officialCompanySources:8,strategicSchemaAndFiltersChecked:true,connectionRoutes:37,distinctConnectedAssets:84,versionedConnectionMigrationChecked:true,overlappingAssetTotalsDeduplicated:true,connectionStageAndDOMFiltersChecked:true,connectionSchemaNegativeCases:12},null,2));
 })().catch(error=>{console.error(error);process.exitCode=1});

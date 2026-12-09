@@ -86,7 +86,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 64,000; add EUR 5,500 for Evaluator handoff, absent-evidence handling and admission contracts. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Evaluator handoff, absent-evidence handling and admission contracts — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -96,7 +96,7 @@ Reviewed first-party work: Structural causal models and intervention analysis; E
 
 Remaining limits: Historical multi-domain Q2 prediction-improvement goal NOT_MET; external real prospective evaluation, authentic data custody and scientific independent superiority remain open. PR #43 not merged.
 
-Price decision: Preserved seller asking baseline EUR 64,000; add EUR 5,500 for Evaluator handoff, absent-evidence handling and admission contracts. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

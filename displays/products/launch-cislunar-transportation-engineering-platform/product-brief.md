@@ -85,7 +85,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 15,000; add EUR 11,500 for Stateful refuelling, depot inventory and multi-launch departure gates. Added recreation allowance EUR 38,500, from 360 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Stateful refuelling, depot inventory and multi-launch departure gates — 360 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -95,7 +95,7 @@ Reviewed first-party work: Cislunar mission stages and trajectory models; Archit
 
 Remaining limits: Not flight-qualified trajectory, hardware performance, launch cadence, measured reliability, mission safety or commercially modeled feasibility.
 
-Price decision: Preserved seller asking baseline EUR 15,000; add EUR 11,500 for Stateful refuelling, depot inventory and multi-launch departure gates. Added recreation allowance EUR 38,500, from 360 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

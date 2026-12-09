@@ -2,13 +2,13 @@
 
 TA-IP-054 | Reference name: Aurelia
 
-Assessment date: 2026-11-29
+Assessment date: 2026-12-09
 
 ## Product overview
 
 Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Benchmark source and admission integrity, replay and evidence review; Bounded observation ingestion, journalling and segmented persistence; Transactional local segment orchestration, idempotency and audit.
 
-Identified edition: 0.18.0 · WP8 CPU accepted
+Identified edition: v0.21.0
 
 Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
 
@@ -28,6 +28,7 @@ Signal intelligence and maintenance research with qualified benchmark admission,
 - Benchmark source and admission integrity, replay and evidence review
 - Bounded observation ingestion, journalling and segmented persistence
 - Transactional local segment orchestration, idempotency and audit
+- File intake, bounded local intake service and persistent storage-governance improvements
 
 ## Output types
 
@@ -39,6 +40,7 @@ Signal intelligence and maintenance research with qualified benchmark admission,
 
 - Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- No physical storage bound, external dataset admission or field qualification.
 
 ## Acquisition evidence profile
 
@@ -48,7 +50,7 @@ Signal intelligence and maintenance research with qualified benchmark admission,
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Agreed first-party 0.18.0 · WP8 CPU accepted source, documentation and retained evidence; subject to separate rights and recipient acceptance.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance. No physical storage bound, external dataset admission or field qualification.
 
 Development: No separate open candidate at the reviewed snapshot.
 
@@ -57,6 +59,7 @@ Development: No separate open candidate at the reviewed snapshot.
 - Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
 - Verify intended-use technical and recipient acceptance; Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
 - Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
@@ -70,16 +73,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 448,500 | 491,915 |
-| Negotiation reference - low | 358,800 | 393,532 |
-| Negotiation reference - high | 564,375 | 619,007 |
-| Recreation cost estimate | 1,879,500 | 2,061,436 |
-| Marketability cost scenario | 2,269,496 | 2,489,183 |
-| Monetisation cost scenario | 2,791,058 | 3,061,232 |
-| Risk-adjusted strategic reference | 2,289,777 | 2,511,427 |
-| Weighted economic reference | 2,283,408 | 2,504,442 |
+| Seller asking reference | 452,500 | 496,302 |
+| Negotiation reference - low | 362,000 | 397,042 |
+| Negotiation reference - high | 569,375 | 624,491 |
+| Recreation cost estimate | 1,893,000 | 2,076,242 |
+| Marketability cost scenario | 2,285,798 | 2,507,063 |
+| Monetisation cost scenario | 2,811,105 | 3,083,220 |
+| Risk-adjusted strategic reference | 2,306,224 | 2,529,466 |
+| Weighted economic reference | 2,299,809 | 2,522,431 |
 
-Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -87,17 +90,18 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 - Benchmark integrity and reference replay; External source qualification and benchmark admission; Bounded industrial observation intake; Persistent observation journal; Segmented observation packages and verification; Transactional segment orchestration and idempotent recovery; Integrated regression, concurrency and release qualification — 736 assumed hours; NEW_MAIN_DELTA_20261129
+- File ingestion; Local intake service; Storage governance; Integrated verification — 128 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance.
+Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance. Additional work: File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance.
 
-Remaining limits: Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
+Remaining limits: No physical storage bound, external dataset admission or field qualification.
 
-Price decision: Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Price decision: Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

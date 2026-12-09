@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 100,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 
 ## Individual source review
@@ -92,7 +92,7 @@ Reviewed first-party work: Protein structure registration, parsing and model-evi
 
 Remaining limits: No qualified protein folding/binding, therapeutic efficacy, clinical safety, target blockade or Gate 1 closure.
 
-Price decision: Retain the published EUR 100,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

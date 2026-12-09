@@ -1,8 +1,8 @@
 {
   "schema": "public-pricing-1",
-  "basisDate": "2026-11-29",
+  "basisDate": "2026-12-09",
   "currency": "EUR",
-  "statement": "Seller asking references for 127 existing independent AS IS assets. The 19 November 2026 prices of retained assets are preserved; separately scoped new first-party work is added and the retired asset is removed. EUR is authoritative; market value is not established.",
+  "statement": "Seller asking references for all 141 accessible private project repositories; historical retained price anchors preserved and separately scoped additional work added. Supporting assets include unique work only. EUR authoritative; market value not established.",
   "fields": [
     {
       "key": "sellerAskEUR",
@@ -46,14 +46,14 @@
     }
   ],
   "portfolio": {
-    "sellerAskEUR": 25959000,
-    "negotiationLowEUR": 20740500,
-    "negotiationHighEUR": 32501750,
-    "replacementCostEUR": 109127500,
-    "marketComparableProxyEUR": 123026294,
-    "incomeLicensingProxyEUR": 144284578,
-    "probabilityAdjustedStrategicValueEUR": 134120776,
-    "triangulatedEconomicReferenceEUR": 127686326
+    "sellerAskEUR": 26202500,
+    "negotiationLowEUR": 20935300,
+    "negotiationHighEUR": 32806125,
+    "replacementCostEUR": 109954500,
+    "marketComparableProxyEUR": 123814542,
+    "incomeLicensingProxyEUR": 145103488,
+    "probabilityAdjustedStrategicValueEUR": 134802901,
+    "triangulatedEconomicReferenceEUR": 128453250
   },
   "displayCurrency": {
     "base": "EUR",
@@ -229,7 +229,7 @@
       }
     ],
     "coordinationToolingAllowance": 0.15,
-    "lowestCostPolicy": "Retain published 19 November seller references once for surviving assets; add distinct first-party work at assumed EUR 94/hour plus 15%, rounded down to EUR 500; asking additions are 30% rounded down to EUR 500. No portfolio target or independent valuation.",
+    "lowestCostPolicy": "Retain published 29 November seller references once for existing assets; add distinct first-party work or price newly included distinct work from zero at EUR 94/hour plus 15%, rounded down to EUR 500; asking additions are 30% rounded down to EUR 500. No target total.",
     "assumptions": [
       "Engineering-equivalent effort is not recorded development time or actual expenditure.",
       "The retained role budgets are analyst choices; Knab and Upwork provide context and do not endorse them.",
@@ -250,12 +250,12 @@
     "calculationPolicy": "Recalculate the four cost-model outputs for each asset from the disclosed inputs. Apply Math.round to each non-negative whole-EUR scenario, then calculate and round the weighted blend from those rounded scenarios. Asking prices, negotiation bounds and recreation estimates are disclosed seller inputs, not independently validated market values. An unlisted sector or route retains the original neutral factor 1 and is explicitly identified in the calculation trace.",
     "factorCalibration": "All maturity, potential, marketability, commercialisation, rights reserve, sector and route factors are seller-selected scenario assumptions. Their numeric values are not independently calibrated success probabilities, transaction discounts or measured market observations.",
     "reassessment": {
-      "assessedOn": "2026-11-29",
-      "assetsReviewed": 127,
-      "basis": "127 retained source identities compared with the 19 November publication; six non-overlapping incremental work budgets across seven main/candidate scope groups. No new standalone assets listed.",
-      "runtimeBoundary": "Repository heads, open candidate references, selected changed-file inventories and source-reported acceptance records reviewed. No source suite rerun for this website publication.",
+      "assessedOn": "2026-12-09",
+      "assetsReviewed": 141,
+      "basis": "All 127 previously listed main heads compared to the last publication. Available open-PR inventories compared against retained candidate records. Fourteen private repositories newly included with individual scoped work budgets; overlapping assets excluded.",
+      "runtimeBoundary": "Documentary scope and Git identity review; no fresh execution of private project suites. Previously retained budget confidence unchanged.",
       "budgetCoverage": {
-        "FULL_SCOPED_BUDGET": 31,
+        "FULL_SCOPED_BUDGET": 45,
         "PARTIAL_SCOPED_BUDGET": 59,
         "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN": 37
       },
@@ -275,22 +275,22 @@
     {
       "ref": "TA-IP-001",
       "values": {
-        "sellerAskEUR": 76000,
-        "negotiationLowEUR": 60800,
-        "negotiationHighEUR": 95000,
-        "replacementCostEUR": 253500,
-        "marketComparableProxyEUR": 164838,
-        "incomeLicensingProxyEUR": 145446,
-        "probabilityAdjustedStrategicValueEUR": 81732,
-        "triangulatedEconomicReferenceEUR": 154038
+        "sellerAskEUR": 76500,
+        "negotiationLowEUR": 61200,
+        "negotiationHighEUR": 95625,
+        "replacementCostEUR": 256000,
+        "marketComparableProxyEUR": 166464,
+        "incomeLicensingProxyEUR": 146880,
+        "probabilityAdjustedStrategicValueEUR": 82538,
+        "triangulatedEconomicReferenceEUR": 155557
       },
-      "basisDate": "2026-11-19",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Published baseline retained once: recreation EUR 48,500, seller ask EUR 14,500. Additional identified work adds recreation EUR 205,000 and ask EUR 61,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.",
+      "costBasisNote": "Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "kind": "Scoped implementation reproduction budget",
@@ -355,19 +355,42 @@
             "highCostEUR": 410500,
             "sensitivityBasis": "50%-200% of this additional-work assumption; seller sensitivity only, not a statistical confidence interval. The historical baseline is held fixed."
           }
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Evidence replay and manifest/contract qualification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Evidence replay and manifest/contract qualification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 24,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 2256,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 2594.4,
+          "adoptedRecreationIncrementEUR": 2500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 253500,
+          "currentRecreationCostEUR": 256000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
-        "milestoneConditionedEconomicReferenceEUR": 181444,
-        "sensitivityDeltaEUR": 27406,
+        "milestoneConditionedEconomicReferenceEUR": 183233,
+        "sensitivityDeltaEUR": 27676,
         "currentStage": "P",
         "targetStage": "V",
         "targetMilestone": "Qualify the defined existing software, source-specific evidence, rights and recipient handover; separately resolve the listed project conditions. Scientific, physical or production claims require their own evidence.",
         "futureReferenceStatus": "CONDITIONAL",
         "acceptanceRule": "Re-evaluate only on an evidenced software-maturity milestone. This constant-cost sensitivity is not a future asking price, income forecast or acceptance of unimplemented research goals.",
         "modelBasis": "Current economic-methodology formula; maturity stage alone changes.",
-        "milestoneConditionedEconomicReferenceUSD": 199008,
-        "sensitivityDeltaUSD": 30059
+        "milestoneConditionedEconomicReferenceUSD": 200970,
+        "sensitivityDeltaUSD": 30355
       },
       "calculationInputs": {
         "stage": "P",
@@ -376,18 +399,18 @@
         "route": "Research / R&D licensing"
       },
       "valuesUSD": {
-        "sellerAskUSD": 83357,
-        "negotiationLowUSD": 66685,
-        "negotiationHighUSD": 104196,
-        "replacementCostUSD": 278039,
-        "marketComparableProxyUSD": 180794,
-        "incomeLicensingProxyUSD": 159525,
-        "probabilityAdjustedStrategicValueUSD": 89644,
-        "triangulatedEconomicReferenceUSD": 168949
+        "sellerAskUSD": 83905,
+        "negotiationLowUSD": 67124,
+        "negotiationHighUSD": 104882,
+        "replacementCostUSD": 280781,
+        "marketComparableProxyUSD": 182578,
+        "incomeLicensingProxyUSD": 161098,
+        "probabilityAdjustedStrategicValueUSD": 90528,
+        "triangulatedEconomicReferenceUSD": 170615
       },
       "assessment": {
-        "assessedOn": "2026-11-19",
-        "offeredEdition": "0.1.0",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "v0.6.11",
         "financialScopeRule": "Preserved historical seller reference plus only the expressly identified additional first-party main/candidate work. Written candidate delivery is separate from acceptance. No guaranteed market floor is established.",
         "costEvidenceStatus": "FULL_SCOPED_BUDGET",
         "costEvidenceLabel": "Defined seller work-package budget",
@@ -401,7 +424,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development."
       }
     },
     {
@@ -2420,22 +2443,22 @@
     {
       "ref": "TA-IP-021",
       "values": {
-        "sellerAskEUR": 338500,
-        "negotiationLowEUR": 270800,
-        "negotiationHighEUR": 423125,
-        "replacementCostEUR": 1128500,
-        "marketComparableProxyEUR": 1297775,
-        "incomeLicensingProxyEUR": 1599649,
-        "probabilityAdjustedStrategicValueEUR": 1309372,
-        "triangulatedEconomicReferenceEUR": 1319890
+        "sellerAskEUR": 340000,
+        "negotiationLowEUR": 272000,
+        "negotiationHighEUR": 425000,
+        "replacementCostEUR": 1136000,
+        "marketComparableProxyEUR": 1306400,
+        "incomeLicensingProxyEUR": 1610280,
+        "probabilityAdjustedStrategicValueEUR": 1318074,
+        "triangulatedEconomicReferenceEUR": 1328662
       },
-      "basisDate": "2026-11-29",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+      "costBasisNote": "Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "kind": "Scoped implementation reproduction budget",
@@ -2609,6 +2632,60 @@
           "currentRecreationCostEUR": 1128500,
           "boundary": "Distinct first-party written work only. Earlier priced work, third-party material, unimplemented objectives and candidate acceptance excluded. Assumed engineering-equivalent reproduction effort, not logged time or expenditure.",
           "sellerAskRule": "Add 30% of this incremental allowance rounded down to EUR 500; retain all prior amounts."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Cohort and usage reconciliation; Command and compatibility integration; Adversarial and native qualification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Cohort and usage reconciliation",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Command and compatibility integration",
+              "lowEffortHours": 8
+            },
+            {
+              "scope": "Adversarial and native qualification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 56,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 5264,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6053.6,
+          "adoptedRecreationIncrementEUR": 6000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1128500,
+          "currentRecreationCostEUR": 1134500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Additional written metering-integrity and regression candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Additional written metering-integrity and regression candidate",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 16,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 1504,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 1729.6,
+          "adoptedRecreationIncrementEUR": 1500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1134500,
+          "currentRecreationCostEUR": 1136000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
@@ -2625,18 +2702,18 @@
         "route": "Media / creator software"
       },
       "valuesUSD": {
-        "sellerAskUSD": 371267,
-        "negotiationLowUSD": 297013,
-        "negotiationHighUSD": 464084,
-        "replacementCostUSD": 1237739,
-        "marketComparableProxyUSD": 1423400,
-        "incomeLicensingProxyUSD": 1754495,
-        "probabilityAdjustedStrategicValueUSD": 1436119,
-        "triangulatedEconomicReferenceUSD": 1447655
+        "sellerAskUSD": 372912,
+        "negotiationLowUSD": 298330,
+        "negotiationHighUSD": 466140,
+        "replacementCostUSD": 1245965,
+        "marketComparableProxyUSD": 1432860,
+        "incomeLicensingProxyUSD": 1766155,
+        "probabilityAdjustedStrategicValueUSD": 1445664,
+        "triangulatedEconomicReferenceUSD": 1457276
       },
       "assessment": {
-        "assessedOn": "2026-11-29",
-        "offeredEdition": "3.36.0 · offline development acceptance",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "v3.37.0 / separate v3.38 written candidate",
         "financialScopeRule": "19 November seller baseline preserved; only distinct new first-party work added. Separate written candidates are not release accepted.",
         "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
         "costEvidenceLabel": "Retained base with partially scoped work budgets",
@@ -2650,7 +2727,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment."
       }
     },
     {
@@ -6200,22 +6277,22 @@
     {
       "ref": "TA-IP-054",
       "values": {
-        "sellerAskEUR": 448500,
-        "negotiationLowEUR": 358800,
-        "negotiationHighEUR": 564375,
-        "replacementCostEUR": 1879500,
-        "marketComparableProxyEUR": 2269496,
-        "incomeLicensingProxyEUR": 2791058,
-        "probabilityAdjustedStrategicValueEUR": 2289777,
-        "triangulatedEconomicReferenceEUR": 2283408
+        "sellerAskEUR": 452500,
+        "negotiationLowEUR": 362000,
+        "negotiationHighEUR": 569375,
+        "replacementCostEUR": 1893000,
+        "marketComparableProxyEUR": 2285798,
+        "incomeLicensingProxyEUR": 2811105,
+        "probabilityAdjustedStrategicValueEUR": 2306224,
+        "triangulatedEconomicReferenceEUR": 2299809
       },
-      "basisDate": "2026-11-29",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+      "costBasisNote": "Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "kind": "Scoped implementation reproduction budget",
@@ -6267,6 +6344,41 @@
           "currentRecreationCostEUR": 1879500,
           "boundary": "Distinct first-party written work only. Earlier priced work, third-party material, unimplemented objectives and candidate acceptance excluded. Assumed engineering-equivalent reproduction effort, not logged time or expenditure.",
           "sellerAskRule": "Add 30% of this incremental allowance rounded down to EUR 500; retain all prior amounts."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "File ingestion; Local intake service; Storage governance; Integrated verification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "File ingestion",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Local intake service",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Storage governance",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Integrated verification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 128,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12032,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 13836.8,
+          "adoptedRecreationIncrementEUR": 13500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1879500,
+          "currentRecreationCostEUR": 1893000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
@@ -6283,18 +6395,18 @@
         "route": "Vertical SaaS / specialist software"
       },
       "valuesUSD": {
-        "sellerAskUSD": 491915,
-        "negotiationLowUSD": 393532,
-        "negotiationHighUSD": 619007,
-        "replacementCostUSD": 2061436,
-        "marketComparableProxyUSD": 2489183,
-        "incomeLicensingProxyUSD": 3061232,
-        "probabilityAdjustedStrategicValueUSD": 2511427,
-        "triangulatedEconomicReferenceUSD": 2504442
+        "sellerAskUSD": 496302,
+        "negotiationLowUSD": 397042,
+        "negotiationHighUSD": 624491,
+        "replacementCostUSD": 2076242,
+        "marketComparableProxyUSD": 2507063,
+        "incomeLicensingProxyUSD": 3083220,
+        "probabilityAdjustedStrategicValueUSD": 2529466,
+        "triangulatedEconomicReferenceUSD": 2522431
       },
       "assessment": {
-        "assessedOn": "2026-11-29",
-        "offeredEdition": "0.18.0 · WP8 CPU accepted",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "v0.21.0",
         "financialScopeRule": "19 November seller baseline preserved; only distinct new first-party work added. Separate written candidates are not release accepted.",
         "costEvidenceStatus": "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN",
         "costEvidenceLabel": "Historical seller estimate without full work breakdown",
@@ -6308,7 +6420,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "No physical storage bound, external dataset admission or field qualification."
       }
     },
     {
@@ -8143,22 +8255,22 @@
     {
       "ref": "TA-IP-077",
       "values": {
-        "sellerAskEUR": 974000,
-        "negotiationLowEUR": 779200,
-        "negotiationHighEUR": 1217500,
-        "replacementCostEUR": 3471500,
-        "marketComparableProxyEUR": 3393391,
-        "incomeLicensingProxyEUR": 3983546,
-        "probabilityAdjustedStrategicValueEUR": 3423715,
-        "triangulatedEconomicReferenceEUR": 3541563
+        "sellerAskEUR": 981000,
+        "negotiationLowEUR": 784800,
+        "negotiationHighEUR": 1226250,
+        "replacementCostEUR": 3495500,
+        "marketComparableProxyEUR": 3416851,
+        "incomeLicensingProxyEUR": 4011086,
+        "probabilityAdjustedStrategicValueEUR": 3447385,
+        "triangulatedEconomicReferenceEUR": 3566047
       },
-      "basisDate": "2026-11-29",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+      "costBasisNote": "Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "kind": "Scoped implementation reproduction budget",
@@ -8488,6 +8600,41 @@
           "currentRecreationCostEUR": 3471500,
           "boundary": "Distinct first-party written work only. Earlier priced work, third-party material, unimplemented objectives and candidate acceptance excluded. Assumed engineering-equivalent reproduction effort, not logged time or expenditure.",
           "sellerAskRule": "Add 30% of this incremental allowance rounded down to EUR 500; retain all prior amounts."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Synthetic response and drift models",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Frozen prediction and protocol qualification",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Sampling-phase and mean-window analysis",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Reproducible tests and evidence packaging",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 224,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 21056,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 24214.4,
+          "adoptedRecreationIncrementEUR": 24000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 3471500,
+          "currentRecreationCostEUR": 3495500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
@@ -8504,18 +8651,18 @@
         "route": "Research / R&D licensing"
       },
       "valuesUSD": {
-        "sellerAskUSD": 1068283,
-        "negotiationLowUSD": 854627,
-        "negotiationHighUSD": 1335354,
-        "replacementCostUSD": 3807541,
-        "marketComparableProxyUSD": 3721871,
-        "incomeLicensingProxyUSD": 4369153,
-        "probabilityAdjustedStrategicValueUSD": 3755131,
-        "triangulatedEconomicReferenceUSD": 3884386
+        "sellerAskUSD": 1075961,
+        "negotiationLowUSD": 860769,
+        "negotiationHighUSD": 1344951,
+        "replacementCostUSD": 3833864,
+        "marketComparableProxyUSD": 3747602,
+        "incomeLicensingProxyUSD": 4399359,
+        "probabilityAdjustedStrategicValueUSD": 3781092,
+        "triangulatedEconomicReferenceUSD": 3911240
       },
       "assessment": {
-        "assessedOn": "2026-11-29",
-        "offeredEdition": "2.9.18 · bounded CPU research software",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "P3t R7",
         "financialScopeRule": "19 November seller baseline preserved; only distinct new first-party work added. Separate written candidates are not release accepted.",
         "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
         "costEvidenceLabel": "Retained base with partially scoped work budgets",
@@ -8529,7 +8676,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification."
       }
     },
     {
@@ -9999,22 +10146,22 @@
     {
       "ref": "TA-IP-094",
       "values": {
-        "sellerAskEUR": 244000,
-        "negotiationLowEUR": 195200,
-        "negotiationHighEUR": 305000,
-        "replacementCostEUR": 1016000,
-        "marketComparableProxyEUR": 1168400,
-        "incomeLicensingProxyEUR": 1508760,
-        "probabilityAdjustedStrategicValueEUR": 1178841,
-        "triangulatedEconomicReferenceEUR": 1202026
+        "sellerAskEUR": 249000,
+        "negotiationLowEUR": 199200,
+        "negotiationHighEUR": 311250,
+        "replacementCostEUR": 1033000,
+        "marketComparableProxyEUR": 1187950,
+        "incomeLicensingProxyEUR": 1534005,
+        "probabilityAdjustedStrategicValueEUR": 1198566,
+        "triangulatedEconomicReferenceEUR": 1222139
       },
-      "basisDate": "2026-11-29",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.",
+      "costBasisNote": "Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "basis": "first separate present-scope estimate",
@@ -10181,6 +10328,41 @@
           "currentRecreationCostEUR": 1016000,
           "boundary": "Distinct first-party written work only. Earlier priced work, third-party material, unimplemented objectives and candidate acceptance excluded. Assumed engineering-equivalent reproduction effort, not logged time or expenditure.",
           "sellerAskRule": "Add 30% of this incremental allowance rounded down to EUR 500; retain all prior amounts."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Library and practice refinements; Inactive integration and replay interfaces; Additional diagnostic tooling; Compatibility and regression qualification",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Library and practice refinements",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Inactive integration and replay interfaces",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Additional diagnostic tooling",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Compatibility and regression qualification",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1016000,
+          "currentRecreationCostEUR": 1033000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
@@ -10197,18 +10379,18 @@
         "route": "Vertical SaaS / specialist software"
       },
       "valuesUSD": {
-        "sellerAskUSD": 267619,
-        "negotiationLowUSD": 214095,
-        "negotiationHighUSD": 334524,
-        "replacementCostUSD": 1114349,
-        "marketComparableProxyUSD": 1281501,
-        "incomeLicensingProxyUSD": 1654808,
-        "probabilityAdjustedStrategicValueUSD": 1292953,
-        "triangulatedEconomicReferenceUSD": 1318382
+        "sellerAskUSD": 273103,
+        "negotiationLowUSD": 218483,
+        "negotiationHighUSD": 341379,
+        "replacementCostUSD": 1132994,
+        "marketComparableProxyUSD": 1302944,
+        "incomeLicensingProxyUSD": 1682497,
+        "probabilityAdjustedStrategicValueUSD": 1314587,
+        "triangulatedEconomicReferenceUSD": 1340442
       },
       "assessment": {
-        "assessedOn": "2026-11-29",
-        "offeredEdition": "V13 active product / R22 practice / V17 S1I source qualification",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "Separate written V17 development candidate",
         "financialScopeRule": "19 November seller baseline preserved; only distinct new first-party work added. Separate written candidates are not release accepted.",
         "costEvidenceStatus": "FULL_SCOPED_BUDGET",
         "costEvidenceLabel": "Defined seller work-package budget",
@@ -10222,7 +10404,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope."
       }
     },
     {
@@ -12665,22 +12847,22 @@
     {
       "ref": "TA-IP-110",
       "values": {
-        "sellerAskEUR": 17500,
-        "negotiationLowEUR": 14000,
-        "negotiationHighEUR": 21875,
-        "replacementCostEUR": 59500,
-        "marketComparableProxyEUR": 23012,
-        "incomeLicensingProxyEUR": 15173,
-        "probabilityAdjustedStrategicValueEUR": 4702,
-        "triangulatedEconomicReferenceEUR": 24158
+        "sellerAskEUR": 34000,
+        "negotiationLowEUR": 27200,
+        "negotiationHighEUR": 42500,
+        "replacementCostEUR": 114500,
+        "marketComparableProxyEUR": 44283,
+        "incomeLicensingProxyEUR": 29198,
+        "probabilityAdjustedStrategicValueEUR": 9048,
+        "triangulatedEconomicReferenceEUR": 46488
       },
-      "basisDate": "2026-11-19",
+      "basisDate": "2026-12-09",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Published baseline retained once: recreation EUR 59,500, seller ask EUR 17,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.",
+      "costBasisNote": "Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.",
       "costBudgets": [
         {
           "kind": "Low-effort working estimate",
@@ -12801,6 +12983,45 @@
           "currentRecreationCostEUR": 59500,
           "boundary": "Seller engineering-equivalent reproduction assumption, not logged effort, expenditure, a contractor quotation or established market value. No other project scope is included.",
           "sellerAskRule": "30% of the adopted reproduction allowance, rounded down to EUR 500; seller-selected asking policy, not an externally calibrated discount."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Observation data, lineage and reference qualification; Calibration and correction research; Geometry and response bounds; Bounded response computation and archive replay; Reference metadata and verification controls",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Observation data, lineage and reference qualification",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Calibration and correction research",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Geometry and response bounds",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Bounded response computation and archive replay",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Reference metadata and verification controls",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 512,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 48128,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 55347.2,
+          "adoptedRecreationIncrementEUR": 55000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 59500,
+          "currentRecreationCostEUR": 114500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
         }
       ],
       "futureReference": {
@@ -12818,18 +13039,18 @@
         "route": "Research / R&D licensing"
       },
       "valuesUSD": {
-        "sellerAskUSD": 19194,
-        "negotiationLowUSD": 15355,
-        "negotiationHighUSD": 23993,
-        "replacementCostUSD": 65260,
-        "marketComparableProxyUSD": 25240,
-        "incomeLicensingProxyUSD": 16642,
-        "probabilityAdjustedStrategicValueUSD": 5157,
-        "triangulatedEconomicReferenceUSD": 26496
+        "sellerAskUSD": 37291,
+        "negotiationLowUSD": 29833,
+        "negotiationHighUSD": 46614,
+        "replacementCostUSD": 125584,
+        "marketComparableProxyUSD": 48570,
+        "incomeLicensingProxyUSD": 32024,
+        "probabilityAdjustedStrategicValueUSD": 9924,
+        "triangulatedEconomicReferenceUSD": 50988
       },
       "assessment": {
-        "assessedOn": "2026-11-19",
-        "offeredEdition": "0.18.0 / merged S1-WP3 bounded public-source collector",
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "W2C7-Q / bounded research baseline",
         "financialScopeRule": "Preserved historical seller reference plus only the expressly identified additional first-party main/candidate work. Written candidate delivery is separate from acceptance. No guaranteed market floor is established.",
         "costEvidenceStatus": "FULL_SCOPED_BUDGET",
         "costEvidenceLabel": "Defined seller work-package budget",
@@ -12843,7 +13064,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
+        "acceptancePosition": "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD."
       }
     },
     {
@@ -15271,16 +15492,1538 @@
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
         "acceptancePosition": "Source-specific delivery, rights, qualification and recipient acceptance remain subject to the stated asset conditions."
       }
+    },
+    {
+      "ref": "TA-IP-129",
+      "values": {
+        "sellerAskEUR": 5000,
+        "negotiationLowEUR": 4000,
+        "negotiationHighEUR": 6250,
+        "replacementCostEUR": 17000,
+        "marketComparableProxyEUR": 10940,
+        "incomeLicensingProxyEUR": 0,
+        "probabilityAdjustedStrategicValueEUR": 3894,
+        "triangulatedEconomicReferenceEUR": 7801
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Governance architecture and lifecycle specification",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Original policy and evidence-rule formalisation",
+              "lowEffortHours": 80
+            },
+            {
+              "scope": "Structural review and documentation controls",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 9594,
+        "sensitivityDeltaEUR": 1793,
+        "milestoneConditionedEconomicReferenceUSD": 10523,
+        "sensitivityDeltaUSD": 1967,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "M",
+        "sector": "Enterprise Software & Operations",
+        "route": "Definition-stage documentation / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 5484,
+        "negotiationLowUSD": 4387,
+        "negotiationHighUSD": 6855,
+        "replacementCostUSD": 18646,
+        "marketComparableProxyUSD": 11999,
+        "incomeLicensingProxyUSD": 0,
+        "probabilityAdjustedStrategicValueUSD": 4271,
+        "triangulatedEconomicReferenceUSD": 8556
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "P0 specification candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "P0 HOLD; no accepted executable engine or service."
+      }
+    },
+    {
+      "ref": "TA-IP-130",
+      "values": {
+        "sellerAskEUR": 38500,
+        "negotiationLowEUR": 30800,
+        "negotiationHighEUR": 48125,
+        "replacementCostEUR": 129500,
+        "marketComparableProxyEUR": 126586,
+        "incomeLicensingProxyEUR": 148601,
+        "probabilityAdjustedStrategicValueEUR": 127717,
+        "triangulatedEconomicReferenceEUR": 132113
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 129,500 reproduction; EUR 38,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Representation, contracts and bounded expression evaluation; Search, indexing and native acceleration; Restricted solver integration and independent replay; Benchmark and resource comparison infrastructure; Bounded certificate, strategy and interface work; Qualification, regression and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Representation, contracts and bounded expression evaluation",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Search, indexing and native acceleration",
+              "lowEffortHours": 224
+            },
+            {
+              "scope": "Restricted solver integration and independent replay",
+              "lowEffortHours": 240
+            },
+            {
+              "scope": "Benchmark and resource comparison infrastructure",
+              "lowEffortHours": 200
+            },
+            {
+              "scope": "Bounded certificate, strategy and interface work",
+              "lowEffortHours": 200
+            },
+            {
+              "scope": "Qualification, regression and documentation",
+              "lowEffortHours": 160
+            }
+          ],
+          "assumedHours": 1200,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 112800,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 129720,
+          "adoptedRecreationIncrementEUR": 129500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 129500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "NOT_ESTABLISHED",
+        "currentStage": "V",
+        "targetStage": null,
+        "milestoneConditionedEconomicReferenceEUR": null,
+        "sensitivityDeltaEUR": null,
+        "milestoneConditionedEconomicReferenceUSD": null,
+        "sensitivityDeltaUSD": null,
+        "targetMilestone": "Separate market and intended-use qualification required.",
+        "acceptanceRule": "No numeric future-stage estimate established.",
+        "modelBasis": "No independent market value established."
+      },
+      "calculationInputs": {
+        "stage": "V",
+        "potential": "H",
+        "sector": "Research & Scientific Software",
+        "route": "Research / R&D licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 42227,
+        "negotiationLowUSD": 33781,
+        "negotiationHighUSD": 52784,
+        "replacementCostUSD": 142036,
+        "marketComparableProxyUSD": 138840,
+        "incomeLicensingProxyUSD": 162986,
+        "probabilityAdjustedStrategicValueUSD": 140080,
+        "triangulatedEconomicReferenceUSD": 144902
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "P3-WP4 R7 bounded synthesis acceptance",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "V",
+          "evidenceMaturity": "E3",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim."
+      }
+    },
+    {
+      "ref": "TA-IP-131",
+      "values": {
+        "sellerAskEUR": 5000,
+        "negotiationLowEUR": 4000,
+        "negotiationHighEUR": 6250,
+        "replacementCostEUR": 17000,
+        "marketComparableProxyEUR": 12708,
+        "incomeLicensingProxyEUR": 13196,
+        "probabilityAdjustedStrategicValueEUR": 7649,
+        "triangulatedEconomicReferenceEUR": 12108
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "R0 architecture, governance and integration specifications",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "R0 architecture, governance and integration specifications",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 80,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 7520,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 8648,
+          "adoptedRecreationIncrementEUR": 8500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 8500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "R1 offline contracts, execution core and qualification",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "R1 offline contracts, execution core and qualification",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 80,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 7520,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 8648,
+          "adoptedRecreationIncrementEUR": 8500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 8500,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 16409,
+        "sensitivityDeltaEUR": 4301,
+        "milestoneConditionedEconomicReferenceUSD": 17997,
+        "sensitivityDeltaUSD": 4717,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "H",
+        "sector": "Enterprise, Web & Commerce",
+        "route": "Web platform infrastructure / SaaS / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 5484,
+        "negotiationLowUSD": 4387,
+        "negotiationHighUSD": 6855,
+        "replacementCostUSD": 18646,
+        "marketComparableProxyUSD": 13938,
+        "incomeLicensingProxyUSD": 14473,
+        "probabilityAdjustedStrategicValueUSD": 8389,
+        "triangulatedEconomicReferenceUSD": 13280
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "R0 accepted; R1 offline core candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication."
+      }
+    },
+    {
+      "ref": "TA-IP-132",
+      "values": {
+        "sellerAskEUR": 42500,
+        "negotiationLowEUR": 34000,
+        "negotiationHighEUR": 53125,
+        "replacementCostEUR": 142500,
+        "marketComparableProxyEUR": 139294,
+        "incomeLicensingProxyEUR": 144281,
+        "probabilityAdjustedStrategicValueEUR": 116791,
+        "triangulatedEconomicReferenceEUR": 133217
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 142,500 reproduction; EUR 42,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original core game and mechanics foundation; Campaign systems and tactical rules; Authored environments and campaign layout; Original visual production and design tooling; Distinct design simulation and qualification work; Current design documentation and bounded delivery preparation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original core game and mechanics foundation",
+              "lowEffortHours": 260
+            },
+            {
+              "scope": "Campaign systems and tactical rules",
+              "lowEffortHours": 220
+            },
+            {
+              "scope": "Authored environments and campaign layout",
+              "lowEffortHours": 260
+            },
+            {
+              "scope": "Original visual production and design tooling",
+              "lowEffortHours": 180
+            },
+            {
+              "scope": "Distinct design simulation and qualification work",
+              "lowEffortHours": 300
+            },
+            {
+              "scope": "Current design documentation and bounded delivery preparation",
+              "lowEffortHours": 100
+            }
+          ],
+          "assumedHours": 1320,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 124080,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 142692,
+          "adoptedRecreationIncrementEUR": 142500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 142500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "P",
+        "targetStage": "V",
+        "milestoneConditionedEconomicReferenceEUR": 164744,
+        "sensitivityDeltaEUR": 31527,
+        "milestoneConditionedEconomicReferenceUSD": 180691,
+        "sensitivityDeltaUSD": 34579,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "P",
+        "potential": "H",
+        "sector": "Media & Creator Technology",
+        "route": "Desktop / offline software licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 46614,
+        "negotiationLowUSD": 37291,
+        "negotiationHighUSD": 58268,
+        "replacementCostUSD": 156294,
+        "marketComparableProxyUSD": 152778,
+        "incomeLicensingProxyUSD": 158247,
+        "probabilityAdjustedStrategicValueUSD": 128096,
+        "triangulatedEconomicReferenceUSD": 146112
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "WP11C1 / 2D campaign design qualification",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "P",
+          "evidenceMaturity": "E2",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Overall design and production remain HOLD. No finished commercial game or independent 3D product included."
+      }
+    },
+    {
+      "ref": "TA-IP-133",
+      "values": {
+        "sellerAskEUR": 32000,
+        "negotiationLowEUR": 25600,
+        "negotiationHighEUR": 40000,
+        "replacementCostEUR": 108000,
+        "marketComparableProxyEUR": 105570,
+        "incomeLicensingProxyEUR": 109350,
+        "probabilityAdjustedStrategicValueEUR": 88515,
+        "triangulatedEconomicReferenceEUR": 100964
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 108,000 reproduction; EUR 32,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Narrative world, simulation and game-state foundations; Independent 2D engine, navigation and interaction; Original artwork generation and visual consistency tooling; Lighting, civic interaction and investigative systems; Vertical slice, tutorial and persistence; Bounded verification and delivery engineering",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Narrative world, simulation and game-state foundations",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Independent 2D engine, navigation and interaction",
+              "lowEffortHours": 240
+            },
+            {
+              "scope": "Original artwork generation and visual consistency tooling",
+              "lowEffortHours": 220
+            },
+            {
+              "scope": "Lighting, civic interaction and investigative systems",
+              "lowEffortHours": 180
+            },
+            {
+              "scope": "Vertical slice, tutorial and persistence",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Bounded verification and delivery engineering",
+              "lowEffortHours": 88
+            }
+          ],
+          "assumedHours": 1000,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 94000,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 108100,
+          "adoptedRecreationIncrementEUR": 108000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 108000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "P",
+        "targetStage": "V",
+        "milestoneConditionedEconomicReferenceEUR": 124859,
+        "sensitivityDeltaEUR": 23895,
+        "milestoneConditionedEconomicReferenceUSD": 136945,
+        "sensitivityDeltaUSD": 26208,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "P",
+        "potential": "H",
+        "sector": "Media & Creator Technology",
+        "route": "Desktop / offline software licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 35098,
+        "negotiationLowUSD": 28078,
+        "negotiationHighUSD": 43872,
+        "replacementCostUSD": 118454,
+        "marketComparableProxyUSD": 115789,
+        "incomeLicensingProxyUSD": 119935,
+        "probabilityAdjustedStrategicValueUSD": 97083,
+        "triangulatedEconomicReferenceUSD": 110737
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "D2-06c accepted scoped vertical slice",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "P",
+          "evidenceMaturity": "E2",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice."
+      }
+    },
+    {
+      "ref": "TA-IP-134",
+      "values": {
+        "sellerAskEUR": 3000,
+        "negotiationLowEUR": 2400,
+        "negotiationHighEUR": 3750,
+        "replacementCostEUR": 10500,
+        "marketComparableProxyEUR": 6757,
+        "incomeLicensingProxyEUR": 5434,
+        "probabilityAdjustedStrategicValueEUR": 2405,
+        "triangulatedEconomicReferenceEUR": 5905
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 10,500 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Product charter, research and data contracts; Offline dossier and coverage implementation; Regression and qualification preparation",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Product charter, research and data contracts",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Offline dossier and coverage implementation",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Regression and qualification preparation",
+              "lowEffortHours": 20
+            }
+          ],
+          "assumedHours": 100,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9400,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10810,
+          "adoptedRecreationIncrementEUR": 10500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 7556,
+        "sensitivityDeltaEUR": 1651,
+        "milestoneConditionedEconomicReferenceUSD": 8287,
+        "sensitivityDeltaUSD": 1811,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "M",
+        "sector": "Enterprise Software & Operations",
+        "route": "Enterprise software / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 3290,
+        "negotiationLowUSD": 2632,
+        "negotiationHighUSD": 4113,
+        "replacementCostUSD": 11516,
+        "marketComparableProxyUSD": 7411,
+        "incomeLicensingProxyUSD": 5960,
+        "probabilityAdjustedStrategicValueUSD": 2638,
+        "triangulatedEconomicReferenceUSD": 6477
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "P0/P1 v0.1.0 written candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established."
+      }
+    },
+    {
+      "ref": "TA-IP-135",
+      "values": {
+        "sellerAskEUR": 20500,
+        "negotiationLowEUR": 16400,
+        "negotiationHighEUR": 25625,
+        "replacementCostEUR": 69000,
+        "marketComparableProxyEUR": 83318,
+        "incomeLicensingProxyEUR": 102465,
+        "probabilityAdjustedStrategicValueEUR": 84062,
+        "triangulatedEconomicReferenceEUR": 83828
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Architecture, scope, graph and policy models",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Inventory, evidence and risk review",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Synthetic defensive and forensic research",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Performance and orchestration layers",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Distribution, operator configuration and reports",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Native regression, reproducibility and handover qualification",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 640,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 60160,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 69184,
+          "adoptedRecreationIncrementEUR": 69000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 69000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "NOT_ESTABLISHED",
+        "currentStage": "V",
+        "targetStage": null,
+        "milestoneConditionedEconomicReferenceEUR": null,
+        "sensitivityDeltaEUR": null,
+        "milestoneConditionedEconomicReferenceUSD": null,
+        "sensitivityDeltaUSD": null,
+        "targetMilestone": "Separate market and intended-use qualification required.",
+        "acceptanceRule": "No numeric future-stage estimate established.",
+        "modelBasis": "No independent market value established."
+      },
+      "calculationInputs": {
+        "stage": "V",
+        "potential": "H",
+        "sector": "Identity, Privacy & Assurance",
+        "route": "Private deployment / enterprise licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 22484,
+        "negotiationLowUSD": 17988,
+        "negotiationHighUSD": 28106,
+        "replacementCostUSD": 75679,
+        "marketComparableProxyUSD": 91383,
+        "incomeLicensingProxyUSD": 112384,
+        "probabilityAdjustedStrategicValueUSD": 92199,
+        "triangulatedEconomicReferenceUSD": 91943
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "v1.0.0rc4 / P10 WP3 private engineering acceptance",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "V",
+          "evidenceMaturity": "E3",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+      }
+    },
+    {
+      "ref": "TA-IP-136",
+      "values": {
+        "sellerAskEUR": 5000,
+        "negotiationLowEUR": 4000,
+        "negotiationHighEUR": 6250,
+        "replacementCostEUR": 17000,
+        "marketComparableProxyEUR": 9945,
+        "incomeLicensingProxyEUR": 0,
+        "probabilityAdjustedStrategicValueEUR": 3540,
+        "triangulatedEconomicReferenceEUR": 7478
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original spatial concept and design canon; Human-use and preliminary engineering specifications; Design research, risks and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original spatial concept and design canon",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Human-use and preliminary engineering specifications",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Design research, risks and documentation",
+              "lowEffortHours": 40
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 9108,
+        "sensitivityDeltaEUR": 1630,
+        "milestoneConditionedEconomicReferenceUSD": 9990,
+        "sensitivityDeltaUSD": 1788,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "M",
+        "sector": "Specialist Vertical Software",
+        "route": "Definition-stage documentation / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 5484,
+        "negotiationLowUSD": 4387,
+        "negotiationHighUSD": 6855,
+        "replacementCostUSD": 18646,
+        "marketComparableProxyUSD": 10908,
+        "incomeLicensingProxyUSD": 0,
+        "probabilityAdjustedStrategicValueUSD": 3883,
+        "triangulatedEconomicReferenceUSD": 8202
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "Physical design research and concept definition",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded."
+      }
+    },
+    {
+      "ref": "TA-IP-137",
+      "values": {
+        "sellerAskEUR": 3500,
+        "negotiationLowEUR": 2800,
+        "negotiationHighEUR": 4375,
+        "replacementCostEUR": 12500,
+        "marketComparableProxyEUR": 10519,
+        "incomeLicensingProxyEUR": 9703,
+        "probabilityAdjustedStrategicValueEUR": 5216,
+        "triangulatedEconomicReferenceEUR": 8995
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 12,500 reproduction; EUR 3,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Unique portfolio record and reference tooling; Independent validation and reconciliation utilities; Distinct acquisition workflow documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Unique portfolio record and reference tooling",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Independent validation and reconciliation utilities",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Distinct acquisition workflow documentation",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 120,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 11280,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 12972,
+          "adoptedRecreationIncrementEUR": 12500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 12500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "P",
+        "targetStage": "V",
+        "milestoneConditionedEconomicReferenceEUR": 10772,
+        "sensitivityDeltaEUR": 1777,
+        "milestoneConditionedEconomicReferenceUSD": 11815,
+        "sensitivityDeltaUSD": 1949,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "P",
+        "potential": "M",
+        "sector": "Enterprise Software & Operations",
+        "route": "Enterprise software / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 3839,
+        "negotiationLowUSD": 3071,
+        "negotiationHighUSD": 4799,
+        "replacementCostUSD": 13710,
+        "marketComparableProxyUSD": 11537,
+        "incomeLicensingProxyUSD": 10642,
+        "probabilityAdjustedStrategicValueUSD": 5721,
+        "triangulatedEconomicReferenceUSD": 9866
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "Private acquisition-documentation and portfolio review tooling",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "P",
+          "evidenceMaturity": "E2",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+      }
+    },
+    {
+      "ref": "TA-IP-138",
+      "values": {
+        "sellerAskEUR": 4500,
+        "negotiationLowEUR": 3600,
+        "negotiationHighEUR": 5625,
+        "replacementCostEUR": 16500,
+        "marketComparableProxyEUR": 12334,
+        "incomeLicensingProxyEUR": 12808,
+        "probabilityAdjustedStrategicValueEUR": 7424,
+        "triangulatedEconomicReferenceEUR": 11752
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 16,500 reproduction; EUR 4,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "P0 original commercial and governance specification",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "P0 original commercial and governance specification",
+              "lowEffortHours": 96
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "P1 registry, CLI and validation candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "P1 registry, CLI and validation candidate",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 10000,
+          "currentRecreationCostEUR": 16500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 15926,
+        "sensitivityDeltaEUR": 4174,
+        "milestoneConditionedEconomicReferenceUSD": 17468,
+        "sensitivityDeltaUSD": 4578,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "H",
+        "sector": "Enterprise, Web & Commerce",
+        "route": "Enterprise software / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 4936,
+        "negotiationLowUSD": 3948,
+        "negotiationHighUSD": 6170,
+        "replacementCostUSD": 18097,
+        "marketComparableProxyUSD": 13528,
+        "incomeLicensingProxyUSD": 14048,
+        "probabilityAdjustedStrategicValueUSD": 8143,
+        "triangulatedEconomicReferenceUSD": 12890
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "P0 accepted; P1 asset-registry candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run."
+      }
+    },
+    {
+      "ref": "TA-IP-139",
+      "values": {
+        "sellerAskEUR": 21000,
+        "negotiationLowEUR": 16800,
+        "negotiationHighEUR": 26250,
+        "replacementCostEUR": 72000,
+        "marketComparableProxyEUR": 91080,
+        "incomeLicensingProxyEUR": 97200,
+        "probabilityAdjustedStrategicValueEUR": 91894,
+        "triangulatedEconomicReferenceEUR": 87819
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 72,000 reproduction; EUR 21,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Git history traversal, analysis and data model; Interactive viewer and navigation; Export and offline packaging; Security boundary, native qualification and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Git history traversal, analysis and data model",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Interactive viewer and navigation",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Export and offline packaging",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Security boundary, native qualification and documentation",
+              "lowEffortHours": 160
+            }
+          ],
+          "assumedHours": 600,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 56400,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 64860,
+          "adoptedRecreationIncrementEUR": 64500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 64500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Separate written offline-locality remediation candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Separate written offline-locality remediation candidate",
+              "lowEffortHours": 72
+            }
+          ],
+          "assumedHours": 72,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6768,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 7783.2,
+          "adoptedRecreationIncrementEUR": 7500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 64500,
+          "currentRecreationCostEUR": 72000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "NOT_ESTABLISHED",
+        "currentStage": "V",
+        "targetStage": null,
+        "milestoneConditionedEconomicReferenceEUR": null,
+        "sensitivityDeltaEUR": null,
+        "milestoneConditionedEconomicReferenceUSD": null,
+        "sensitivityDeltaUSD": null,
+        "targetMilestone": "Separate market and intended-use qualification required.",
+        "acceptanceRule": "No numeric future-stage estimate established.",
+        "modelBasis": "No independent market value established."
+      },
+      "calculationInputs": {
+        "stage": "V",
+        "potential": "H",
+        "sector": "Enterprise Software & Operations",
+        "route": "Desktop / offline software licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 23033,
+        "negotiationLowUSD": 18426,
+        "negotiationHighUSD": 28791,
+        "replacementCostUSD": 78970,
+        "marketComparableProxyUSD": 99897,
+        "incomeLicensingProxyUSD": 106609,
+        "probabilityAdjustedStrategicValueUSD": 100789,
+        "triangulatedEconomicReferenceUSD": 96320
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "R9/R10 bounded native baseline; remediation candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "V",
+          "evidenceMaturity": "E3",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted."
+      }
+    },
+    {
+      "ref": "TA-IP-140",
+      "values": {
+        "sellerAskEUR": 22500,
+        "negotiationLowEUR": 18000,
+        "negotiationHighEUR": 28125,
+        "replacementCostEUR": 76000,
+        "marketComparableProxyEUR": 74290,
+        "incomeLicensingProxyEUR": 76950,
+        "probabilityAdjustedStrategicValueEUR": 62289,
+        "triangulatedEconomicReferenceEUR": 71049
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 76,000 reproduction; EUR 22,500 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original mechanics, scores and game-state engine; Player experience, accessibility and replay controls; Original visual and acoustic production work; Cinematic, campaign and presentation integration; Native qualification, delivery and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original mechanics, scores and game-state engine",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Player experience, accessibility and replay controls",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Original visual and acoustic production work",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Cinematic, campaign and presentation integration",
+              "lowEffortHours": 136
+            },
+            {
+              "scope": "Native qualification, delivery and documentation",
+              "lowEffortHours": 112
+            }
+          ],
+          "assumedHours": 680,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 63920,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 73508,
+          "adoptedRecreationIncrementEUR": 73500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 73500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Separate D10 lighting candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Separate D10 lighting candidate",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 24,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 2256,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 2594.4,
+          "adoptedRecreationIncrementEUR": 2500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 73500,
+          "currentRecreationCostEUR": 76000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "P",
+        "targetStage": "V",
+        "milestoneConditionedEconomicReferenceEUR": 87863,
+        "sensitivityDeltaEUR": 16814,
+        "milestoneConditionedEconomicReferenceUSD": 96368,
+        "sensitivityDeltaUSD": 18442,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "P",
+        "potential": "H",
+        "sector": "Media & Creator Technology",
+        "route": "Desktop / offline software licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 24678,
+        "negotiationLowUSD": 19742,
+        "negotiationHighUSD": 30848,
+        "replacementCostUSD": 83357,
+        "marketComparableProxyUSD": 81481,
+        "incomeLicensingProxyUSD": 84399,
+        "probabilityAdjustedStrategicValueUSD": 68319,
+        "triangulatedEconomicReferenceUSD": 77927
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "D09 qualified; D10 lighting candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "P",
+          "evidenceMaturity": "E2",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review."
+      }
+    },
+    {
+      "ref": "TA-IP-141",
+      "values": {
+        "sellerAskEUR": 3000,
+        "negotiationLowEUR": 2400,
+        "negotiationHighEUR": 3750,
+        "replacementCostEUR": 10000,
+        "marketComparableProxyEUR": 8223,
+        "incomeLicensingProxyEUR": 0,
+        "probabilityAdjustedStrategicValueEUR": 4950,
+        "triangulatedEconomicReferenceEUR": 5877
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original architecture and interface definitions; Privacy, risk and governance specification; Phased research and structural verification material",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original architecture and interface definitions",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Privacy, risk and governance specification",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Phased research and structural verification material",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 7806,
+        "sensitivityDeltaEUR": 1929,
+        "milestoneConditionedEconomicReferenceUSD": 8562,
+        "sensitivityDeltaUSD": 2116,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "H",
+        "sector": "AI, Decision & Knowledge Systems",
+        "route": "Definition-stage documentation / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 3290,
+        "negotiationLowUSD": 2632,
+        "negotiationHighUSD": 4113,
+        "replacementCostUSD": 10968,
+        "marketComparableProxyUSD": 9019,
+        "incomeLicensingProxyUSD": 0,
+        "probabilityAdjustedStrategicValueUSD": 5429,
+        "triangulatedEconomicReferenceUSD": 6446
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "R0 foundation documentation candidate",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists."
+      }
+    },
+    {
+      "ref": "TA-IP-142",
+      "values": {
+        "sellerAskEUR": 3000,
+        "negotiationLowEUR": 2400,
+        "negotiationHighEUR": 3750,
+        "replacementCostEUR": 10000,
+        "marketComparableProxyEUR": 5850,
+        "incomeLicensingProxyEUR": 0,
+        "probabilityAdjustedStrategicValueEUR": 2083,
+        "triangulatedEconomicReferenceEUR": 4399
+      },
+      "basisDate": "2026-12-09",
+      "sourceIds": [
+        "WIPO-COST",
+        "KNAB-2026",
+        "UPWORK-RATES"
+      ],
+      "costBasisNote": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "costBudgets": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original studio strategy and production standards; Standalone showcase and portfolio presentation; IP boundary and catalogue governance",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original studio strategy and production standards",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Standalone showcase and portfolio presentation",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "IP boundary and catalogue governance",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "futureReference": {
+        "futureReferenceStatus": "CONDITIONAL",
+        "currentStage": "R",
+        "targetStage": "P",
+        "milestoneConditionedEconomicReferenceEUR": 5358,
+        "sensitivityDeltaEUR": 959,
+        "milestoneConditionedEconomicReferenceUSD": 5877,
+        "sensitivityDeltaUSD": 1052,
+        "targetMilestone": "Qualify the agreed existing software or research work, rights and recipient handover. Separate intended-use and release requirements remain open.",
+        "acceptanceRule": "Maturity sensitivity only; not a future asking price, forecast or acceptance.",
+        "modelBasis": "Same cost inputs; target-stage factors only."
+      },
+      "calculationInputs": {
+        "stage": "R",
+        "potential": "M",
+        "sector": "Media & Creator Technology",
+        "route": "Definition-stage documentation / licensing"
+      },
+      "valuesUSD": {
+        "sellerAskUSD": 3290,
+        "negotiationLowUSD": 2632,
+        "negotiationHighUSD": 4113,
+        "replacementCostUSD": 10968,
+        "marketComparableProxyUSD": 6416,
+        "incomeLicensingProxyUSD": 0,
+        "probabilityAdjustedStrategicValueUSD": 2285,
+        "triangulatedEconomicReferenceUSD": 4825
+      },
+      "assessment": {
+        "assessedOn": "2026-12-09",
+        "offeredEdition": "Studio organisation and independent catalogue documentation",
+        "financialScopeRule": "Initial scoped reproduction estimate; only identified existing written work and accepted baseline are considered.",
+        "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+        "costEvidenceLabel": "Defined seller work-package budget",
+        "costEvidenceNote": "Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.",
+        "qualification": {
+          "technicalMaturity": "R",
+          "evidenceMaturity": "E1",
+          "ipRightsMaturity": "R0",
+          "commercialMaturity": "C2",
+          "transferReadiness": "T1"
+        },
+        "marketValueStatus": "NOT_ESTABLISHED",
+        "commercialEvidence": "No attributable income, observed acquisition transaction or independent professional appraisal is established.",
+        "acceptancePosition": "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded."
+      }
     }
   ],
   "portfolioUSD": {
-    "sellerAskUSD": 28471831,
-    "negotiationLowUSD": 22748180,
-    "negotiationHighUSD": 35647919,
-    "replacementCostUSD": 119691042,
-    "marketComparableProxyUSD": 134935239,
-    "incomeLicensingProxyUSD": 158251325,
-    "probabilityAdjustedStrategicValueUSD": 147103667,
-    "triangulatedEconomicReferenceUSD": 140046362
+    "sellerAskUSD": 28738902,
+    "negotiationLowUSD": 22961837,
+    "negotiationHighUSD": 35981758,
+    "replacementCostUSD": 120598096,
+    "marketComparableProxyUSD": 135799790,
+    "incomeLicensingProxyUSD": 159149506,
+    "probabilityAdjustedStrategicValueUSD": 147851822,
+    "triangulatedEconomicReferenceUSD": 140887525
   }
 }

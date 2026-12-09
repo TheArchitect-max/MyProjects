@@ -88,7 +88,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 20,000; add EUR 74,500 for Hybrid model routing, long-form workflow, RAG, checkpointing and operator-governance candidate. Added recreation allowance EUR 248,500, from 2,300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Hybrid model routing, long-form workflow, RAG, checkpointing and operator-governance candidate — 2300 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -98,7 +98,7 @@ Reviewed first-party work: Main first-party product definition and identity reco
 
 Remaining limits: No independent end-to-end GGUF/model-quality, RAM/latency or provider billing acceptance; RC26 not merged.
 
-Price decision: Preserved seller asking baseline EUR 20,000; add EUR 74,500 for Hybrid model routing, long-form workflow, RAG, checkpointing and operator-governance candidate. Added recreation allowance EUR 248,500, from 2,300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

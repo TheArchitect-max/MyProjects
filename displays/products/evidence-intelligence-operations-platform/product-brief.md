@@ -87,7 +87,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 169,000; add EUR 9,500 for Authorized document connectors and verified collection proofs. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Authorized document connectors and verified collection proofs — 300 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -97,7 +97,7 @@ Reviewed first-party work: Evidence ingestion, classification and workspace doma
 
 Remaining limits: Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation.
 
-Price decision: Preserved seller asking baseline EUR 169,000; add EUR 9,500 for Authorized document connectors and verified collection proofs. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

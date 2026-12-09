@@ -82,7 +82,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 240,000; add EUR 7,500 for Finite-input hardening and repository-wide fusion runtime corrections. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Finite-input hardening and repository-wide fusion runtime corrections — 240 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -92,7 +92,7 @@ Reviewed first-party work: Sensor-fusion state, decision and control models; Cal
 
 Remaining limits: No production safety, calibrated RUL or live multi-source clock synchronization; no automatic actuation; v1.8.1 remains unmerged.
 
-Price decision: Preserved seller asking baseline EUR 240,000; add EUR 7,500 for Finite-input hardening and repository-wide fusion runtime corrections. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
