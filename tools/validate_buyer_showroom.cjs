@@ -91,7 +91,7 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  assert.throws(()=>r.validate({...d,projects:[{...d.projects[0],unapprovedField:'not publishable'},...d.projects.slice(1)]}));
  let loadedMathScripts=0;const cachedShell={...sandbox,PricingMath:undefined,document:{currentScript:sandbox.document.currentScript,createElement:tag=>{assert.equal(tag,'script');return {}},head:{appendChild:script=>{assert.equal(new URL(script.src).pathname,'/MyProjects/assets/pricing-math.js');loadedMathScripts++;cachedShell.PricingMath=require(path.join(root,'assets/pricing-math.js'));script.onload()}}}};
  vm.createContext(cachedShell);vm.runInContext(source,cachedShell);const cachedData=await cachedShell.showroom.load();assert.equal(cachedData.calculation.status,'PASS');assert.equal(loadedMathScripts,1);
- const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,20);assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('141 assets'));
+ const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,21);assert(navigation.includes('strategy.html">Development & investment strategy</a>'));assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('141 assets'));
 
  // Portfolio-level ambition is explicit, verbatim, and never presented as a completed project.
  const completionCopy=[
@@ -100,6 +100,11 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
   'Full realization remains subject to technical feasibility, successful validation, available resources, and applicable regulatory requirements.'
  ];
  const completionHome=r.home(d);
+ assert.equal((completionHome.match(/id="development-investment-strategy"/g)||[]).length,1);
+ assert(completionHome.includes("CREATE → BUILD → VALIDATE → OWN → SELECT → CAPITALIZE → SCALE"));
+ const strategy=fs.readFileSync(path.join(root,"strategy.html"),"utf8");
+ for(const term of ["Capital-Efficient IP Development","Development portfolio versus investment portfolio","not an offer of securities","market demand","Independent commercialization"])assert(strategy.includes(term));
+ assert(fs.readFileSync(path.join(root,"sitemap.xml"),"utf8").includes("/MyProjects/strategy.html"));
  assert.equal((completionHome.match(/id="completion-commitment"/g)||[]).length,1);
  assert(completionHome.includes('<h2 id="completion-commitment-title">Our Commitment to Complete Product Realization</h2>'));
  for(const paragraph of completionCopy)assert(completionHome.includes('<p>'+paragraph+'</p>'));
