@@ -36,18 +36,18 @@ for a in c['projects']:
   x['basisDate']=day;x['assessment'].update(assessedOn=day,offeredEdition=edition,acceptancePosition=limits)
   x['costBasisNote']=f'Preserved seller baseline {money(oldask)} and recreation {money(oldcost)}. Distinct new work adds {money(cost)} recreation and {money(ask)} asking reference under the existing incremental rule. Historical budget confidence retained.'
   a['askingReferenceEUR']=x['values']['sellerAskEUR'];a['capabilities']+=[scope.split(';')[0]];a['maturityNote']=limits
-  a['materialBoundaries']=[limits]
+  a['materialBoundaries']=[z for z in a['materialBoundaries'] if not (ref=='TA-IP-001' and ('Historical main' in z or 'Written STELLA development' in z))]+[limits]
   v['version']=edition;v['developmentEdition']='Separately scoped written development, acceptance unresolved.' if ref in ('TA-IP-094','TA-IP-021') else ''
-  v['productDetails']=[{'title':'Source review - '+day,'text':scope,'items':[limits]}]
+  v['productDetails']=[z for z in v['productDetails'] if not z['title'].startswith('Source review')]+[{'title':'Source review - '+day,'text':scope,'items':[limits]}]
   v['sellerConditions']+=['Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.']
-  v['offeredEdition']=scope+' '+limits
+  v['offeredEdition']='Previously offered first-party baseline plus distinct additional work: '+scope+' '+limits
   if ref=='TA-IP-001':
    a['availability']='Defined AS IS merged first-party software work; scope qualification required'
    a['offeredScope']=[z for z in a['offeredScope'] if 'written development delta' not in z]
    v['offeredEdition']='Previously priced written development merged; additional evidence-replay tooling is separately budgeted. '+limits
    v['sellerConditions']=[z for z in v['sellerConditions'] if 'Freeze the agreed main and written-development' not in z]+['Freeze the agreed merged edition and review remaining field qualification separately.']
   if ref=='TA-IP-094':a['availability']='Defined AS IS main and separately scoped written candidate, subject to acceptance'
-  r.update(sourceBaseline=edition,developmentEvidence=scope,demonstratedScope=scope,currentLimitations=limits,currentCandidateSummary=v['developmentEdition'] or 'Merged development; separate qualification limits remain.',currentPriceRationale=x['costBasisNote'])
+  r.update(sourceBaseline=edition,developmentEvidence=r.get('developmentEvidence','')+' Additional work: '+scope,demonstratedScope=r.get('demonstratedScope','')+' Additional work: '+scope,currentLimitations=limits,currentCandidateSummary=v['developmentEdition'] or 'Merged development; separate qualification limits remain.',currentPriceRationale=x['costBasisNote'])
  r.update(checkedOn=day,sourceSnapshotVerifiedAt=day,functionalReexecution='NOT_RUN',technicalReevaluationStatus='SOURCE_DESK_CHANGED_SCOPE_REVIEW' if changed else 'SOURCE_DESK_BASELINE_RECONFIRMED',sourceReviewBasis='Exact main and candidate identity comparison; selected changed scope and source-reported evidence reviewed. No fresh private product execution.' if changed else 'Exact main and available open-PR head inventory compared with the prior review; retained earlier documentary scope, no new implementation reinspection or product execution.',previousAskingReferenceEUR=oldask,currentAskingReferenceEUR=x['values']['sellerAskEUR'],askingReferenceChangeEUR=ask,previousRecreationCostEUR=oldcost,currentRecreationCostEUR=x['values']['replacementCostEUR'],priceDecision='BASELINE_PLUS_SCOPED_WORK' if ask else 'BASELINE_RETAINED',priceDecisionReason=x['costBasisNote'] if ask else 'Previously published asking and recreation references retained. No separately priced new work established in this review.',sourceMainChangedSincePreviousReview=ref in spec['mainChanges'])
  if ref in spec['mainChanges']:
   r['sourceMainSha']=r['sourceMainCommitSha']=spec['mainChanges'][ref];r['sourceTreeSha']=mainTrees[ref]
