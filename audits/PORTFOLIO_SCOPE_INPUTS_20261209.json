@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-09",
+  "status": "REVIEW_INPUTS",
+  "baselineCommit": "a169f38bcd5cebce00c4d5db071086167e67bf64",
+  "newAssets": [
+    {
+      "id": 129,
+      "alias": "Althea",
+      "title": "Universal Engineering & Governance Engine",
+      "slug": "universal-engineering-and-governance-engine",
+      "categoryId": "software-assurance-control",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "stage": "R",
+      "potential": "M",
+      "sector": "Enterprise Software & Operations",
+      "route": "Definition-stage documentation / licensing",
+      "edition": "P0 specification candidate",
+      "summary": "Governance specification for evidence-led engineering, research and controlled development.",
+      "potentialBuyers": [
+        "Engineering organisations",
+        "Quality-assurance teams",
+        "Research programme managers"
+      ],
+      "capabilities": [
+        "Document lifecycle and evidence requirements",
+        "Define policy and authority boundaries",
+        "Record draft formal governance rules"
+      ],
+      "outputTypes": [
+        "Governance specification",
+        "Draft policy inventory",
+        "Acceptance framework"
+      ],
+      "limits": "P0 HOLD; no accepted executable engine or service.",
+      "work": [
+        [
+          "Governance architecture and lifecycle specification",
+          56
+        ],
+        [
+          "Original policy and evidence-rule formalisation",
+          80
+        ],
+        [
+          "Structural review and documentation controls",
+          24
+        ]
+      ],
+      "mainSha": "57f82ac2c3d8f242082cceaf06bb4f4fec82ac2f",
+      "candidateSha": "2edb83e5f11fc216a8d2898d97a154dd7a01aaec",
+      "repositoryId": 1469669845
+    },
+    {
+      "id": 130,
+      "alias": "Cassia",
+      "title": "Universal Computational Discovery Platform",
+      "slug": "universal-computational-discovery-platform",
+      "categoryId": "physics-math-optimization",
+      "buyerGroupIds": [
+        "software",
+        "research",
+        "enterprise"
+      ],
+      "stage": "V",
+      "potential": "H",
+      "sector": "Research & Scientific Software",
+      "route": "Research / R&D licensing",
+      "edition": "P3-WP4 R7 bounded synthesis acceptance",
+      "summary": "Research platform for bounded specification-driven discovery, candidate search and verification.",
+      "potentialBuyers": [
+        "Formal-methods teams",
+        "Research software companies",
+        "Computational research groups"
+      ],
+      "capabilities": [
+        "Represent bounded candidate expressions",
+        "Search admissible candidates",
+        "Replay restricted solver results",
+        "Record bounded verification evidence"
+      ],
+      "outputTypes": [
+        "Candidate programs",
+        "Verification reports",
+        "Benchmark records"
+      ],
+      "limits": "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim.",
+      "work": [
+        [
+          "Representation, contracts and bounded expression evaluation",
+          176
+        ],
+        [
+          "Search, indexing and native acceleration",
+          224
+        ],
+        [
+          "Restricted solver integration and independent replay",
+          240
+        ],
+        [
+          "Benchmark and resource comparison infrastructure",
+          200
+        ],
+        [
+          "Bounded certificate, strategy and interface work",
+          200
+        ],
+        [
+          "Qualification, regression and documentation",
+          160
+        ]
+      ],
+      "mainSha": "cf51a748611f3e8fe9814d75f552fd51261e0076",
+      "candidateSha": null,
+      "repositoryId": 1467150993
+    },
+    {
+      "id": 131,
+      "alias": "Dahlia",
+      "title": "Universal API Aggregation & Integration Platform",
+      "slug": "universal-api-aggregation-integration-platform",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "stage": "R",
+      "potential": "H",
+      "sector": "Enterprise, Web & Commerce",
+      "route": "Web platform infrastructure / SaaS / licensing",
+      "edition": "R0 accepted; R1 offline core candidate",
+      "summary": "Provider-neutral integration architecture with an initial offline execution core and policy contracts.",
+      "potentialBuyers": [
+        "API product developers",
+        "Enterprise integration teams",
+        "Workflow software companies"
+      ],
+      "capabilities": [
+        "Define integration and adapter contracts",
+        "Written candidate: execute bounded offline requests",
+        "Written candidate: enforce core policy and validate results"
+      ],
+      "outputTypes": [
+        "Integration specification",
+        "Offline core candidate",
+        "Qualification records"
+      ],
+      "limits": "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication.",
+      "work": [
+        [
+          "R0 architecture, governance and integration specifications",
+          80
+        ],
+        [
+          "R1 offline contracts, execution core and qualification",
+          80
+        ]
+      ],
+      "mainSha": "83b51213c46fec53fa1f7e0669a57dbb650b4e80",
+      "candidateSha": "35a989dbc138f62519207e42ceafe3fbf8b43edd",
+      "repositoryId": 1486133965
+    },
+    {
+      "id": 132,
+      "alias": "Isolde",
+      "title": "VESPER — The Gilded Archive",
+      "slug": "vesper-the-gilded-archive",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "stage": "P",
+      "potential": "H",
+      "sector": "Media & Creator Technology",
+      "route": "Desktop / offline software licensing",
+      "edition": "WP11C1 / 2D campaign design qualification",
+      "summary": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation.",
+      "potentialBuyers": [
+        "Independent game studios",
+        "Premium game publishers",
+        "Interactive entertainment developers"
+      ],
+      "capabilities": [
+        "Develop an original game-world and rules foundation",
+        "Author tactical campaign designs and variants",
+        "Qualify bounded routes and game-state scenarios",
+        "Retain design and original-art production records"
+      ],
+      "outputTypes": [
+        "Game development work product",
+        "Campaign designs",
+        "Qualification records"
+      ],
+      "limits": "Overall design and production remain HOLD. No finished commercial game or independent 3D product included.",
+      "work": [
+        [
+          "Original core game and mechanics foundation",
+          260
+        ],
+        [
+          "Campaign systems and tactical rules",
+          220
+        ],
+        [
+          "Authored environments and campaign layout",
+          260
+        ],
+        [
+          "Original visual production and design tooling",
+          180
+        ],
+        [
+          "Distinct design simulation and qualification work",
+          300
+        ],
+        [
+          "Current design documentation and bounded delivery preparation",
+          100
+        ]
+      ],
+      "mainSha": "b1957991f57598da9de8caf9f8decc7b083727af",
+      "candidateSha": null,
+      "repositoryId": 1477178817
+    },
+    {
+      "id": 133,
+      "alias": "Melisande",
+      "title": "The Dark Is Spoken For",
+      "slug": "the-dark-is-spoken-for",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "stage": "P",
+      "potential": "H",
+      "sector": "Media & Creator Technology",
+      "route": "Desktop / offline software licensing",
+      "edition": "D2-06c accepted scoped vertical slice",
+      "summary": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions.",
+      "potentialBuyers": [
+        "Narrative game studios",
+        "Independent game publishers",
+        "Interactive storytelling developers"
+      ],
+      "capabilities": [
+        "Explore the graphical investigation slice",
+        "Develop original procedural visual environments",
+        "Retain evidence and testimony within the game",
+        "Save and resume the bounded player state"
+      ],
+      "outputTypes": [
+        "Playable development slice",
+        "Original art and game systems",
+        "Research and qualification material"
+      ],
+      "limits": "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice.",
+      "work": [
+        [
+          "Narrative world, simulation and game-state foundations",
+          160
+        ],
+        [
+          "Independent 2D engine, navigation and interaction",
+          240
+        ],
+        [
+          "Original artwork generation and visual consistency tooling",
+          220
+        ],
+        [
+          "Lighting, civic interaction and investigative systems",
+          180
+        ],
+        [
+          "Vertical slice, tutorial and persistence",
+          112
+        ],
+        [
+          "Bounded verification and delivery engineering",
+          88
+        ]
+      ],
+      "mainSha": "a682edacef87f5feabe40898653f6f49ba2b5542",
+      "candidateSha": null,
+      "repositoryId": 1477198756
+    },
+    {
+      "id": 134,
+      "alias": "Lavinia",
+      "title": "Universal Product Realization & Commercialization Platform",
+      "slug": "universal-product-realization-commercialization-platform",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "research"
+      ],
+      "stage": "R",
+      "potential": "M",
+      "sector": "Enterprise Software & Operations",
+      "route": "Enterprise software / licensing",
+      "edition": "P0/P1 v0.1.0 written candidate",
+      "summary": "Product-development and commercial-realization research architecture with an initial offline dossier validator.",
+      "potentialBuyers": [
+        "Product-development teams",
+        "Engineering consultancies",
+        "Technology commercialization teams"
+      ],
+      "capabilities": [
+        "Define product-development evidence requirements",
+        "Written candidate: validate product dossiers",
+        "Written candidate: report coverage and unresolved blockers"
+      ],
+      "outputTypes": [
+        "Product-development specification",
+        "Dossier validator candidate",
+        "Coverage reports"
+      ],
+      "limits": "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established.",
+      "work": [
+        [
+          "Product charter, research and data contracts",
+          48
+        ],
+        [
+          "Offline dossier and coverage implementation",
+          32
+        ],
+        [
+          "Regression and qualification preparation",
+          20
+        ]
+      ],
+      "mainSha": "e64390c6b27bb00f86afd7aa1014b26dc0039b8c",
+      "candidateSha": "0d6e5c7d9efe1eaab1e28712f91bd5ff9eed5c8d",
+      "repositoryId": 1478558043
+    },
+    {
+      "id": 135,
+      "alias": "Anthea",
+      "title": "Sovereign Cyber Intelligence & Systems Architecture",
+      "slug": "sovereign-cyber-intelligence-systems-architecture",
+      "categoryId": "security-traceability",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "stage": "V",
+      "potential": "H",
+      "sector": "Identity, Privacy & Assurance",
+      "route": "Private deployment / enterprise licensing",
+      "edition": "v1.0.0rc4 / P10 WP3 private engineering acceptance",
+      "summary": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+      "potentialBuyers": [
+        "Cyber-assurance teams",
+        "Architecture governance groups",
+        "Engineering software companies"
+      ],
+      "capabilities": [
+        "Review declared architectures and trust boundaries",
+        "Inventory approved local metadata and evidence",
+        "Produce bounded risk and assurance observations",
+        "Generate offline operator and domain reports"
+      ],
+      "outputTypes": [
+        "Architecture reports",
+        "Evidence and policy records",
+        "Bounded risk assessments"
+      ],
+      "limits": "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.",
+      "work": [
+        [
+          "Architecture, scope, graph and policy models",
+          128
+        ],
+        [
+          "Inventory, evidence and risk review",
+          112
+        ],
+        [
+          "Synthetic defensive and forensic research",
+          112
+        ],
+        [
+          "Performance and orchestration layers",
+          112
+        ],
+        [
+          "Distribution, operator configuration and reports",
+          96
+        ],
+        [
+          "Native regression, reproducibility and handover qualification",
+          80
+        ]
+      ],
+      "mainSha": "510c33eb224c9f1799d82d5ef00272688b0eadd6",
+      "candidateSha": null,
+      "repositoryId": 1486125466
+    },
+    {
+      "id": 136,
+      "alias": "Cordelia",
+      "title": "Architectural Furniture & Spatial Design Framework",
+      "slug": "architectural-furniture-spatial-design-framework",
+      "categoryId": "visual-multimodal",
+      "buyerGroupIds": [
+        "research",
+        "property",
+        "specialist"
+      ],
+      "stage": "R",
+      "potential": "M",
+      "sector": "Specialist Vertical Software",
+      "route": "Definition-stage documentation / licensing",
+      "edition": "Physical design research and concept definition",
+      "summary": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints.",
+      "potentialBuyers": [
+        "Furniture designers",
+        "Interior architecture firms",
+        "Design research teams"
+      ],
+      "capabilities": [
+        "Define the spatial design concept",
+        "Document artistic and human-use requirements",
+        "Review preliminary engineering risks and research boundaries"
+      ],
+      "outputTypes": [
+        "Concept designs",
+        "Design requirements",
+        "Research and risk records"
+      ],
+      "limits": "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded.",
+      "work": [
+        [
+          "Original spatial concept and design canon",
+          64
+        ],
+        [
+          "Human-use and preliminary engineering specifications",
+          56
+        ],
+        [
+          "Design research, risks and documentation",
+          40
+        ]
+      ],
+      "mainSha": "c633900bafa93b10584484f2a29f43ef6f1e4b00",
+      "candidateSha": null,
+      "repositoryId": 1474966450
+    },
+    {
+      "id": 137,
+      "alias": "Cassandra",
+      "title": "Strategic Software IP Acquisition Portfolio",
+      "slug": "strategic-software-ip-acquisition-portfolio",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "enterprise",
+        "software",
+        "specialist"
+      ],
+      "stage": "P",
+      "potential": "M",
+      "sector": "Enterprise Software & Operations",
+      "route": "Enterprise software / licensing",
+      "edition": "Private acquisition-documentation and portfolio review tooling",
+      "summary": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+      "potentialBuyers": [
+        "Technology acquisition teams",
+        "IP portfolio managers",
+        "Commercial diligence organisations"
+      ],
+      "capabilities": [
+        "Maintain portfolio identity and reference records",
+        "Reconcile historical and current acquisition documentation",
+        "Validate bounded portfolio-record consistency"
+      ],
+      "outputTypes": [
+        "Record-management tooling",
+        "Acquisition process templates",
+        "Consistency reports"
+      ],
+      "limits": "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded.",
+      "work": [
+        [
+          "Unique portfolio record and reference tooling",
+          56
+        ],
+        [
+          "Independent validation and reconciliation utilities",
+          40
+        ],
+        [
+          "Distinct acquisition workflow documentation",
+          24
+        ]
+      ],
+      "mainSha": "d40baf3a1d9880ff98466e9f515f52b0491f9969",
+      "candidateSha": null,
+      "repositoryId": 1424273304
+    },
+    {
+      "id": 138,
+      "alias": "Seraphina",
+      "title": "Commercial Intelligence & Revenue Architecture Platform",
+      "slug": "commercial-intelligence-revenue-architecture-platform",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "specialist"
+      ],
+      "stage": "R",
+      "potential": "H",
+      "sector": "Enterprise, Web & Commerce",
+      "route": "Enterprise software / licensing",
+      "edition": "P0 accepted; P1 asset-registry candidate",
+      "summary": "Commercial intelligence research architecture with a written offline asset-registry implementation.",
+      "potentialBuyers": [
+        "IP commercialization teams",
+        "Business software developers",
+        "Product portfolio managers"
+      ],
+      "capabilities": [
+        "Define commercial evidence and lifecycle requirements",
+        "Written candidate: maintain structured asset registry records",
+        "Written candidate: produce bounded asset reports"
+      ],
+      "outputTypes": [
+        "Commercial research specification",
+        "Asset registry candidate",
+        "Qualification material"
+      ],
+      "limits": "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run.",
+      "work": [
+        [
+          "P0 original commercial and governance specification",
+          96
+        ],
+        [
+          "P1 registry, CLI and validation candidate",
+          64
+        ]
+      ],
+      "mainSha": "fa781a5de8391128e160cba11c9242cd28a0f6b6",
+      "candidateSha": "328e9580d837f12295ed4bf8246f2a91c583f39b",
+      "repositoryId": 1486130618
+    },
+    {
+      "id": 139,
+      "alias": "Ariadna",
+      "title": "Repo Orbit",
+      "slug": "repo-orbit",
+      "categoryId": "software-assurance-control",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "stage": "V",
+      "potential": "H",
+      "sector": "Enterprise Software & Operations",
+      "route": "Desktop / offline software licensing",
+      "edition": "R9/R10 bounded native baseline; remediation candidate",
+      "summary": "Offline Git-history exploration and visual analysis tool with local interactive output.",
+      "potentialBuyers": [
+        "Software engineering teams",
+        "Developer-tool companies",
+        "Repository assurance organisations"
+      ],
+      "capabilities": [
+        "Explore local repository history",
+        "Compare historical snapshots and activity",
+        "Generate an offline interactive atlas",
+        "Export visual views"
+      ],
+      "outputTypes": [
+        "Interactive local atlas",
+        "Repository activity reports",
+        "Visual exports"
+      ],
+      "limits": "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted.",
+      "work": [
+        [
+          "Git history traversal, analysis and data model",
+          176
+        ],
+        [
+          "Interactive viewer and navigation",
+          176
+        ],
+        [
+          "Export and offline packaging",
+          88
+        ],
+        [
+          "Security boundary, native qualification and documentation",
+          160
+        ],
+        [
+          "Separate written offline-locality remediation candidate",
+          72
+        ]
+      ],
+      "mainSha": "0eeb5607a80e67493f25f0c906fc22febddbb279",
+      "candidateSha": "1a1bb81e0f5eefb8e9375ca158f3b2c994ca0e58",
+      "repositoryId": 1465524584
+    },
+    {
+      "id": 140,
+      "alias": "Bellona",
+      "title": "The Bell That Owes",
+      "slug": "the-bell-that-owes",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "stage": "P",
+      "potential": "H",
+      "sector": "Media & Creator Technology",
+      "route": "Desktop / offline software licensing",
+      "edition": "D09 qualified; D10 lighting candidate",
+      "summary": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt.",
+      "potentialBuyers": [
+        "Independent game publishers",
+        "Puzzle-game developers",
+        "Interactive entertainment studios"
+      ],
+      "capabilities": [
+        "Play bounded strategic timing puzzles",
+        "Progress through authored scores and campaign selections",
+        "Use local save and cinematic presentation foundations",
+        "Written candidate: extend lighting presentation"
+      ],
+      "outputTypes": [
+        "Offline game development edition",
+        "Original game rules and authored content",
+        "Qualification material"
+      ],
+      "limits": "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review.",
+      "work": [
+        [
+          "Original mechanics, scores and game-state engine",
+          160
+        ],
+        [
+          "Player experience, accessibility and replay controls",
+          112
+        ],
+        [
+          "Original visual and acoustic production work",
+          160
+        ],
+        [
+          "Cinematic, campaign and presentation integration",
+          136
+        ],
+        [
+          "Native qualification, delivery and documentation",
+          112
+        ],
+        [
+          "Separate D10 lighting candidate",
+          24
+        ]
+      ],
+      "mainSha": "678e5c5a195c6712d2d18ba7ca0547232503f2ae",
+      "candidateSha": "42f921b228c3755cfb04343e4f901590e28fbbc1",
+      "repositoryId": 1477207911
+    },
+    {
+      "id": 141,
+      "alias": "Galatea",
+      "title": "Universal Embodied Artificial Intelligence Platform",
+      "slug": "universal-embodied-artificial-intelligence-platform",
+      "categoryId": "adaptive-intelligence",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "research"
+      ],
+      "stage": "R",
+      "potential": "H",
+      "sector": "AI, Decision & Knowledge Systems",
+      "route": "Definition-stage documentation / licensing",
+      "edition": "R0 foundation documentation candidate",
+      "summary": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan.",
+      "potentialBuyers": [
+        "Interactive AI research teams",
+        "Software product developers",
+        "Digital interaction research organisations"
+      ],
+      "capabilities": [
+        "Document the system architecture and interfaces",
+        "Specify privacy, identity and security requirements",
+        "Define phased verification and research gates"
+      ],
+      "outputTypes": [
+        "Architecture specification",
+        "Requirements and governance records",
+        "Structural review material"
+      ],
+      "limits": "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists.",
+      "work": [
+        [
+          "Original architecture and interface definitions",
+          40
+        ],
+        [
+          "Privacy, risk and governance specification",
+          24
+        ],
+        [
+          "Phased research and structural verification material",
+          32
+        ]
+      ],
+      "mainSha": "dcb16feaccc61e357456a26a6bdaafb4744e4029",
+      "candidateSha": "e0f6117cb67b23178f4c1a5d252fdade4072d108",
+      "repositoryId": 1486175104
+    },
+    {
+      "id": 142,
+      "alias": "Calista",
+      "title": "The Architect — Game Department",
+      "slug": "the-architect-game-department",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "software",
+        "specialist"
+      ],
+      "stage": "R",
+      "potential": "M",
+      "sector": "Media & Creator Technology",
+      "route": "Definition-stage documentation / licensing",
+      "edition": "Studio organisation and independent catalogue documentation",
+      "summary": "Game-studio development and presentation framework for original premium artistic 2D game IP.",
+      "potentialBuyers": [
+        "Independent game studios",
+        "Creative production teams",
+        "Interactive entertainment organisations"
+      ],
+      "capabilities": [
+        "Document studio production and artistic standards",
+        "Maintain a curated game-development catalogue",
+        "Specify independent development and IP boundaries"
+      ],
+      "outputTypes": [
+        "Studio documentation",
+        "Independent showcase design",
+        "Production methodology"
+      ],
+      "limits": "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded.",
+      "work": [
+        [
+          "Original studio strategy and production standards",
+          48
+        ],
+        [
+          "Standalone showcase and portfolio presentation",
+          32
+        ],
+        [
+          "IP boundary and catalogue governance",
+          16
+        ]
+      ],
+      "mainSha": "714b7a829f82b7d4bdd3424ac403a9e7403cc72f",
+      "candidateSha": null,
+      "repositoryId": 1477169754
+    }
+  ],
+  "mainChanges": {
+    "TA-IP-001": "ad71e7f38c7727fb7a6ca04edf0c6472e700a391",
+    "TA-IP-021": "7c5319ee6ddcbbd8d354021d68ffb385008e9f78",
+    "TA-IP-054": "094af1b0e65c68d2ef158381a53e7e3e74dd9188",
+    "TA-IP-077": "825b00d5fe71ef91be6485ce01ce8ab2f648b7bf",
+    "TA-IP-110": "a3562422cc8e1249f084542d8f64f55c99f4c538"
+  },
+  "candidateChanges": {
+    "TA-IP-001": null,
+    "TA-IP-021": "b909578b4392e370cc1915444d394ce1b39ff8d7",
+    "TA-IP-094": "73a14e0de47da75499e4da1450376d63c125b373",
+    "TA-IP-018": "50c257ba18a1b728833031a2ea1d3acf524cb6e2"
+  },
+  "separateCandidateBudgetIds": [
+    131,
+    138,
+    139,
+    140
+  ],
+  "additionalExistingCandidate": {
+    "ref": "TA-IP-021",
+    "work": [
+      [
+        "Additional written metering-integrity and regression candidate",
+        16
+      ]
+    ]
+  },
+  "boundary": "Owner-directed inclusion of all 141 accessible private repositories. 127 main heads compared; 122 unchanged, five changed. Open PR inventory compared; source-native evidence is documentary, not new execution. Prior cost anchors are seller assumptions. New work budgets are estimated reproduction effort. No private source code, private repository URLs or confidential buyer material may be published."
+}
