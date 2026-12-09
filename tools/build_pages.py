@@ -13,7 +13,7 @@ def shell(title,summary,canonical,interview_url=''):
  if interview_url:
   fallback = ' · <a href="'+escape(interview_url,quote=True)+'">Read the interview with Harm Booij</a>'
  elif canonical == BASE:
-  fallback = ' · <a href="/MyProjects/interviews/">Interviews with Harm Booij</a>'
+  fallback = ' · <a href="/MyProjects/interviews/">Interviews with Harm Booij</a> · <a href="/MyProjects/strategy.html">Development &amp; investment strategy</a>'
  html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#070604"><meta name="color-scheme" content="dark"><title>'+escape(title)+' — THEARCHITECT_MAX</title><meta name="description" content="'+escape(summary,quote=True)+'"><meta property="og:title" content="'+escape(title,quote=True)+'"><meta property="og:description" content="'+escape(summary,quote=True)+'"><meta property="og:type" content="website"><link rel="canonical" href="'+canonical+'"><link rel="stylesheet" href="/MyProjects/assets/im4.css?v=im36"><link rel="stylesheet" href="/MyProjects/assets/buyer-showroom.css?v=seller14">'+('<link rel="stylesheet" href="/MyProjects/assets/connections-review.css?v=connections1">' if canonical.endswith('/connections.html') else '')+'</head><body><div id="app"'+attribute+'><main id="main"><section class="page-hero"><div class="shell"><p class="eyebrow">THEARCHITECT_MAX</p><h1>Software IP acquisition catalogue.</h1><p>Review independent assets, their purpose and buyer information.</p></div></section></main></div><script src="/MyProjects/assets/pricing-math.js?v=calc16" defer></script><script src="/MyProjects/assets/im.js?v=showroom47-source-refresh-20261209" defer></script><script src="/MyProjects/assets/audio-player.js?v=music3" defer></script><noscript><p><a href="/MyProjects/displays/">Open the complete project presentation collection</a>'+fallback+'</p></noscript></body></html>\n'
  if canonical.endswith('/musk.html'):
   return html.replace('seller14','seller16-quality-reference-20261121').replace('showroom47-source-refresh-20261209','showroom47-source-refresh-20261209')
@@ -82,6 +82,7 @@ def main():
  inventory=json.loads((ROOT/'assets/portfolio-identity-ledger.json').read_text())
  assert len(inventory['assets'])==141 and len({a['id'] for a in inventory['assets']})==141
  urls.extend([BASE+'interviews/', *(BASE+path for path in interviews.values())])
+ urls.append(BASE+'strategy.html') # standalone, non-generated strategy publication
  site_links=set(urls)
  for a in inventory['assets']:
   for link in [a['profileUrl'],a['displayUrl']]:
