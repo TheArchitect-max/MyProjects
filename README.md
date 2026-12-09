@@ -12,7 +12,7 @@
 
 ## Asset identity and information
 
-The public catalogue contains 141 individually identified software and research IP assets. Each asset has one current TA-IP reference, canonical project title and feminine reference name. Individual presentations link to the asset dossier, factsheet PDF and product brief. Compatibility routes preserve earlier links without creating additional assets. Only the two public publication repositories are excluded. Private supporting assets are included for unique first-party scope only. All 141 projects are linked to distinct private repositories. Source-side identity records confirm 121 portfolio assignments. TA-IP-122–127 and TA-IP-129–142 retain provisional portfolio aliases.
+The public catalogue contains 141 individually identified software and research IP assets. Each asset has one current TA-IP reference, canonical project title and feminine reference name. Individual presentations link to the asset dossier, factsheet PDF and product brief. Compatibility routes preserve earlier links without creating additional assets. Only the two public publication repositories are excluded. Private supporting assets are included for unique first-party scope only. All 141 projects are linked to distinct private repositories. All 141 source-side identity files were read back and confirmed on 9 December 2026. Each matches the unique portfolio ID, feminine name, persistent repository identity, canonical title and both public presentation URLs. TA-IP-128 remains retired and is not reused. See [the identity verification record](audits/ASSET_IDENTITY_VERIFICATION_20261209.json).
 
 ## Financial references
 

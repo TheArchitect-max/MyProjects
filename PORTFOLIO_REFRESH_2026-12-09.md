@@ -9,3 +9,7 @@
 - The temporary static generation job was removed; routine website validation is read-only. No application runtime, account, database or payment processing was introduced.
 
 Canonical reconciliation: [December ledger](audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261209.json). The earlier partial review remains historical only.
+
+## Identity registration follow-up — 9 December 2026
+
+The 20 provisional assignments in the original refresh were subsequently confirmed in their own private source repositories. All 141 identity files were read back and matched to the register. No product code, source acceptance or pricing changed; see `audits/ASSET_IDENTITY_VERIFICATION_20261209.json`.
