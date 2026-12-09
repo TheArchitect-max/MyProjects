@@ -1,7 +1,7 @@
 {
   "schema": "thearchitect-portfolio-identity-ledger-1",
   "basisDate": "2026-12-09",
-  "scope": "141 private source-linked assets; 121 previously registered aliases and 20 provisional aliases. TA-IP-128 is retired and not reused. Only two public publication repositories are excluded.",
+  "scope": "141 private source-linked assets; all 141 unique portfolio IDs and feminine aliases verified in their respective default-branch identity files on 9 December 2026. TA-IP-128 is retired and not reused. Only two public publication repositories are excluded.",
   "inventory": {
     "totalGitHubRepositories": 143,
     "privateRepositories": 141,
@@ -9,8 +9,8 @@
     "distinctPrivateIPAssets": 141,
     "publishedIndividualAskingReferences": 141,
     "newUnpricedAssets": 0,
-    "verifiedSourceIdentities": 121,
-    "provisionalPortfolioIdentities": 20
+    "verifiedSourceIdentities": 141,
+    "provisionalPortfolioIdentities": 0
   },
   "exclusions": {
     "publicRepositoryCount": 2,
@@ -1481,7 +1481,7 @@
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fractal-physics-discovery-platform/",
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fractal-physics-discovery-platform/",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL"
     },
     {
@@ -1494,7 +1494,7 @@
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-dark-sector-research-platform/",
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL"
     },
     {
@@ -1506,7 +1506,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-digital-cloning-platform/",
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "A local research workbench for versioned digital records, variants and comparisons across several declared domains."
     },
     {
@@ -1518,7 +1518,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cognitive-intelligence-architecture/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "A research architecture and deterministic evidence-validation toolkit with a historical reference corpus and documented future workflow designs."
     },
     {
@@ -1530,7 +1530,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-financial-value-creation-platform/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "An exploratory research archive with bounded computational experiments examining whether a generated capability can produce an independently verifiable benefit."
     },
     {
@@ -1542,7 +1542,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/",
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "A mathematically bounded decision engine and training foundation with a provider-independent backend transport."
     },
     {
@@ -1554,7 +1554,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Governance specification for evidence-led engineering, research and controlled development."
     },
     {
@@ -1566,7 +1566,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/",
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Research platform for bounded specification-driven discovery, candidate search and verification."
     },
     {
@@ -1578,7 +1578,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-api-aggregation-integration-platform/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Provider-neutral integration architecture with an initial offline execution core and policy contracts."
     },
     {
@@ -1590,7 +1590,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vesper-the-gilded-archive/",
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation."
     },
     {
@@ -1602,7 +1602,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-dark-is-spoken-for/",
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions."
     },
     {
@@ -1614,7 +1614,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-product-realization-commercialization-platform/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Product-development and commercial-realization research architecture with an initial offline dossier validator."
     },
     {
@@ -1626,7 +1626,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/",
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence."
     },
     {
@@ -1638,7 +1638,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/architectural-furniture-spatial-design-framework/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints."
     },
     {
@@ -1650,7 +1650,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/strategic-software-ip-acquisition-portfolio/",
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Separately scoped acquisition-documentation and portfolio-record management work product."
     },
     {
@@ -1662,7 +1662,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Commercial intelligence research architecture with a written offline asset-registry implementation."
     },
     {
@@ -1674,7 +1674,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/repo-orbit/",
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Offline Git-history exploration and visual analysis tool with local interactive output."
     },
     {
@@ -1686,7 +1686,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-bell-that-owes/",
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt."
     },
     {
@@ -1698,7 +1698,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-embodied-artificial-intelligence-platform/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan."
     },
     {
@@ -1710,7 +1710,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/",
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
-      "identityVerified": false,
+      "identityVerified": true,
       "description": "Game-studio development and presentation framework for original premium artistic 2D game IP."
     }
   ]
