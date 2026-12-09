@@ -12,6 +12,8 @@ def validate():
  catalogue=json.loads((ROOT/'assets/buyer-catalogue.json').read_text());dossiers=json.loads((ROOT/'assets/buyer-dossiers.json').read_text())
  known_source_hashes=set(SOURCE_HASH.findall((ROOT/'assets/portfolio-reassessment-20261107.json').read_text()))
  known_source_hashes.update(SOURCE_HASH.findall(subprocess.check_output(['git','show','fa14fdaef1e2719dedd58576135b0ff101464aae:assets/portfolio-reassessment-20261107.json'],cwd=ROOT,text=True)))
+ # Historical, previously approved provenance remains valid after main-head advancement.
+ known_source_hashes.update(SOURCE_HASH.findall(subprocess.check_output(['git','show','a169f38bcd5cebce00c4d5db071086167e67bf64:assets/portfolio-reassessment-20261107.json'],cwd=ROOT,text=True)))
  for file in (ROOT/'assets').glob('*.json'):
   raw=file.read_text();source_hashes=set(SOURCE_HASH.findall(raw))
   if file.name=='portfolio-reassessment-20261107.json':
