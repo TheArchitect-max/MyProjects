@@ -52,5 +52,5 @@ def validate():
   assert set(a)=={'ref','legacySlug','slug'}
   for folder in [ROOT/'projects',ROOT/'displays/products']:
    s=(folder/a['legacySlug']/'index.html').read_text();assert 'noindex,follow' in s and a['slug'] in s
- return dict(result='PASS',approvedPublicProjectRecords=141,perProjectSpecificBuyerProfiles=141,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=13,privateAssetPortfolioEntries=141,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
+ return dict(result='PASS',approvedPublicProjectRecords=141,perProjectSpecificBuyerProfiles=141,applicationAreas=12,buyerGroups=10,allowedHubDataFiles=len(list((ROOT/'assets').glob('*.json'))),privateAssetPortfolioEntries=141,provenanceAllowlistApplied=True,internalDocumentDirectoryAbsent=True,legacyProfileAndDisplayRoutes=2*len(aliases),htmlPages=pages,internalLinks=links,missingTargets=0)
 if __name__=='__main__':print(json.dumps(validate(),indent=2))

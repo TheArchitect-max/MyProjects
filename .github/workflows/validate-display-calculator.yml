@@ -36,6 +36,11 @@ jobs:
           python tools/validate_publication.py
           python tools/validate_disclosure.py
           python tools/validate_source_status_20261210.py
+          python tools/validate_buyer_information.py
+          python tools/validate_interviews.py
+          python tools/validate_acquisition_dossier.py
+          SHOWROOM_RENDER_DIR=/tmp/showroom-render node tools/validate_buyer_showroom.cjs
+          python tools/audit_full_publication.py /tmp/showroom-render
       - name: Verify page generator syntax and portfolio documentation
         run: |
           python -c "import ast,pathlib; ast.parse(pathlib.Path('tools/build_pages.py').read_text(encoding='utf-8'))"
@@ -44,3 +49,19 @@ jobs:
         run: |
           git diff --exit-code
           test -z "$(git status --porcelain --untracked-files=all)"
+
+  browser-publication:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned browser test tooling outside the checkout
+        run: |
+          npm install --prefix /tmp/publication-browser --no-audit --no-fund playwright@1.51.1
+          /tmp/publication-browser/node_modules/.bin/playwright install --with-deps chromium
+      - name: Browser-test static publication on loopback only
+        run: NODE_PATH=/tmp/publication-browser/node_modules node tools/audit_browser.cjs
+      - name: Verify read-only checkout
+        run: test -z "$(git status --porcelain --untracked-files=all)"
