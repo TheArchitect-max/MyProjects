@@ -84,7 +84,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 16,500; add EUR 32,000 for Written feasibility, architecture, traceability and VolumeForge review candidate. Added recreation allowance EUR 108,000, from 1,000 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Written feasibility, architecture, traceability and VolumeForge review candidate — 1000 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -94,7 +94,7 @@ Reviewed first-party work: Mission specifications and project scaffold generator
 
 Remaining limits: No general autonomous engineering, completed real-world mission or independently validated design; stacked PR #6 depends on #5 release and exact-source tests.
 
-Price decision: Preserved seller asking baseline EUR 16,500; add EUR 32,000 for Written feasibility, architecture, traceability and VolumeForge review candidate. Added recreation allowance EUR 108,000, from 1,000 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

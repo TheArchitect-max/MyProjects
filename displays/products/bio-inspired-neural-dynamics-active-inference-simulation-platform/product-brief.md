@@ -2,13 +2,13 @@
 
 TA-IP-077 | Reference name: Iona
 
-Assessment date: 2026-11-29
+Assessment date: 2026-12-09
 
 ## Product overview
 
 Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.
 
-Identified edition: 2.9.18 · bounded CPU research software
+Identified edition: P3t R7
 
 Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 
@@ -28,6 +28,7 @@ Computational-neuroscience research software with source-locked metadata invento
 - Published-asset metadata inventory and source reconciliation
 - Metadata-only benchmark suitability and subject-group separation checks
 - Bounded suitability reporting, replay and verification
+- Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis
 
 ## Output types
 
@@ -39,6 +40,7 @@ Computational-neuroscience research software with source-locked metadata invento
 
 - Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
 ## Acquisition evidence profile
 
@@ -48,7 +50,7 @@ Computational-neuroscience research software with source-locked metadata invento
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Agreed first-party 2.9.18 · bounded CPU research software source, documentation and retained evidence; subject to separate rights and recipient acceptance.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
 Development: No separate open candidate at the reviewed snapshot.
 
@@ -57,6 +59,7 @@ Development: No separate open candidate at the reviewed snapshot.
 - Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
 - Verify intended-use technical and recipient acceptance; Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 - Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
@@ -70,16 +73,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 974,000 | 1,068,283 |
-| Negotiation reference - low | 779,200 | 854,627 |
-| Negotiation reference - high | 1,217,500 | 1,335,354 |
-| Recreation cost estimate | 3,471,500 | 3,807,541 |
-| Marketability cost scenario | 3,393,391 | 3,721,871 |
-| Monetisation cost scenario | 3,983,546 | 4,369,153 |
-| Risk-adjusted strategic reference | 3,423,715 | 3,755,131 |
-| Weighted economic reference | 3,541,563 | 3,884,386 |
+| Seller asking reference | 981,000 | 1,075,961 |
+| Negotiation reference - low | 784,800 | 860,769 |
+| Negotiation reference - high | 1,226,250 | 1,344,951 |
+| Recreation cost estimate | 3,495,500 | 3,833,864 |
+| Marketability cost scenario | 3,416,851 | 3,747,602 |
+| Monetisation cost scenario | 4,011,086 | 4,399,359 |
+| Risk-adjusted strategic reference | 3,447,385 | 3,781,092 |
+| Weighted economic reference | 3,566,047 | 3,911,240 |
 
-Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -87,18 +90,19 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 - Complete published-asset inventory and metadata reconciliation — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
 - Metadata suitability and subject-group diagnostic; Report schema and command interfaces; Reproducibility, negative-path and acceptance tooling — 96 assumed hours; NEW_MAIN_DELTA_20261129
+- Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging — 224 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN.
+Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records.
 
-Remaining limits: Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+Remaining limits: Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
-Price decision: Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Price decision: Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

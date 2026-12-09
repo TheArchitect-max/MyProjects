@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 433,500; add EUR 8,000 for Audit-chain enforcement and virtual-action evidence controls. Added recreation allowance EUR 27,000, from 250 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Audit-chain enforcement and virtual-action evidence controls — 250 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Safety and access-state policy and authorisation doma
 
 Remaining limits: This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.
 
-Price decision: Preserved seller asking baseline EUR 433,500; add EUR 8,000 for Audit-chain enforcement and virtual-action evidence controls. Added recreation allowance EUR 27,000, from 250 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

@@ -1,0 +1,1144 @@
+{
+  "schema": "incremental-portfolio-source-review-2",
+  "basisDate": "2026-12-09",
+  "baselineCommitSha": "a169f38bcd5cebce00c4d5db071086167e67bf64",
+  "inventory": {
+    "accessibleRepositories": 143,
+    "privateRepositories": 141,
+    "publicRepositories": 2,
+    "previousListedAssets": 127,
+    "retainedAssets": 127,
+    "newAssetsAdded": 14,
+    "retiredIdentityNotReused": "TA-IP-128",
+    "existingMainChanged": 5,
+    "existingMainUnchanged": 122,
+    "existingScopeChanges": 7,
+    "repricedExistingAssets": 6
+  },
+  "baselineAskingEUR": 25959000,
+  "baselineRecreationEUR": 109127500,
+  "existingAskingIncrementEUR": 34500,
+  "newProjectAskingEUR": 209000,
+  "additionAskingEUR": 243500,
+  "existingRecreationIncrementEUR": 119500,
+  "newProjectRecreationEUR": 707500,
+  "additionRecreationEUR": 827000,
+  "currentAskingEUR": 26202500,
+  "currentRecreationEUR": 109954500,
+  "offer": {
+    "projectCount": 141,
+    "discountPercent": 10,
+    "payablePercent": 90,
+    "individualAskingTotalEUR": 26202500,
+    "savingEUR": 2620250,
+    "packageAskingEUR": 23582250
+  },
+  "scope": "All accessible private projects listed individually. Historical baselines retained; distinct incremental or new unique first-party work only; duplicate portfolio/game content, external rights and future plans excluded. Seller assumptions, not market value. No fresh private product execution.",
+  "changedProjects": [
+    {
+      "ref": "TA-IP-001",
+      "title": "Modular Aerospace Research Platform",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 76000,
+      "askingIncrementEUR": 500,
+      "currentAskingEUR": 76500,
+      "baselineRecreationEUR": 253500,
+      "recreationIncrementEUR": 2500,
+      "currentRecreationEUR": 256000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Evidence replay and manifest/contract qualification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Evidence replay and manifest/contract qualification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 24,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 2256,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 2594.4,
+          "adoptedRecreationIncrementEUR": 2500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 253500,
+          "currentRecreationCostEUR": 256000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_BOUNDED_SCOPE"
+    },
+    {
+      "ref": "TA-IP-018",
+      "title": "Verifiable Execution Control Platform",
+      "decision": "BASELINE_RETAINED",
+      "reason": "Previously published asking and recreation references retained. No separately priced new work established in this review.",
+      "baselineAskingEUR": 450000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 450000,
+      "baselineRecreationEUR": 1250000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1250000,
+      "additionalWork": [],
+      "acceptance": "SOURCE_REPORTED_BOUNDED_SCOPE"
+    },
+    {
+      "ref": "TA-IP-021",
+      "title": "Songwriting Intelligence & Creative Production Platform",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 338500,
+      "askingIncrementEUR": 1500,
+      "currentAskingEUR": 340000,
+      "baselineRecreationEUR": 1128500,
+      "recreationIncrementEUR": 7500,
+      "currentRecreationEUR": 1136000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Cohort and usage reconciliation; Command and compatibility integration; Adversarial and native qualification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Cohort and usage reconciliation",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Command and compatibility integration",
+              "lowEffortHours": 8
+            },
+            {
+              "scope": "Adversarial and native qualification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 56,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 5264,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6053.6,
+          "adoptedRecreationIncrementEUR": 6000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1128500,
+          "currentRecreationCostEUR": 1134500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Additional written metering-integrity and regression candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Additional written metering-integrity and regression candidate",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 16,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 1504,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 1729.6,
+          "adoptedRecreationIncrementEUR": 1500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1134500,
+          "currentRecreationCostEUR": 1136000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-054",
+      "title": "GoldenNet Signal Intelligence Platform",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 448500,
+      "askingIncrementEUR": 4000,
+      "currentAskingEUR": 452500,
+      "baselineRecreationEUR": 1879500,
+      "recreationIncrementEUR": 13500,
+      "currentRecreationEUR": 1893000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "File ingestion; Local intake service; Storage governance; Integrated verification",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "File ingestion",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Local intake service",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Storage governance",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Integrated verification",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 128,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12032,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 13836.8,
+          "adoptedRecreationIncrementEUR": 13500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1879500,
+          "currentRecreationCostEUR": 1893000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_BOUNDED_SCOPE"
+    },
+    {
+      "ref": "TA-IP-077",
+      "title": "Bio-Inspired Neural Dynamics & Active Inference Simulation Platform",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 974000,
+      "askingIncrementEUR": 7000,
+      "currentAskingEUR": 981000,
+      "baselineRecreationEUR": 3471500,
+      "recreationIncrementEUR": 24000,
+      "currentRecreationEUR": 3495500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Synthetic response and drift models",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Frozen prediction and protocol qualification",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Sampling-phase and mean-window analysis",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Reproducible tests and evidence packaging",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 224,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 21056,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 24214.4,
+          "adoptedRecreationIncrementEUR": 24000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 3471500,
+          "currentRecreationCostEUR": 3495500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_BOUNDED_SCOPE"
+    },
+    {
+      "ref": "TA-IP-094",
+      "title": "LEARNPIANO",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 244000,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 249000,
+      "baselineRecreationEUR": 1016000,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 1033000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Library and practice refinements; Inactive integration and replay interfaces; Additional diagnostic tooling; Compatibility and regression qualification",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Library and practice refinements",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Inactive integration and replay interfaces",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Additional diagnostic tooling",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Compatibility and regression qualification",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296.0,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1016000,
+          "currentRecreationCostEUR": 1033000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-110",
+      "title": "Reality Substrate Hypothesis Testing Platform",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "reason": "Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "baselineAskingEUR": 17500,
+      "askingIncrementEUR": 16500,
+      "currentAskingEUR": 34000,
+      "baselineRecreationEUR": 59500,
+      "recreationIncrementEUR": 55000,
+      "currentRecreationEUR": 114500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Observation data, lineage and reference qualification; Calibration and correction research; Geometry and response bounds; Bounded response computation and archive replay; Reference metadata and verification controls",
+          "sourceEdition": "NEW_MAIN_DELTA_20261209",
+          "workPackages": [
+            {
+              "scope": "Observation data, lineage and reference qualification",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Calibration and correction research",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Geometry and response bounds",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Bounded response computation and archive replay",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Reference metadata and verification controls",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 512,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 48128,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 55347.2,
+          "adoptedRecreationIncrementEUR": 55000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 59500,
+          "currentRecreationCostEUR": 114500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SOURCE_REPORTED_BOUNDED_SCOPE"
+    },
+    {
+      "ref": "TA-IP-129",
+      "title": "Universal Engineering & Governance Engine",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Governance architecture and lifecycle specification",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Original policy and evidence-rule formalisation",
+              "lowEffortHours": 80
+            },
+            {
+              "scope": "Structural review and documentation controls",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296.0,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-130",
+      "title": "Universal Computational Discovery Platform",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 129,500 reproduction; EUR 38,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 38500,
+      "currentAskingEUR": 38500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 129500,
+      "currentRecreationEUR": 129500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Representation, contracts and bounded expression evaluation; Search, indexing and native acceleration; Restricted solver integration and independent replay; Benchmark and resource comparison infrastructure; Bounded certificate, strategy and interface work; Qualification, regression and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Representation, contracts and bounded expression evaluation",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Search, indexing and native acceleration",
+              "lowEffortHours": 224
+            },
+            {
+              "scope": "Restricted solver integration and independent replay",
+              "lowEffortHours": 240
+            },
+            {
+              "scope": "Benchmark and resource comparison infrastructure",
+              "lowEffortHours": 200
+            },
+            {
+              "scope": "Bounded certificate, strategy and interface work",
+              "lowEffortHours": 200
+            },
+            {
+              "scope": "Qualification, regression and documentation",
+              "lowEffortHours": 160
+            }
+          ],
+          "assumedHours": 1200,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 112800,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 129720.0,
+          "adoptedRecreationIncrementEUR": 129500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 129500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-131",
+      "title": "Universal API Aggregation & Integration Platform",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "R0 architecture, governance and integration specifications",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "R0 architecture, governance and integration specifications",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 80,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 7520,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 8648.0,
+          "adoptedRecreationIncrementEUR": 8500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 8500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "R1 offline contracts, execution core and qualification",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "R1 offline contracts, execution core and qualification",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 80,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 7520,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 8648.0,
+          "adoptedRecreationIncrementEUR": 8500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 8500,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-132",
+      "title": "VESPER — The Gilded Archive",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 142,500 reproduction; EUR 42,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 42500,
+      "currentAskingEUR": 42500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 142500,
+      "currentRecreationEUR": 142500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original core game and mechanics foundation; Campaign systems and tactical rules; Authored environments and campaign layout; Original visual production and design tooling; Distinct design simulation and qualification work; Current design documentation and bounded delivery preparation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original core game and mechanics foundation",
+              "lowEffortHours": 260
+            },
+            {
+              "scope": "Campaign systems and tactical rules",
+              "lowEffortHours": 220
+            },
+            {
+              "scope": "Authored environments and campaign layout",
+              "lowEffortHours": 260
+            },
+            {
+              "scope": "Original visual production and design tooling",
+              "lowEffortHours": 180
+            },
+            {
+              "scope": "Distinct design simulation and qualification work",
+              "lowEffortHours": 300
+            },
+            {
+              "scope": "Current design documentation and bounded delivery preparation",
+              "lowEffortHours": 100
+            }
+          ],
+          "assumedHours": 1320,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 124080,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 142692.0,
+          "adoptedRecreationIncrementEUR": 142500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 142500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-133",
+      "title": "The Dark Is Spoken For",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 108,000 reproduction; EUR 32,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 32000,
+      "currentAskingEUR": 32000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 108000,
+      "currentRecreationEUR": 108000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Narrative world, simulation and game-state foundations; Independent 2D engine, navigation and interaction; Original artwork generation and visual consistency tooling; Lighting, civic interaction and investigative systems; Vertical slice, tutorial and persistence; Bounded verification and delivery engineering",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Narrative world, simulation and game-state foundations",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Independent 2D engine, navigation and interaction",
+              "lowEffortHours": 240
+            },
+            {
+              "scope": "Original artwork generation and visual consistency tooling",
+              "lowEffortHours": 220
+            },
+            {
+              "scope": "Lighting, civic interaction and investigative systems",
+              "lowEffortHours": 180
+            },
+            {
+              "scope": "Vertical slice, tutorial and persistence",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Bounded verification and delivery engineering",
+              "lowEffortHours": 88
+            }
+          ],
+          "assumedHours": 1000,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 94000,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 108100.0,
+          "adoptedRecreationIncrementEUR": 108000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 108000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-134",
+      "title": "Universal Product Realization & Commercialization Platform",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 10,500 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 3000,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 10500,
+      "currentRecreationEUR": 10500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Product charter, research and data contracts; Offline dossier and coverage implementation; Regression and qualification preparation",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Product charter, research and data contracts",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Offline dossier and coverage implementation",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Regression and qualification preparation",
+              "lowEffortHours": 20
+            }
+          ],
+          "assumedHours": 100,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9400,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10810.0,
+          "adoptedRecreationIncrementEUR": 10500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-135",
+      "title": "Sovereign Cyber Intelligence & Systems Architecture",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 20500,
+      "currentAskingEUR": 20500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 69000,
+      "currentRecreationEUR": 69000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Architecture, scope, graph and policy models",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Inventory, evidence and risk review",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Synthetic defensive and forensic research",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Performance and orchestration layers",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Distribution, operator configuration and reports",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Native regression, reproducibility and handover qualification",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 640,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 60160,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 69184.0,
+          "adoptedRecreationIncrementEUR": 69000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 69000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-136",
+      "title": "Architectural Furniture & Spatial Design Framework",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original spatial concept and design canon; Human-use and preliminary engineering specifications; Design research, risks and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original spatial concept and design canon",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Human-use and preliminary engineering specifications",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Design research, risks and documentation",
+              "lowEffortHours": 40
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296.0,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-137",
+      "title": "Strategic Software IP Acquisition Portfolio",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 12,500 reproduction; EUR 3,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 3500,
+      "currentAskingEUR": 3500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 12500,
+      "currentRecreationEUR": 12500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Unique portfolio record and reference tooling; Independent validation and reconciliation utilities; Distinct acquisition workflow documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Unique portfolio record and reference tooling",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Independent validation and reconciliation utilities",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Distinct acquisition workflow documentation",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 120,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 11280,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 12972.0,
+          "adoptedRecreationIncrementEUR": 12500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 12500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    },
+    {
+      "ref": "TA-IP-138",
+      "title": "Commercial Intelligence & Revenue Architecture Platform",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 16,500 reproduction; EUR 4,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 4500,
+      "currentAskingEUR": 4500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 16500,
+      "currentRecreationEUR": 16500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "P0 original commercial and governance specification",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "P0 original commercial and governance specification",
+              "lowEffortHours": 96
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "P1 registry, CLI and validation candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "P1 registry, CLI and validation candidate",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 10000,
+          "currentRecreationCostEUR": 16500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-139",
+      "title": "Repo Orbit",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 72,000 reproduction; EUR 21,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 21000,
+      "currentAskingEUR": 21000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 72000,
+      "currentRecreationEUR": 72000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Git history traversal, analysis and data model; Interactive viewer and navigation; Export and offline packaging; Security boundary, native qualification and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Git history traversal, analysis and data model",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Interactive viewer and navigation",
+              "lowEffortHours": 176
+            },
+            {
+              "scope": "Export and offline packaging",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Security boundary, native qualification and documentation",
+              "lowEffortHours": 160
+            }
+          ],
+          "assumedHours": 600,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 56400,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 64860.0,
+          "adoptedRecreationIncrementEUR": 64500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 64500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Separate written offline-locality remediation candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Separate written offline-locality remediation candidate",
+              "lowEffortHours": 72
+            }
+          ],
+          "assumedHours": 72,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6768,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 7783.2,
+          "adoptedRecreationIncrementEUR": 7500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 64500,
+          "currentRecreationCostEUR": 72000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-140",
+      "title": "The Bell That Owes",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 76,000 reproduction; EUR 22,500 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 22500,
+      "currentAskingEUR": 22500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 76000,
+      "currentRecreationEUR": 76000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original mechanics, scores and game-state engine; Player experience, accessibility and replay controls; Original visual and acoustic production work; Cinematic, campaign and presentation integration; Native qualification, delivery and documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original mechanics, scores and game-state engine",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Player experience, accessibility and replay controls",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Original visual and acoustic production work",
+              "lowEffortHours": 160
+            },
+            {
+              "scope": "Cinematic, campaign and presentation integration",
+              "lowEffortHours": 136
+            },
+            {
+              "scope": "Native qualification, delivery and documentation",
+              "lowEffortHours": 112
+            }
+          ],
+          "assumedHours": 680,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 63920,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 73508.0,
+          "adoptedRecreationIncrementEUR": 73500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 73500,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Separate D10 lighting candidate",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Separate D10 lighting candidate",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 24,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 2256,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 2594.4,
+          "adoptedRecreationIncrementEUR": 2500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 73500,
+          "currentRecreationCostEUR": 76000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-141",
+      "title": "Universal Embodied Artificial Intelligence Platform",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 3000,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 10000,
+      "currentRecreationEUR": 10000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original architecture and interface definitions; Privacy, risk and governance specification; Phased research and structural verification material",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original architecture and interface definitions",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Privacy, risk and governance specification",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Phased research and structural verification material",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "SEPARATE_WRITTEN_CANDIDATE_HOLD"
+    },
+    {
+      "ref": "TA-IP-142",
+      "title": "The Architect — Game Department",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "reason": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included.",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 3000,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 10000,
+      "currentRecreationEUR": 10000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-09",
+          "scope": "Original studio strategy and production standards; Standalone showcase and portfolio presentation; IP boundary and catalogue governance",
+          "sourceEdition": "MAIN_INITIAL_SCOPE",
+          "workPackages": [
+            {
+              "scope": "Original studio strategy and production standards",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Standalone showcase and portfolio presentation",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "IP boundary and catalogue governance",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 96,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 9024,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 10377.6,
+          "adoptedRecreationIncrementEUR": 10000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 10000,
+          "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW"
+    }
+  ]
+}

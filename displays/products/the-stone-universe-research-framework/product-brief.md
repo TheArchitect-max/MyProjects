@@ -84,7 +84,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 27,500; add EUR 6,000 for Exact proper-cubic covariance and persistent-anisotropy experiments. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Exact proper-cubic covariance and persistent-anisotropy experiments — 200 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -94,7 +94,7 @@ Reviewed first-party work: Lattice Hamiltonian, Verlet and dilaton-model computa
 
 Remaining limits: R2m independent Colab evidence pending; no emergent gravity metric, SO(3) isotropy, independent physical observation or validation of spacetime microstructure.
 
-Price decision: Preserved seller asking baseline EUR 27,500; add EUR 6,000 for Exact proper-cubic covariance and persistent-anisotropy experiments. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

@@ -1,25 +1,25 @@
 {
   "schema": "dated-seller-reference-fx-review-1",
-  "assessmentDate": "2026-11-29",
-  "financialAnchorDate": "2026-11-29",
+  "assessmentDate": "2026-12-09",
+  "financialAnchorDate": "2026-12-09",
   "fxReferenceDate": "2026-11-18",
   "ecbEURUSD": 1.0968,
   "ecbSourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html",
-  "basis": "127 retained projects: the EUR 25,866,000 seller reference total dated 19 November is reduced by the EUR 21,500 retired asset and increased by EUR 114,500 for newly identified scope. Current combined seller asking references: EUR 25,959,000. Seller assumptions; no independently established market valuation.",
+  "basis": "127 retained projects and 14 newly included private projects: EUR 25,959,000 plus EUR 34,500 for distinct additional work and EUR 209,000 for new standalone scopes. Current combined seller asking references: EUR 26,202,500. Seller assumptions; no independently established market valuation.",
   "coverage": {
-    "FULL_SCOPED_BUDGET": 31,
+    "FULL_SCOPED_BUDGET": 45,
     "PARTIAL_SCOPED_BUDGET": 59,
     "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN": 37
   },
   "totalsEUR": {
-    "sellerAskEUR": 25959000,
-    "negotiationLowEUR": 20740500,
-    "negotiationHighEUR": 32501750,
-    "replacementCostEUR": 109127500,
-    "marketComparableProxyEUR": 123026294,
-    "incomeLicensingProxyEUR": 144284578,
-    "probabilityAdjustedStrategicValueEUR": 134120776,
-    "triangulatedEconomicReferenceEUR": 127686326
+    "sellerAskEUR": 26202500,
+    "negotiationLowEUR": 20935300,
+    "negotiationHighEUR": 32806125,
+    "replacementCostEUR": 109954500,
+    "marketComparableProxyEUR": 123814542,
+    "incomeLicensingProxyEUR": 145103488,
+    "probabilityAdjustedStrategicValueEUR": 134802901,
+    "triangulatedEconomicReferenceEUR": 128453250
   },
   "projects": [
     {
@@ -30,17 +30,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/modular-aerospace-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/modular-aerospace-research-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 76000,
-      "askingReferenceUSD": 83357,
-      "recreationCostEUR": 253500,
+      "askingReferenceEUR": 76500,
+      "askingReferenceUSD": 83905,
+      "recreationCostEUR": 256000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 14500,
-      "changeEUR": 61500,
+      "previousAskingReferenceEUR": 76000,
+      "changeEUR": 500,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 14,500; add EUR 61,500 for STELLA observation association, calibration, archive and CPU research implementation. Added recreation allowance EUR 205,000, from 1,900 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "pricingRationale": "Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-002",
@@ -50,17 +50,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-network-resilience-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-network-resilience-intelligence-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 106500,
       "askingReferenceUSD": 116809,
       "recreationCostEUR": 566000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 102000,
-      "changeEUR": 4500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 102,000; add EUR 4,500 for S03A rights-aware dataset screening and admission records. Added recreation allowance EUR 15,000, from 140 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 106500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-003",
@@ -70,17 +70,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/stabilitymesh/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/stabilitymesh/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 213000,
       "askingReferenceUSD": 233618,
       "recreationCostEUR": 899500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 205000,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 205,000; add EUR 8,000 for Partial-observation runtime and Google event-contract adapters. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 213000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-004",
@@ -90,7 +90,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/continuum-state-integrity-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/continuum-state-integrity-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 176500,
       "askingReferenceUSD": 193585,
@@ -100,7 +100,7 @@
       "previousAskingReferenceEUR": 176500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 176,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-005",
@@ -110,17 +110,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-intelligence-operations-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-intelligence-operations-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 178500,
       "askingReferenceUSD": 195779,
       "recreationCostEUR": 932000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 169000,
-      "changeEUR": 9500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 169,000; add EUR 9,500 for Authorized document connectors and verified collection proofs. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 178500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-006",
@@ -130,7 +130,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/faunometric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/faunometric/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 275000,
       "askingReferenceUSD": 301620,
@@ -140,7 +140,7 @@
       "previousAskingReferenceEUR": 275000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 275,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-007",
@@ -150,7 +150,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/modular-key-cryptanalysis-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/modular-key-cryptanalysis-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 109500,
       "askingReferenceUSD": 120100,
@@ -160,7 +160,7 @@
       "previousAskingReferenceEUR": 109500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 109,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-008",
@@ -170,7 +170,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/plant-environment-decision-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/plant-environment-decision-intelligence-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 300000,
       "askingReferenceUSD": 329040,
@@ -180,7 +180,7 @@
       "previousAskingReferenceEUR": 300000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 300,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-009",
@@ -190,7 +190,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/custody-integrity-assurance-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/custody-integrity-assurance-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 140000,
       "askingReferenceUSD": 153552,
@@ -200,7 +200,7 @@
       "previousAskingReferenceEUR": 140000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 140,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-010",
@@ -210,7 +210,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/tls-virtual/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/tls-virtual/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 195000,
       "askingReferenceUSD": 213876,
@@ -220,7 +220,7 @@
       "previousAskingReferenceEUR": 195000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 195,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-011",
@@ -230,7 +230,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/research-intelligence-fabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/research-intelligence-fabric/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 282000,
       "askingReferenceUSD": 309298,
@@ -240,7 +240,7 @@
       "previousAskingReferenceEUR": 282000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 282,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-012",
@@ -250,7 +250,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-governed-visual-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-governed-visual-intelligence-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 354500,
       "askingReferenceUSD": 388816,
@@ -260,7 +260,7 @@
       "previousAskingReferenceEUR": 354500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 354,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-013",
@@ -270,7 +270,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/advanced-general-purpose-ai-systems-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/advanced-general-purpose-ai-systems-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 310000,
       "askingReferenceUSD": 340008,
@@ -280,7 +280,7 @@
       "previousAskingReferenceEUR": 310000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 310,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-014",
@@ -290,7 +290,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/programmatic-search-fabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/programmatic-search-fabric/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 265000,
       "askingReferenceUSD": 290652,
@@ -300,7 +300,7 @@
       "previousAskingReferenceEUR": 265000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 265,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-015",
@@ -310,7 +310,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/protein-structure-evidence-qualification-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/protein-structure-evidence-qualification-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 100000,
       "askingReferenceUSD": 109680,
@@ -320,7 +320,7 @@
       "previousAskingReferenceEUR": 100000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 100,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-016",
@@ -330,7 +330,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/signal-processing-universal-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/signal-processing-universal-framework/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 150000,
       "askingReferenceUSD": 164520,
@@ -340,7 +340,7 @@
       "previousAskingReferenceEUR": 150000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 150,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-017",
@@ -350,7 +350,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/air-to-water-transition-vehicle/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/air-to-water-transition-vehicle/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 40000,
       "askingReferenceUSD": 43872,
@@ -360,7 +360,7 @@
       "previousAskingReferenceEUR": 40000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 40,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-018",
@@ -370,7 +370,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/verifiable-execution-control-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/verifiable-execution-control-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 450000,
       "askingReferenceUSD": 493560,
@@ -380,7 +380,7 @@
       "previousAskingReferenceEUR": 450000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 450,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-019",
@@ -390,17 +390,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/organizational-memory-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/organizational-memory-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 717500,
       "askingReferenceUSD": 786954,
       "recreationCostEUR": 1957500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 710500,
-      "changeEUR": 7000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 710,500; add EUR 7,000 for Externally pinned outcome-observation checkpoints and membership checks. Added recreation allowance EUR 23,500, from 220 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 717500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-020",
@@ -410,7 +410,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/machine-cognition-research-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/machine-cognition-research-framework/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 85000,
       "askingReferenceUSD": 93228,
@@ -420,7 +420,7 @@
       "previousAskingReferenceEUR": 85000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 85,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-021",
@@ -430,17 +430,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cipher-lyric-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cipher-lyric-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 338500,
-      "askingReferenceUSD": 371267,
-      "recreationCostEUR": 1128500,
+      "askingReferenceEUR": 340000,
+      "askingReferenceUSD": 372912,
+      "recreationCostEUR": 1136000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 328500,
-      "changeEUR": 10000,
+      "previousAskingReferenceEUR": 338500,
+      "changeEUR": 1500,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "pricingRationale": "Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-022",
@@ -450,17 +450,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/distributed-ai-resource-fabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/distributed-ai-resource-fabric/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 522500,
       "askingReferenceUSD": 573078,
       "recreationCostEUR": 1475500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 500000,
-      "changeEUR": 22500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 500,000; add EUR 22,500 for Written distributed execution, model manifests, cgroup and GPU qualification tooling. Added recreation allowance EUR 75,500, from 700 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 522500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-023",
@@ -470,17 +470,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/dmt-laser-phenomenology-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/dmt-laser-phenomenology-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 231000,
       "askingReferenceUSD": 253361,
       "recreationCostEUR": 1255500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 228000,
-      "changeEUR": 3000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 228,000; add EUR 3,000 for Exact-version publisher file-metadata crosschecks. Added recreation allowance EUR 10,500, from 100 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 231000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-024",
@@ -490,7 +490,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-kernel-machine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-kernel-machine/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 69000,
       "askingReferenceUSD": 75679,
@@ -500,7 +500,7 @@
       "previousAskingReferenceEUR": 69000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 69,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-025",
@@ -510,17 +510,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-sensor-fusion-digital-twin-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-sensor-fusion-digital-twin-intelligence-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 247500,
       "askingReferenceUSD": 271458,
       "recreationCostEUR": 822500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 240000,
-      "changeEUR": 7500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 240,000; add EUR 7,500 for Finite-input hardening and repository-wide fusion runtime corrections. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 247500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-026",
@@ -530,7 +530,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/dominus-kraken-execution-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/dominus-kraken-execution-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 800000,
       "askingReferenceUSD": 877440,
@@ -540,7 +540,7 @@
       "previousAskingReferenceEUR": 800000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 800,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-027",
@@ -550,7 +550,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-adaptation-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/autonomous-adaptation-framework/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 362000,
       "askingReferenceUSD": 397042,
@@ -560,7 +560,7 @@
       "previousAskingReferenceEUR": 362000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 362,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-028",
@@ -570,17 +570,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/resource-aware-hybrid-model-orchestration-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/resource-aware-hybrid-model-orchestration-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 94500,
       "askingReferenceUSD": 103648,
       "recreationCostEUR": 498500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 20000,
-      "changeEUR": 74500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 20,000; add EUR 74,500 for Hybrid model routing, long-form workflow, RAG, checkpointing and operator-governance candidate. Added recreation allowance EUR 248,500, from 2,300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 94500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-029",
@@ -590,7 +590,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/veritas-evidence-intelligence/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/veritas-evidence-intelligence/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 650000,
       "askingReferenceUSD": 712920,
@@ -600,7 +600,7 @@
       "previousAskingReferenceEUR": 650000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 650,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-030",
@@ -610,7 +610,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/aerospace-mission-simulator/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/aerospace-mission-simulator/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 216500,
       "askingReferenceUSD": 237457,
@@ -620,7 +620,7 @@
       "previousAskingReferenceEUR": 216500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 216,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-031",
@@ -630,17 +630,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/mt2050-experimental-dynamics/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/mt2050-experimental-dynamics/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 260500,
       "askingReferenceUSD": 285716,
       "recreationCostEUR": 1236000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 253000,
-      "changeEUR": 7500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 253,000; add EUR 7,500 for Independent replay admission and portable-archive verification controls. Added recreation allowance EUR 25,500, from 240 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 260500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-032",
@@ -650,7 +650,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/electric-flight-systems-simulation-validation-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/electric-flight-systems-simulation-validation-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 50000,
       "askingReferenceUSD": 54840,
@@ -660,7 +660,7 @@
       "previousAskingReferenceEUR": 50000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 50,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-033",
@@ -670,17 +670,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/legalops-nl/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/legalops-nl/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 113500,
       "askingReferenceUSD": 124487,
       "recreationCostEUR": 595000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 100000,
-      "changeEUR": 13500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 100,000; add EUR 13,500 for Written matter-graph workspace and integrated architecture documentation. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 113500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-034",
@@ -690,7 +690,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/advanced-ground-vehicle-engineering/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/advanced-ground-vehicle-engineering/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 60500,
       "askingReferenceUSD": 66356,
@@ -700,7 +700,7 @@
       "previousAskingReferenceEUR": 60500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 60,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-035",
@@ -710,7 +710,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/biometric-systems-assurance-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/biometric-systems-assurance-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 240000,
       "askingReferenceUSD": 263232,
@@ -720,7 +720,7 @@
       "previousAskingReferenceEUR": 240000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 240,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-036",
@@ -730,7 +730,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/engineering-intelligence-mastery-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/engineering-intelligence-mastery-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 85000,
       "askingReferenceUSD": 93228,
@@ -740,7 +740,7 @@
       "previousAskingReferenceEUR": 85000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 85,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-037",
@@ -750,17 +750,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-neurodynamics-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-neurodynamics-engineering-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 126000,
       "askingReferenceUSD": 138197,
       "recreationCostEUR": 670000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 45000,
-      "changeEUR": 81000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 45,000; add EUR 81,000 for ANEP v18.4 spiking dynamics, sparse topology, adaptive budgets and memory-control research code. Added recreation allowance EUR 270,000, from 2,500 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 126000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-038",
@@ -770,7 +770,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/integrated-media-production-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/integrated-media-production-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 457000,
       "askingReferenceUSD": 501238,
@@ -780,7 +780,7 @@
       "previousAskingReferenceEUR": 457000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 457,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-039",
@@ -790,7 +790,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-governed-software-assurance-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-governed-software-assurance-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 478500,
       "askingReferenceUSD": 524819,
@@ -800,7 +800,7 @@
       "previousAskingReferenceEUR": 478500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 478,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-040",
@@ -810,7 +810,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/oraculum-infinitum/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/oraculum-infinitum/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 275000,
       "askingReferenceUSD": 301620,
@@ -820,7 +820,7 @@
       "previousAskingReferenceEUR": 275000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 275,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-041",
@@ -830,7 +830,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cipherroutedb/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cipherroutedb/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 116000,
       "askingReferenceUSD": 127229,
@@ -840,7 +840,7 @@
       "previousAskingReferenceEUR": 116000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 116,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-042",
@@ -850,7 +850,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/quantum-cryptanalysis-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/quantum-cryptanalysis-engineering-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 152000,
       "askingReferenceUSD": 166714,
@@ -860,7 +860,7 @@
       "previousAskingReferenceEUR": 152000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 152,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-043",
@@ -870,7 +870,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/latticedepth/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/latticedepth/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 256500,
       "askingReferenceUSD": 281329,
@@ -880,7 +880,7 @@
       "previousAskingReferenceEUR": 256500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 256,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-044",
@@ -890,17 +890,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/isbr-securetrace/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/isbr-securetrace/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 663000,
       "askingReferenceUSD": 727178,
       "recreationCostEUR": 2845000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 655000,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 655,000; add EUR 8,000 for API boundary hardening and repository-wide consistency corrections. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 663000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-045",
@@ -910,7 +910,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/mercorion-commerce-compiler/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/mercorion-commerce-compiler/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 340000,
       "askingReferenceUSD": 372912,
@@ -920,7 +920,7 @@
       "previousAskingReferenceEUR": 340000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 340,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-046",
@@ -930,17 +930,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sonicfabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/sonicfabric/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 656000,
       "askingReferenceUSD": 719501,
       "recreationCostEUR": 1821500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 650000,
-      "changeEUR": 6000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 650,000; add EUR 6,000 for Evidence-selected provider routing and admission rules. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 656000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-047",
@@ -950,7 +950,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/kinetic-logic-reconstructor/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/kinetic-logic-reconstructor/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 95000,
       "askingReferenceUSD": 104196,
@@ -960,7 +960,7 @@
       "previousAskingReferenceEUR": 95000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 95,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-048",
@@ -970,17 +970,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-biofeedback-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-biofeedback-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 308500,
       "askingReferenceUSD": 338363,
       "recreationCostEUR": 1229000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 303000,
-      "changeEUR": 5500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 303,000; add EUR 5,500 for Strict structural admission for physical-campaign evidence packages. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 308500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-049",
@@ -990,7 +990,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/aletheia-intelligence-fabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/aletheia-intelligence-fabric/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 206000,
       "askingReferenceUSD": 225941,
@@ -1000,7 +1000,7 @@
       "previousAskingReferenceEUR": 206000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 206,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-050",
@@ -1010,17 +1010,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/truelane-inkcore/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/truelane-inkcore/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 182500,
       "askingReferenceUSD": 200166,
       "recreationCostEUR": 730000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 174500,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 174,500; add EUR 8,000 for Pre-Phase 3C hardening and module reconciliation tooling. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 182500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-051",
@@ -1030,7 +1030,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/visionair-research-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/visionair-research-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 260000,
       "askingReferenceUSD": 285168,
@@ -1040,7 +1040,7 @@
       "previousAskingReferenceEUR": 260000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 260,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-052",
@@ -1050,17 +1050,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vision-evidence-governed-multimodal-perception-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/vision-evidence-governed-multimodal-perception-framework/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 180500,
       "askingReferenceUSD": 197972,
       "recreationCostEUR": 919000,
       "costEvidenceStatus": "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 160000,
-      "changeEUR": 20500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "previousAskingReferenceEUR": 180500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-053",
@@ -1070,17 +1070,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-grounded-multi-expert-reasoning-system/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-grounded-multi-expert-reasoning-system/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 523500,
       "askingReferenceUSD": 574175,
       "recreationCostEUR": 1884000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 519000,
-      "changeEUR": 4500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 519,000; add EUR 4,500 for Real-model H1-H7 execution-preparation and admission tooling. Added recreation allowance EUR 15,000, from 140 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 523500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-054",
@@ -1090,17 +1090,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/goldennet-signal-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/goldennet-signal-intelligence-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 448500,
-      "askingReferenceUSD": 491915,
-      "recreationCostEUR": 1879500,
+      "askingReferenceEUR": 452500,
+      "askingReferenceUSD": 496302,
+      "recreationCostEUR": 1893000,
       "costEvidenceStatus": "LEGACY_ESTIMATE_WITHOUT_WORK_BREAKDOWN",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 425000,
-      "changeEUR": 23500,
+      "previousAskingReferenceEUR": 448500,
+      "changeEUR": 4000,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 425,000 and recreation EUR 1,800,000 once. New non-overlapping work: EUR 79,500 recreation and EUR 23,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "pricingRationale": "Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-055",
@@ -1110,7 +1110,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-documentary-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/autonomous-documentary-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 631000,
       "askingReferenceUSD": 692081,
@@ -1120,7 +1120,7 @@
       "previousAskingReferenceEUR": 631000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 631,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-056",
@@ -1130,7 +1130,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/multimodal-evidence-adaptive-systems-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/multimodal-evidence-adaptive-systems-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 126500,
       "askingReferenceUSD": 138745,
@@ -1140,7 +1140,7 @@
       "previousAskingReferenceEUR": 126500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 126,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-057",
@@ -1150,7 +1150,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fusionlunar-energy-systems-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fusionlunar-energy-systems-engineering-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 360000,
       "askingReferenceUSD": 394848,
@@ -1160,7 +1160,7 @@
       "previousAskingReferenceEUR": 360000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 360,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-058",
@@ -1170,7 +1170,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/temporal-physics-causality-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/temporal-physics-causality-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 50500,
       "askingReferenceUSD": 55388,
@@ -1180,7 +1180,7 @@
       "previousAskingReferenceEUR": 50500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 50,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-059",
@@ -1190,7 +1190,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/industrial-predictive-maintenance-rul-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/industrial-predictive-maintenance-rul-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 360000,
       "askingReferenceUSD": 394848,
@@ -1200,7 +1200,7 @@
       "previousAskingReferenceEUR": 360000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 360,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-060",
@@ -1210,7 +1210,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-audio-production-system/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-audio-production-system/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 95000,
       "askingReferenceUSD": 104196,
@@ -1220,7 +1220,7 @@
       "previousAskingReferenceEUR": 95000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 95,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-061",
@@ -1230,7 +1230,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/causal-state-field-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/causal-state-field-engine/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 115000,
       "askingReferenceUSD": 126132,
@@ -1240,7 +1240,7 @@
       "previousAskingReferenceEUR": 115000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 115,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-062",
@@ -1250,7 +1250,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-governed-analytical-reasoning-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-governed-analytical-reasoning-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 165000,
       "askingReferenceUSD": 180972,
@@ -1260,7 +1260,7 @@
       "previousAskingReferenceEUR": 165000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 165,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-063",
@@ -1270,7 +1270,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/software-asset-provenance-qualification-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/software-asset-provenance-qualification-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 240000,
       "askingReferenceUSD": 263232,
@@ -1280,7 +1280,7 @@
       "previousAskingReferenceEUR": 240000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 240,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-064",
@@ -1290,17 +1290,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-general-reasoning-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-general-reasoning-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 95500,
       "askingReferenceUSD": 104744,
       "recreationCostEUR": 1353500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 87500,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 87,500; add EUR 8,000 for Cross-domain retrospective evaluation and source-qualified model adapter. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 95500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-065",
@@ -1310,7 +1310,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/traceline-evidence-governed-investigation-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/traceline-evidence-governed-investigation-framework/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 295000,
       "askingReferenceUSD": 323556,
@@ -1320,7 +1320,7 @@
       "previousAskingReferenceEUR": 295000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 295,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-066",
@@ -1330,7 +1330,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/organismal-state-dynamics-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/organismal-state-dynamics-research-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 120000,
       "askingReferenceUSD": 131616,
@@ -1340,7 +1340,7 @@
       "previousAskingReferenceEUR": 120000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 120,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-067",
@@ -1350,7 +1350,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/chimera-spectral-perception-system/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/chimera-spectral-perception-system/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 125000,
       "askingReferenceUSD": 137100,
@@ -1360,7 +1360,7 @@
       "previousAskingReferenceEUR": 125000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 125,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-068",
@@ -1370,7 +1370,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/generative-media-production-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/generative-media-production-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 162000,
       "askingReferenceUSD": 177682,
@@ -1380,7 +1380,7 @@
       "previousAskingReferenceEUR": 162000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 162,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-069",
@@ -1390,7 +1390,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-audio-synthesis-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-audio-synthesis-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 425000,
       "askingReferenceUSD": 466140,
@@ -1400,7 +1400,7 @@
       "previousAskingReferenceEUR": 425000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 425,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-070",
@@ -1410,7 +1410,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-cognitive-runtime/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-cognitive-runtime/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 227500,
       "askingReferenceUSD": 249522,
@@ -1420,7 +1420,7 @@
       "previousAskingReferenceEUR": 227500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 227,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-071",
@@ -1430,7 +1430,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/content-integrity-assurance-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/content-integrity-assurance-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 407500,
       "askingReferenceUSD": 446946,
@@ -1440,7 +1440,7 @@
       "previousAskingReferenceEUR": 407500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 407,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-072",
@@ -1450,7 +1450,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/radioastronomy-signal-validation-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/radioastronomy-signal-validation-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 275000,
       "askingReferenceUSD": 301620,
@@ -1460,7 +1460,7 @@
       "previousAskingReferenceEUR": 275000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 275,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-073",
@@ -1470,7 +1470,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/spatial-wearable-perception-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/spatial-wearable-perception-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 800000,
       "askingReferenceUSD": 877440,
@@ -1480,7 +1480,7 @@
       "previousAskingReferenceEUR": 800000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 800,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-074",
@@ -1490,7 +1490,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/telluric-actualization-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/telluric-actualization-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 55000,
       "askingReferenceUSD": 60324,
@@ -1500,7 +1500,7 @@
       "previousAskingReferenceEUR": 55000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 55,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-075",
@@ -1510,7 +1510,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/qubo-structural-analysis-and-optimization-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/qubo-structural-analysis-and-optimization-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 104500,
       "askingReferenceUSD": 114616,
@@ -1520,7 +1520,7 @@
       "previousAskingReferenceEUR": 104500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 104,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-076",
@@ -1530,17 +1530,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-neural-architecture-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-neural-architecture-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 199500,
       "askingReferenceUSD": 218812,
       "recreationCostEUR": 1032000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 190000,
-      "changeEUR": 9500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 190,000; add EUR 9,500 for Transactional lifecycle, strict contracts and concurrency controls. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 199500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-077",
@@ -1550,17 +1550,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/bio-inspired-neural-dynamics-active-inference-simulation-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/bio-inspired-neural-dynamics-active-inference-simulation-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 974000,
-      "askingReferenceUSD": 1068283,
-      "recreationCostEUR": 3471500,
+      "askingReferenceEUR": 981000,
+      "askingReferenceUSD": 1075961,
+      "recreationCostEUR": 3495500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 971000,
-      "changeEUR": 3000,
+      "previousAskingReferenceEUR": 974000,
+      "changeEUR": 7000,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 971,000 and recreation EUR 3,461,500 once. New non-overlapping work: EUR 10,000 recreation and EUR 3,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "pricingRationale": "Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-078",
@@ -1570,17 +1570,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cardiosignal-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cardiosignal-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 265000,
       "askingReferenceUSD": 290652,
       "recreationCostEUR": 1301000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 261500,
-      "changeEUR": 3500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 261,500; add EUR 3,500 for Public publisher-listing connectivity and metadata-probe tooling. Added recreation allowance EUR 12,500, from 120 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 265000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-079",
@@ -1590,17 +1590,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/secure-actuation-integrity-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/secure-actuation-integrity-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 441500,
       "askingReferenceUSD": 484237,
       "recreationCostEUR": 1806000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 433500,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 433,500; add EUR 8,000 for Audit-chain enforcement and virtual-action evidence controls. Added recreation allowance EUR 27,000, from 250 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 441500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-080",
@@ -1610,17 +1610,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/truelane-studio-apex-architect/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/truelane-studio-apex-architect/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 306000,
       "askingReferenceUSD": 335621,
       "recreationCostEUR": 1221500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 300000,
-      "changeEUR": 6000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 300,000; add EUR 6,000 for Written holdout model research and locked forward-validation workflow. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 306000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-081",
@@ -1630,7 +1630,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/swpp-viorith-mobile-camera-overlay/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/swpp-viorith-mobile-camera-overlay/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 185500,
       "askingReferenceUSD": 203456,
@@ -1640,7 +1640,7 @@
       "previousAskingReferenceEUR": 185500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 185,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-082",
@@ -1650,7 +1650,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/distributed-compute-fabric/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/distributed-compute-fabric/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 229000,
       "askingReferenceUSD": 251167,
@@ -1660,7 +1660,7 @@
       "previousAskingReferenceEUR": 229000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 229,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-083",
@@ -1670,7 +1670,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-systems-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-systems-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 201500,
       "askingReferenceUSD": 221005,
@@ -1680,7 +1680,7 @@
       "previousAskingReferenceEUR": 201500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 201,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-084",
@@ -1690,7 +1690,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interactive-piano-learning-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/interactive-piano-learning-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 700000,
       "askingReferenceUSD": 767760,
@@ -1700,7 +1700,7 @@
       "previousAskingReferenceEUR": 700000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 700,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-085",
@@ -1710,7 +1710,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-audio-midi-transcription-studio/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/adaptive-audio-midi-transcription-studio/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 80000,
       "askingReferenceUSD": 87744,
@@ -1720,7 +1720,7 @@
       "previousAskingReferenceEUR": 80000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 80,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-086",
@@ -1730,7 +1730,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vellumgrid-autonomous-commerce-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/vellumgrid-autonomous-commerce-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 575000,
       "askingReferenceUSD": 630660,
@@ -1740,7 +1740,7 @@
       "previousAskingReferenceEUR": 575000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 575,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-087",
@@ -1750,7 +1750,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/maastricht-digital-twin/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/maastricht-digital-twin/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 200000,
       "askingReferenceUSD": 219360,
@@ -1760,7 +1760,7 @@
       "previousAskingReferenceEUR": 200000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 200,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-088",
@@ -1770,7 +1770,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/maastricht-zero-hour-simulator/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/maastricht-zero-hour-simulator/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 120000,
       "askingReferenceUSD": 131616,
@@ -1780,7 +1780,7 @@
       "previousAskingReferenceEUR": 120000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 120,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-089",
@@ -1790,7 +1790,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/h-rm-lyra-automotive-lyra-rs-3-6t/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/h-rm-lyra-automotive-lyra-rs-3-6t/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 55000,
       "askingReferenceUSD": 60324,
@@ -1800,7 +1800,7 @@
       "previousAskingReferenceEUR": 55000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 55,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-090",
@@ -1810,7 +1810,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/lyra-aero-evtol/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/lyra-aero-evtol/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 50000,
       "askingReferenceUSD": 54840,
@@ -1820,7 +1820,7 @@
       "previousAskingReferenceEUR": 50000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 50,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-091",
@@ -1830,7 +1830,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-capability-synthesis-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-capability-synthesis-engine/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 150000,
       "askingReferenceUSD": 164520,
@@ -1840,7 +1840,7 @@
       "previousAskingReferenceEUR": 150000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 150,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-092",
@@ -1850,7 +1850,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/aurynthiq-autonomous-dj-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/aurynthiq-autonomous-dj-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 46000,
       "askingReferenceUSD": 50453,
@@ -1860,7 +1860,7 @@
       "previousAskingReferenceEUR": 46000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 46,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-093",
@@ -1870,17 +1870,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-vehicle-configuration-database/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-vehicle-configuration-database/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 134000,
       "askingReferenceUSD": 146971,
       "recreationCostEUR": 1081000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 131000,
-      "changeEUR": 3000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 131,000; add EUR 3,000 for Offline payment-inbox metadata preflight and replay checks. Added recreation allowance EUR 10,500, from 100 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 134000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-094",
@@ -1890,17 +1890,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/learnpiano/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/learnpiano/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 244000,
-      "askingReferenceUSD": 267619,
-      "recreationCostEUR": 1016000,
+      "askingReferenceEUR": 249000,
+      "askingReferenceUSD": 273103,
+      "recreationCostEUR": 1033000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 192500,
-      "changeEUR": 51500,
+      "previousAskingReferenceEUR": 244000,
+      "changeEUR": 5000,
       "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 192,500 and recreation EUR 842,500 once. New non-overlapping work: EUR 173,500 recreation and EUR 51,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "pricingRationale": "Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-095",
@@ -1910,17 +1910,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/evidence-governed-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/evidence-governed-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 30000,
       "askingReferenceUSD": 32904,
       "recreationCostEUR": 101500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 24000,
-      "changeEUR": 6000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift."
+      "previousAskingReferenceEUR": 30000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-096",
@@ -1930,17 +1930,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-systems-intelligence-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-systems-intelligence-engine/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 69500,
       "askingReferenceUSD": 76228,
       "recreationCostEUR": 232000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 64000,
-      "changeEUR": 5500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 64,000; add EUR 5,500 for Evaluator handoff, absent-evidence handling and admission contracts. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 69500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-097",
@@ -1950,17 +1950,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/software-asset-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/software-asset-engineering-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 88500,
       "askingReferenceUSD": 97067,
       "recreationCostEUR": 295000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 75000,
-      "changeEUR": 13500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 75,000; add EUR 13,500 for Written tenant registry and durable static-job control plane. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 88500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-098",
@@ -1970,17 +1970,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/launch-cislunar-transportation-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/launch-cislunar-transportation-engineering-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 26500,
       "askingReferenceUSD": 29065,
       "recreationCostEUR": 88500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 15000,
-      "changeEUR": 11500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 15,000; add EUR 11,500 for Stateful refuelling, depot inventory and multi-launch departure gates. Added recreation allowance EUR 38,500, from 360 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 26500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-099",
@@ -1990,7 +1990,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/synthetic-consciousness-engineering-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/synthetic-consciousness-engineering-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 60000,
       "askingReferenceUSD": 65808,
@@ -2000,7 +2000,7 @@
       "previousAskingReferenceEUR": 60000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 60,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-100",
@@ -2010,17 +2010,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-video-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-video-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 42000,
       "askingReferenceUSD": 46066,
       "recreationCostEUR": 141500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 36000,
-      "changeEUR": 6000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 36,000; add EUR 6,000 for Fail-closed mutations, idempotent replay and read-back reconciliation. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 42000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-101",
@@ -2030,17 +2030,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-remote-perception-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-remote-perception-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 40000,
       "askingReferenceUSD": 43872,
       "recreationCostEUR": 133500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 33000,
-      "changeEUR": 7000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 33,000; add EUR 7,000 for Canonical evidence hardening, custody recovery and offline audit. Added recreation allowance EUR 23,500, from 220 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 40000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-102",
@@ -2050,7 +2050,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-operations-orchestration-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-operations-orchestration-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 27000,
       "askingReferenceUSD": 29614,
@@ -2060,7 +2060,7 @@
       "previousAskingReferenceEUR": 27000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 27,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-103",
@@ -2070,17 +2070,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/collective-reality-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/collective-reality-engine/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 39000,
       "askingReferenceUSD": 42775,
       "recreationCostEUR": 131500,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 32000,
-      "changeEUR": 7000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 32,000; add EUR 7,000 for Persona-scoped narrative claims and bounded authority checks. Added recreation allowance EUR 23,500, from 220 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 39000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-104",
@@ -2090,17 +2090,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/mission-to-execution-engineering-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/mission-to-execution-engineering-framework/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 48500,
       "askingReferenceUSD": 53195,
       "recreationCostEUR": 163000,
       "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 16500,
-      "changeEUR": 32000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 16,500; add EUR 32,000 for Written feasibility, architecture, traceability and VolumeForge review candidate. Added recreation allowance EUR 108,000, from 1,000 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 48500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-105",
@@ -2110,7 +2110,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/manuscript-integrity-publishing-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/manuscript-integrity-publishing-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 21000,
       "askingReferenceUSD": 23033,
@@ -2120,7 +2120,7 @@
       "previousAskingReferenceEUR": 21000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 21,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-106",
@@ -2130,7 +2130,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-property-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-property-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 6000,
       "askingReferenceUSD": 6581,
@@ -2140,7 +2140,7 @@
       "previousAskingReferenceEUR": 6000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 6,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-107",
@@ -2150,7 +2150,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/visual-effects-spatial-computing-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/visual-effects-spatial-computing-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 8500,
       "askingReferenceUSD": 9323,
@@ -2160,7 +2160,7 @@
       "previousAskingReferenceEUR": 8500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 8,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-108",
@@ -2170,7 +2170,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/narrative-collectibles-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/narrative-collectibles-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 17500,
       "askingReferenceUSD": 19194,
@@ -2180,7 +2180,7 @@
       "previousAskingReferenceEUR": 17500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 17,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-109",
@@ -2190,17 +2190,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/gossquibble/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/gossquibble/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 51500,
       "askingReferenceUSD": 56485,
       "recreationCostEUR": 172000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 46000,
-      "changeEUR": 5500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 46,000; add EUR 5,500 for Untrusted reconciliation admission and workflow consistency corrections. Added recreation allowance EUR 19,000, from 180 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 51500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-110",
@@ -2210,17 +2210,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/reality-substrate-hypothesis-testing-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/reality-substrate-hypothesis-testing-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_CHANGED_SCOPE_REVIEW",
       "sourceIdentityStatus": "PASS",
-      "askingReferenceEUR": 17500,
-      "askingReferenceUSD": 19194,
-      "recreationCostEUR": 59500,
+      "askingReferenceEUR": 34000,
+      "askingReferenceUSD": 37291,
+      "recreationCostEUR": 114500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
       "previousAskingReferenceEUR": 17500,
-      "changeEUR": 0,
-      "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 17,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "changeEUR": 16500,
+      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
+      "pricingRationale": "Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained."
     },
     {
       "id": "TA-IP-111",
@@ -2230,7 +2230,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/chess-strategic-intelligence-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/chess-strategic-intelligence-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 20000,
       "askingReferenceUSD": 21936,
@@ -2240,7 +2240,7 @@
       "previousAskingReferenceEUR": 20000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 20,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-112",
@@ -2250,7 +2250,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-reality-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-reality-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 16500,
       "askingReferenceUSD": 18097,
@@ -2260,7 +2260,7 @@
       "previousAskingReferenceEUR": 16500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 16,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-113",
@@ -2270,7 +2270,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/temporal-causality-breakthrough-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/temporal-causality-breakthrough-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 14000,
       "askingReferenceUSD": 15355,
@@ -2280,7 +2280,7 @@
       "previousAskingReferenceEUR": 14000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 14,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-114",
@@ -2290,7 +2290,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cosmological-structure-and-expansion-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cosmological-structure-and-expansion-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 27000,
       "askingReferenceUSD": 29614,
@@ -2300,7 +2300,7 @@
       "previousAskingReferenceEUR": 27000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 27,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-115",
@@ -2310,7 +2310,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/digital-template-commerce-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/digital-template-commerce-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 10500,
       "askingReferenceUSD": 11516,
@@ -2320,7 +2320,7 @@
       "previousAskingReferenceEUR": 10500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 10,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-116",
@@ -2330,7 +2330,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/closed-cycle-energy-research-verification-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/closed-cycle-energy-research-verification-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 22500,
       "askingReferenceUSD": 24678,
@@ -2340,7 +2340,7 @@
       "previousAskingReferenceEUR": 22500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 22,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-117",
@@ -2350,17 +2350,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-stone-universe-research-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-stone-universe-research-framework/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 33500,
       "askingReferenceUSD": 36743,
       "recreationCostEUR": 113500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 27500,
-      "changeEUR": 6000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 27,500; add EUR 6,000 for Exact proper-cubic covariance and persistent-anisotropy experiments. Added recreation allowance EUR 21,500, from 200 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 33500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-118",
@@ -2370,7 +2370,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-independent-reasoning-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-independent-reasoning-framework/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 15500,
       "askingReferenceUSD": 17000,
@@ -2380,7 +2380,7 @@
       "previousAskingReferenceEUR": 15500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 15,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-119",
@@ -2390,7 +2390,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/foundational-existence-research-framework/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/foundational-existence-research-framework/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 18000,
       "askingReferenceUSD": 19742,
@@ -2400,7 +2400,7 @@
       "previousAskingReferenceEUR": 18000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 18,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-120",
@@ -2410,17 +2410,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/intelligent-media-acquisition-production-engine/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/intelligent-media-acquisition-production-engine/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 86500,
       "askingReferenceUSD": 94873,
       "recreationCostEUR": 289500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 2500,
-      "changeEUR": 84000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 2,500; add EUR 84,000 for Experimental image cleanup, native media export, editorial and inference-isolation implementation. Added recreation allowance EUR 281,000, from 2,600 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 86500,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-121",
@@ -2430,7 +2430,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/higher-dimensional-geometry-visualization-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/higher-dimensional-geometry-visualization-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PASS",
       "askingReferenceEUR": 18000,
       "askingReferenceUSD": 19742,
@@ -2440,7 +2440,7 @@
       "previousAskingReferenceEUR": 18000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 18,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-122",
@@ -2450,7 +2450,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fractal-physics-discovery-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fractal-physics-discovery-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 20000,
       "askingReferenceUSD": 21936,
@@ -2460,7 +2460,7 @@
       "previousAskingReferenceEUR": 20000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 20,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-123",
@@ -2470,17 +2470,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-dark-sector-research-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 22000,
       "askingReferenceUSD": 24130,
       "recreationCostEUR": 75000,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 12500,
-      "changeEUR": 9500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 12,500; add EUR 9,500 for First-party four-chain MCMC pilot and convergence-audit tooling. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 22000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-124",
@@ -2490,17 +2490,17 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-digital-cloning-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-digital-cloning-platform/",
       "classification": "Prototype",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 17000,
       "askingReferenceUSD": 18646,
       "recreationCostEUR": 57500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 13500,
-      "changeEUR": 3500,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 13,500; add EUR 3,500 for IFC source-qualification research and customer-problem specifications. Added recreation allowance EUR 12,500, from 120 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 17000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-125",
@@ -2510,7 +2510,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cognitive-intelligence-architecture/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-cognitive-intelligence-architecture/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 10000,
       "askingReferenceUSD": 10968,
@@ -2520,7 +2520,7 @@
       "previousAskingReferenceEUR": 10000,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 10,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-126",
@@ -2530,7 +2530,7 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-financial-value-creation-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/autonomous-financial-value-creation-platform/",
       "classification": "Research software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 7500,
       "askingReferenceUSD": 8226,
@@ -2540,7 +2540,7 @@
       "previousAskingReferenceEUR": 7500,
       "changeEUR": 0,
       "priceDecision": "BASELINE_RETAINED",
-      "pricingRationale": "Retain the published EUR 7,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium."
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
     },
     {
       "id": "TA-IP-127",
@@ -2550,27 +2550,307 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/",
       "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/three-card-poker-decision-platform/",
       "classification": "Developed software",
-      "sourceDeskReviewStatus": "SOURCE_DESK_COMPLETE_SCOPE_REVIEW",
+      "sourceDeskReviewStatus": "SOURCE_DESK_BASELINE_RECONFIRMED",
       "sourceIdentityStatus": "PORTFOLIO_PROVISIONAL",
       "askingReferenceEUR": 27000,
       "askingReferenceUSD": 29614,
       "recreationCostEUR": 92500,
       "costEvidenceStatus": "FULL_SCOPED_BUDGET",
       "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
-      "previousAskingReferenceEUR": 19000,
-      "changeEUR": 8000,
-      "priceDecision": "BASELINE_PLUS_SCOPED_WORK",
-      "pricingRationale": "Preserved seller asking baseline EUR 19,000; add EUR 8,000 for Accessible same-origin decision UI and response-state handling. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once."
+      "previousAskingReferenceEUR": 27000,
+      "changeEUR": 0,
+      "priceDecision": "BASELINE_RETAINED",
+      "pricingRationale": "Previously published asking and recreation references retained. No separately priced new work established in this review."
+    },
+    {
+      "id": "TA-IP-129",
+      "alias": "Althea",
+      "title": "Universal Engineering & Governance Engine",
+      "slug": "universal-engineering-and-governance-engine",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-engineering-and-governance-engine/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 5000,
+      "askingReferenceUSD": 5484,
+      "recreationCostEUR": 17000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 5000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-130",
+      "alias": "Cassia",
+      "title": "Universal Computational Discovery Platform",
+      "slug": "universal-computational-discovery-platform",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-computational-discovery-platform/",
+      "classification": "Developed software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 38500,
+      "askingReferenceUSD": 42227,
+      "recreationCostEUR": 129500,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 38500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 129,500 reproduction; EUR 38,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-131",
+      "alias": "Dahlia",
+      "title": "Universal API Aggregation & Integration Platform",
+      "slug": "universal-api-aggregation-integration-platform",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-api-aggregation-integration-platform/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-api-aggregation-integration-platform/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 5000,
+      "askingReferenceUSD": 5484,
+      "recreationCostEUR": 17000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 5000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-132",
+      "alias": "Isolde",
+      "title": "VESPER — The Gilded Archive",
+      "slug": "vesper-the-gilded-archive",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vesper-the-gilded-archive/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/vesper-the-gilded-archive/",
+      "classification": "Prototype",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 42500,
+      "askingReferenceUSD": 46614,
+      "recreationCostEUR": 142500,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 42500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 142,500 reproduction; EUR 42,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-133",
+      "alias": "Melisande",
+      "title": "The Dark Is Spoken For",
+      "slug": "the-dark-is-spoken-for",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-dark-is-spoken-for/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-dark-is-spoken-for/",
+      "classification": "Prototype",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 32000,
+      "askingReferenceUSD": 35098,
+      "recreationCostEUR": 108000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 32000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 108,000 reproduction; EUR 32,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-134",
+      "alias": "Lavinia",
+      "title": "Universal Product Realization & Commercialization Platform",
+      "slug": "universal-product-realization-commercialization-platform",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-product-realization-commercialization-platform/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-product-realization-commercialization-platform/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 3000,
+      "askingReferenceUSD": 3290,
+      "recreationCostEUR": 10500,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 3000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 10,500 reproduction; EUR 3,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-135",
+      "alias": "Anthea",
+      "title": "Sovereign Cyber Intelligence & Systems Architecture",
+      "slug": "sovereign-cyber-intelligence-systems-architecture",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/sovereign-cyber-intelligence-systems-architecture/",
+      "classification": "Developed software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 20500,
+      "askingReferenceUSD": 22484,
+      "recreationCostEUR": 69000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 20500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-136",
+      "alias": "Cordelia",
+      "title": "Architectural Furniture & Spatial Design Framework",
+      "slug": "architectural-furniture-spatial-design-framework",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/architectural-furniture-spatial-design-framework/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/architectural-furniture-spatial-design-framework/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 5000,
+      "askingReferenceUSD": 5484,
+      "recreationCostEUR": 17000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 5000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-137",
+      "alias": "Cassandra",
+      "title": "Strategic Software IP Acquisition Portfolio",
+      "slug": "strategic-software-ip-acquisition-portfolio",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/strategic-software-ip-acquisition-portfolio/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/strategic-software-ip-acquisition-portfolio/",
+      "classification": "Prototype",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 3500,
+      "askingReferenceUSD": 3839,
+      "recreationCostEUR": 12500,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 3500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 12,500 reproduction; EUR 3,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-138",
+      "alias": "Seraphina",
+      "title": "Commercial Intelligence & Revenue Architecture Platform",
+      "slug": "commercial-intelligence-revenue-architecture-platform",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/commercial-intelligence-revenue-architecture-platform/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 4500,
+      "askingReferenceUSD": 4936,
+      "recreationCostEUR": 16500,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 4500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 16,500 reproduction; EUR 4,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-139",
+      "alias": "Ariadna",
+      "title": "Repo Orbit",
+      "slug": "repo-orbit",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/repo-orbit/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/repo-orbit/",
+      "classification": "Developed software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 21000,
+      "askingReferenceUSD": 23033,
+      "recreationCostEUR": 72000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 21000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 72,000 reproduction; EUR 21,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-140",
+      "alias": "Bellona",
+      "title": "The Bell That Owes",
+      "slug": "the-bell-that-owes",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-bell-that-owes/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-bell-that-owes/",
+      "classification": "Prototype",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 22500,
+      "askingReferenceUSD": 24678,
+      "recreationCostEUR": 76000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 22500,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 76,000 reproduction; EUR 22,500 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-141",
+      "alias": "Galatea",
+      "title": "Universal Embodied Artificial Intelligence Platform",
+      "slug": "universal-embodied-artificial-intelligence-platform",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-embodied-artificial-intelligence-platform/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-embodied-artificial-intelligence-platform/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 3000,
+      "askingReferenceUSD": 3290,
+      "recreationCostEUR": 10000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 3000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included."
+    },
+    {
+      "id": "TA-IP-142",
+      "alias": "Calista",
+      "title": "The Architect — Game Department",
+      "slug": "the-architect-game-department",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-architect-game-department/",
+      "classification": "Research software",
+      "sourceDeskReviewStatus": "SOURCE_DESK_NEW_SCOPE_REVIEW",
+      "sourceIdentityStatus": "PROVISIONAL",
+      "askingReferenceEUR": 3000,
+      "askingReferenceUSD": 3290,
+      "recreationCostEUR": 10000,
+      "costEvidenceStatus": "FULL_SCOPED_BUDGET",
+      "commercialStatus": "SELLER_ESTIMATE_MARKET_VALUE_NOT_ESTABLISHED",
+      "previousAskingReferenceEUR": 0,
+      "changeEUR": 3000,
+      "priceDecision": "NEW_STANDALONE_SCOPED_WORK",
+      "pricingRationale": "Initial seller-side work-package estimate for unique present work only. EUR 10,000 reproduction; EUR 3,000 asking reference. No previously listed project IP is included."
     }
   ],
   "totalsUSD": {
-    "sellerAskUSD": 28471831,
-    "negotiationLowUSD": 22748180,
-    "negotiationHighUSD": 35647919,
-    "replacementCostUSD": 119691042,
-    "marketComparableProxyUSD": 134935239,
-    "incomeLicensingProxyUSD": 158251325,
-    "probabilityAdjustedStrategicValueUSD": 147103667,
-    "triangulatedEconomicReferenceUSD": 140046362
+    "sellerAskUSD": 28738902,
+    "negotiationLowUSD": 22961837,
+    "negotiationHighUSD": 35981758,
+    "replacementCostUSD": 120598096,
+    "marketComparableProxyUSD": 135799790,
+    "incomeLicensingProxyUSD": 159149506,
+    "probabilityAdjustedStrategicValueUSD": 147851822,
+    "triangulatedEconomicReferenceUSD": 140887525
   }
 }

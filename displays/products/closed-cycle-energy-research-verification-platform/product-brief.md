@@ -82,7 +82,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 22,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 
 ## Individual source review
@@ -91,7 +91,7 @@ Reviewed first-party work: Thermodynamic reservoir and ODE integration models; E
 
 Remaining limits: R3A independent Colab replay OPEN, physical output/source-power measurement G5/G6 OPEN, rights/FTO G7 OPEN. No perpetual motion, self-powered energy gain or experimentally verified device performance.
 
-Price decision: Retain the published EUR 22,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

@@ -84,7 +84,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Immutable agent profile and permission contracts; Bounded governance-aware dispatch runtime; Audit binding and adversarial safety tests; Integration qualification and release documentation — 200 assumed hours; WRITTEN_CANDIDATE_DELTA_20261129
 
@@ -94,7 +94,7 @@ Source-reported R8 internal CPU qualification: internal CPU regression and comma
 
 Remaining limits: R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
 
-Price decision: Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

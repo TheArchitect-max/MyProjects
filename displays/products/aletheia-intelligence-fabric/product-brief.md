@@ -86,7 +86,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 206,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 
 ## Individual source review
@@ -95,7 +95,7 @@ Reviewed first-party work: Entity resolution and evidence-fabric domain; Persist
 
 Remaining limits: A committed test harness is not PASS; no license for unrelated online sources or circumvention of challenges; original first-party title and third-party access rights require due diligence.
 
-Price decision: Retain the published EUR 206,000 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

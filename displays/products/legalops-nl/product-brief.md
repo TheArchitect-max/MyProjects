@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 100,000; add EUR 13,500 for Written matter-graph workspace and integrated architecture documentation. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Written matter-graph workspace and integrated architecture documentation — 420 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Citation, evidence and provenance workflow core; Snap
 
 Remaining limits: Embedded historical legal assertions remain unverified at proposition level; no legal-advice certification or current statutory assurance. v0.9 not released.
 
-Price decision: Preserved seller asking baseline EUR 100,000; add EUR 13,500 for Written matter-graph workspace and integrated architecture documentation. Added recreation allowance EUR 45,000, from 420 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

@@ -87,7 +87,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Quantitative comparison foundation; Source metadata qualification; Original-asset qualification and provenance; Measurement adapter and representation controls; Measurement consistency and precision audit; Integrated release tooling, regressions and evidence packaging — 640 assumed hours; NEW_MAIN_DELTA_20261129
 
@@ -97,7 +97,7 @@ Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four too
 
 Remaining limits: Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.
 
-Price decision: Preserved 19 November asking EUR 160,000 and recreation EUR 850,000 once. New non-overlapping work: EUR 69,000 recreation and EUR 20,500 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

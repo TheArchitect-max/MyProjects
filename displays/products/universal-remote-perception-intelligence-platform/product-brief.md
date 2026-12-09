@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 33,000; add EUR 7,000 for Canonical evidence hardening, custody recovery and offline audit. Added recreation allowance EUR 23,500, from 220 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Canonical evidence hardening, custody recovery and offline audit — 220 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Blinded prediction and commit-reveal research protoco
 
 Remaining limits: No physical sensing hardware, unexplained perception effect, independent nonlocal anomaly, validated AI perception model or commercially cleared legal chain of title.
 
-Price decision: Preserved seller asking baseline EUR 33,000; add EUR 7,000 for Canonical evidence hardening, custody recovery and offline audit. Added recreation allowance EUR 23,500, from 220 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

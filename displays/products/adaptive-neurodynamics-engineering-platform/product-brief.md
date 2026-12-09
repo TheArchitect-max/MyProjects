@@ -89,7 +89,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 45,000; add EUR 81,000 for ANEP v18.4 spiking dynamics, sparse topology, adaptive budgets and memory-control research code. Added recreation allowance EUR 270,000, from 2,500 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - ANEP v18.4 spiking dynamics, sparse topology, adaptive budgets and memory-control research code — 2500 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -99,7 +99,7 @@ Reviewed first-party work: Main project definition and portfolio identity; Main 
 
 Remaining limits: Biological fidelity, consciousness, large-scale neural benchmark performance and production GPU capacity not established.
 
-Price decision: Preserved seller asking baseline EUR 45,000; add EUR 81,000 for ANEP v18.4 spiking dynamics, sparse topology, adaptive budgets and memory-control research code. Added recreation allowance EUR 270,000, from 2,500 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

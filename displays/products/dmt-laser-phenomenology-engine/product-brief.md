@@ -84,7 +84,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 228,000; add EUR 3,000 for Exact-version publisher file-metadata crosschecks. Added recreation allowance EUR 10,500, from 100 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Exact-version publisher file-metadata crosschecks — 100 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -94,7 +94,7 @@ Reviewed first-party work: Phenomenology study, calibration and bounded simulati
 
 Remaining limits: Publisher metadata is distinct from authentic participant-file admission, lawful processing and scientific validation. The live archive crosscheck is a separate open development proposal.
 
-Price decision: Preserved seller asking baseline EUR 228,000; add EUR 3,000 for Exact-version publisher file-metadata crosschecks. Added recreation allowance EUR 10,500, from 100 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

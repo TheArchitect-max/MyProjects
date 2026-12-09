@@ -85,7 +85,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 190,000; add EUR 9,500 for Transactional lifecycle, strict contracts and concurrency controls. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - Transactional lifecycle, strict contracts and concurrency controls — 300 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -95,7 +95,7 @@ Reviewed first-party work: Adaptive neural shared core and prequential modelling
 
 Remaining limits: Identity-preserving network growth is not demonstrated general intelligence or broad model superiority; synthetic policies, real canary thresholds and production security remain unqualified.
 
-Price decision: Preserved seller asking baseline EUR 190,000; add EUR 9,500 for Transactional lifecycle, strict contracts and concurrency controls. Added recreation allowance EUR 32,000, from 300 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

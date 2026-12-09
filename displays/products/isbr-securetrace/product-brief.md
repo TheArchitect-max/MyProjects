@@ -83,7 +83,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 655,000; add EUR 8,000 for API boundary hardening and repository-wide consistency corrections. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - API boundary hardening and repository-wide consistency corrections — 260 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -93,7 +93,7 @@ Reviewed first-party work: Asset registry, passports and assurance dossier domai
 
 Remaining limits: The source documents still label 5.3 R1 not accepted. Its presence on main is not acceptance evidence. No pruning is authorized; durable offsite archives, production recovery and external trust remain separate.
 
-Price decision: Preserved seller asking baseline EUR 655,000; add EUR 8,000 for API boundary hardening and repository-wide consistency corrections. Added recreation allowance EUR 28,000, from 260 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

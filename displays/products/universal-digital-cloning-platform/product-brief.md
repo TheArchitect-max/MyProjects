@@ -80,7 +80,7 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 13,500; add EUR 3,500 for IFC source-qualification research and customer-problem specifications. Added recreation allowance EUR 12,500, from 120 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 - IFC source-qualification research and customer-problem specifications — 120 assumed hours; WRITTEN_CANDIDATE_DELTA
 
@@ -90,7 +90,7 @@ Reviewed first-party work: Recorded-state, variants, ancestry and artifact store
 
 Remaining limits: Recorded representations do not reproduce physical identity, clone money or establish universal predictive fidelity. Python remains authoritative; the Rust component is an experimental structural verifier. Hosted and scientific qualification remain open.
 
-Price decision: Preserved seller asking baseline EUR 13,500; add EUR 3,500 for IFC source-qualification research and customer-problem specifications. Added recreation allowance EUR 12,500, from 120 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

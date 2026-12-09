@@ -2,13 +2,13 @@
 
 TA-IP-001 | Reference name: Stella
 
-Assessment date: 2026-11-19
+Assessment date: 2026-12-09
 
 ## Product overview
 
 A research workbench for organising aerial observations and retaining uncertain events for review.
 
-Identified edition: 0.1.0
+Identified edition: v0.6.11
 
 A research workbench for organising aerial observations and retaining uncertain events for review.
 
@@ -26,6 +26,7 @@ A research workbench for organising aerial observations and retaining uncertain 
 - Document uncertainty
 - Cross-reference permitted external records
 - Written development: STELLA observation association, calibration, archive and CPU research implementation
+- Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost.
 
 ## Output types
 
@@ -36,7 +37,7 @@ A research workbench for organising aerial observations and retaining uncertain 
 ## Material scope boundaries
 
 - Observation and evidence-review research software; calibrated field performance remains unqualified.
-- Historical main and separately written STELLA development are identified as distinct delivery work; unmerged development retains its unresolved acceptance.
+- Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
 ## Acquisition evidence profile
 
@@ -46,16 +47,17 @@ A research workbench for organising aerial observations and retaining uncertain 
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
+Offered first-party scope: Previously priced written development merged; additional evidence-replay tooling is separately budgeted. Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
-Development: STELLA observation association, calibration, archive and CPU research implementation. Written first-party work; release acceptance remains unresolved.
+Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
-- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Reconcile the identifier in development documentation with the authoritative portfolio identifier TA-IP-001 before freezing the delivery package.
 - Complete the agreed component inventory, obligations review and recipient acceptance of the bounded software package.
 - Keep physical calibration, independently qualified annotations, field performance and the blocked v1.0/Horizon programme outside the demonstrated scope.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
+- Freeze the agreed merged edition and review remaining field qualification separately.
 
 ## Qualification objectives
 
@@ -68,16 +70,16 @@ Development: STELLA observation association, calibration, archive and CPU resear
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 76,000 | 83,357 |
-| Negotiation reference - low | 60,800 | 66,685 |
-| Negotiation reference - high | 95,000 | 104,196 |
-| Recreation cost estimate | 253,500 | 278,039 |
-| Marketability cost scenario | 164,838 | 180,794 |
-| Monetisation cost scenario | 145,446 | 159,525 |
-| Risk-adjusted strategic reference | 81,732 | 89,644 |
-| Weighted economic reference | 154,038 | 168,949 |
+| Seller asking reference | 76,500 | 83,905 |
+| Negotiation reference - low | 61,200 | 67,124 |
+| Negotiation reference - high | 95,625 | 104,882 |
+| Recreation cost estimate | 256,000 | 280,781 |
+| Marketability cost scenario | 166,464 | 182,578 |
+| Monetisation cost scenario | 146,880 | 161,098 |
+| Risk-adjusted strategic reference | 82,538 | 90,528 |
+| Weighted economic reference | 155,557 | 170,615 |
 
-Published baseline retained once: recreation EUR 48,500, seller ask EUR 14,500. Additional identified work adds recreation EUR 205,000 and ask EUR 61,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -85,17 +87,18 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller asking baseline EUR 14,500; add EUR 61,500 for STELLA observation association, calibration, archive and CPU research implementation. Added recreation allowance EUR 205,000, from 1,900 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 - STELLA observation association, calibration, archive and CPU research implementation — 1900 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Evidence replay and manifest/contract qualification — 24 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Reviewed first-party work: Observation records, geometry and local research pipeline; Packet serialization, provenance and simplified consensus prototype; Observation review, archive interfaces and export. Written development: STELLA observation association, calibration, archive and CPU research implementation. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Reviewed first-party work: Observation records, geometry and local research pipeline; Packet serialization, provenance and simplified consensus prototype; Observation review, archive interfaces and export. Written development: STELLA observation association, calibration, archive and CPU research implementation. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed. Additional work: Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost.
 
-Remaining limits: Written STELLA development remains unmerged. Retained candidate evidence does not resolve independent field calibration, source-head qualification, physical observation claims, legal title or buyer acceptance.
+Remaining limits: Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
-Price decision: Preserved seller asking baseline EUR 14,500; add EUR 61,500 for STELLA observation association, calibration, archive and CPU research implementation. Added recreation allowance EUR 205,000, from 1,900 assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; ask addition is 30% of each allowance rounded down to EUR 500. Existing work is counted once.
+Price decision: Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

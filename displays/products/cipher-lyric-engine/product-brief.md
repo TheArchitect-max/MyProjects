@@ -2,13 +2,13 @@
 
 TA-IP-021 | Reference name: Livia
 
-Assessment date: 2026-11-29
+Assessment date: 2026-12-09
 
 ## Product overview
 
 Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Version-bound offer catalogues and immutable checkout reservations; Replay-safe offer settlement and browser session controls; Offline offer cost, capacity and break-even scenario evaluation.
 
-Identified edition: 3.36.0 · offline development acceptance
+Identified edition: v3.37.0 / separate v3.38 written candidate
 
 Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
 
@@ -26,6 +26,7 @@ Controlled songwriting and revision software with version-bound one-time offer h
 - Version-bound offer catalogues and immutable checkout reservations
 - Replay-safe offer settlement and browser session controls
 - Offline offer cost, capacity and break-even scenario evaluation
+- Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification.
 
 ## Output types
 
@@ -38,6 +39,7 @@ Controlled songwriting and revision software with version-bound one-time offer h
 
 - Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
 ## Acquisition evidence profile
 
@@ -47,15 +49,16 @@ Controlled songwriting and revision software with version-bound one-time offer h
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Agreed first-party 3.36.0 · offline development acceptance source, documentation and retained evidence; subject to separate rights and recipient acceptance.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification. Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Separately scoped written development, acceptance unresolved.
 
 ## Conditions before handover
 
 - Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
 - Verify intended-use technical and recipient acceptance; Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
 - Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
@@ -69,16 +72,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 338,500 | 371,267 |
-| Negotiation reference - low | 270,800 | 297,013 |
-| Negotiation reference - high | 423,125 | 464,084 |
-| Recreation cost estimate | 1,128,500 | 1,237,739 |
-| Marketability cost scenario | 1,297,775 | 1,423,400 |
-| Monetisation cost scenario | 1,599,649 | 1,754,495 |
-| Risk-adjusted strategic reference | 1,309,372 | 1,436,119 |
-| Weighted economic reference | 1,319,890 | 1,447,655 |
+| Seller asking reference | 340,000 | 372,912 |
+| Negotiation reference - low | 272,000 | 298,330 |
+| Negotiation reference - high | 425,000 | 466,140 |
+| Recreation cost estimate | 1,136,000 | 1,245,965 |
+| Marketability cost scenario | 1,306,400 | 1,432,860 |
+| Monetisation cost scenario | 1,610,280 | 1,766,155 |
+| Risk-adjusted strategic reference | 1,318,074 | 1,445,664 |
+| Weighted economic reference | 1,328,662 | 1,457,276 |
 
-Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -86,17 +89,19 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 - Versioned offer catalogue and immutable offer binding; Transactional reservation, replay and settlement changes; Session and adapter compatibility; Offer integrity regression and release qualification; Offline offer economics model; Bounded inputs and CLI integration; Economic scenario and negative-path qualification — 320 assumed hours; NEW_MAIN_DELTA_20261129
+- Cohort and usage reconciliation; Command and compatibility integration; Adversarial and native qualification — 56 assumed hours; NEW_MAIN_DELTA_20261209
+- Additional written metering-integrity and regression candidate — 16 assumed hours; WRITTEN_CANDIDATE_DELTA_20261209
 
 ## Individual source review
 
-Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review.
+Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review. Additional work: Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification.
 
-Remaining limits: Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
+Remaining limits: Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
-Price decision: Preserved 19 November asking EUR 328,500 and recreation EUR 1,094,000 once. New non-overlapping work: EUR 34,500 recreation and EUR 10,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
+Price decision: Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

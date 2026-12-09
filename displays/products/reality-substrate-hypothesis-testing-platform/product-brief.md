@@ -2,13 +2,13 @@
 
 TA-IP-110 | Reference name: Urania
 
-Assessment date: 2026-11-19
+Assessment date: 2026-12-09
 
 ## Product overview
 
 Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.
 
-Identified edition: 0.18.0 / merged S1-WP3 bounded public-source collector
+Identified edition: W2C7-Q / bounded research baseline
 
 Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.
 
@@ -25,6 +25,7 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 - Bounded public-record collector and schema handling
 - Malformed-response and provenance regression
 - Source-bound evidence and research-gate reconciliation
+- New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification
 
 ## Output types
 
@@ -36,6 +37,7 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 ## Material scope boundaries
 
 - Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
+- No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
 
 ## Acquisition evidence profile
 
@@ -45,7 +47,7 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Existing first-party main-source work: Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software. Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance. No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
 
 Development: No separate open candidate at the reviewed snapshot.
 
@@ -54,6 +56,7 @@ Development: No separate open candidate at the reviewed snapshot.
 - Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
 - Freeze the exact first-party research-software edition, delivery manifest and rights.
 - Qualify numerical methods and scientific assumptions for the recipient use; software checks do not validate physical claims.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
@@ -63,16 +66,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 17,500 | 19,194 |
-| Negotiation reference - low | 14,000 | 15,355 |
-| Negotiation reference - high | 21,875 | 23,993 |
-| Recreation cost estimate | 59,500 | 65,260 |
-| Marketability cost scenario | 23,012 | 25,240 |
-| Monetisation cost scenario | 15,173 | 16,642 |
-| Risk-adjusted strategic reference | 4,702 | 5,157 |
-| Weighted economic reference | 24,158 | 26,496 |
+| Seller asking reference | 34,000 | 37,291 |
+| Negotiation reference - low | 27,200 | 29,833 |
+| Negotiation reference - high | 42,500 | 46,614 |
+| Recreation cost estimate | 114,500 | 125,584 |
+| Marketability cost scenario | 44,283 | 48,570 |
+| Monetisation cost scenario | 29,198 | 32,024 |
+| Risk-adjusted strategic reference | 9,048 | 9,924 |
+| Weighted economic reference | 46,488 | 50,988 |
 
-Published baseline retained once: recreation EUR 59,500, seller ask EUR 17,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -80,16 +83,17 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Retain the published EUR 17,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
+- Observation data, lineage and reference qualification; Calibration and correction research; Geometry and response bounds; Bounded response computation and archive replay; Reference metadata and verification controls — 512 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Reviewed first-party work: Hypothesis taxonomy, unit checks and bounded physical models; Cross-domain likelihood comparisons and source collection; Research interfaces, model portfolios and evidence output. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Reviewed first-party work: Hypothesis taxonomy, unit checks and bounded physical models; Cross-domain likelihood comparisons and source collection; Research interfaces, model portfolios and evidence output. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed. Additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance.
 
-Remaining limits: Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
+Remaining limits: No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
 
-Price decision: Retain the published EUR 17,500 seller reference from the pinned baseline. No additional separately priced first-party implementation is established at this snapshot; documentation/identity corrections and dependency-only proposals receive no automatic premium.
+Price decision: Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

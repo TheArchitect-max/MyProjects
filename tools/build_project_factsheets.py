@@ -25,7 +25,7 @@ def heading(t):return para(t,'heading')
 def bullets(xs):return [para('• '+x) for x in xs]
 def footer(canvas,doc):
  canvas.saveState();canvas.setStrokeColor(colors.HexColor('#b1a48e'));canvas.line(18*mm,16*mm,192*mm,16*mm);canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#555555'));canvas.drawString(18*mm,11*mm,'THEARCHITECT_MAX | SOFTWARE IP | BUYER INFORMATION');canvas.drawRightString(192*mm,11*mm,str(doc.page));canvas.restoreState()
-refresh_refs={x['ref'] for x in json.loads((R/'audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261129.json').read_text())['changedProjects']}
+refresh_refs={x['ref'] for x in json.loads((R/'assets/buyer-catalogue.json').read_text())['projects']}
 for a in c['projects']:
  if a['ref'] not in refresh_refs:continue
  ref=a['ref'];v=d[ref];z=p[ref];r=q[ref];s=[]
@@ -45,7 +45,7 @@ for a in c['projects']:
   if src['id']in z['sourceIds']:s.append(para(src['publisher']+' — '+src['title'],'small'))
  s.extend([para('External publishers inform method and rate context, not individual asset valuations. Effort and model factors are seller assumptions.','small'),para('EUR 1 = USD '+str(prices['displayCurrency']['rate'])+'; ECB '+prices['displayCurrency']['date']+'.','small'),para(a['profileUrl']+'#pricing','small'),PageBreak()])
  page('PROJECT EVIDENCE','Individual source review.')
- s.extend([para('Reviewed '+r['checkedOn']+'. Main and every open source head reconciled with retained project-specific implementation inspection; no fresh execution of private product tests.'),heading('Retained source evidence'),para(r['developmentEvidence']),heading('Remaining limits'),para(r['currentLimitations']),heading('Development position'),para(r['currentCandidateSummary']),heading('Acquisition evidence profile')])
+ s.extend([para('Reviewed '+r['checkedOn']+'. Current main identity and available candidate references reconciled with documentary project scope; no fresh execution of private product tests.'),heading('Retained source evidence'),para(r['developmentEvidence']),heading('Remaining limits'),para(r['currentLimitations']),heading('Development position'),para(r['currentCandidateSummary']),heading('Acquisition evidence profile')])
  for x in v['assessmentCriteria']:s.append(para(x['label']+': '+x['grade']+' — '+x['criterion'],'small'))
  s.extend([heading('Buyer information and next step'),para('Quote '+ref+' and the project title. Agree the exact first-party edition, rights, delivery manifest and recipient acceptance separately.','small'),para(a['profileUrl'],'small')])
  path=R/'displays/products'/a['slug']/'factsheet.pdf';doc=SimpleDocTemplate(str(path),pagesize=A4,leftMargin=18*mm,rightMargin=18*mm,topMargin=19*mm,bottomMargin=23*mm,title=a['title']+' — '+ref,author='THEARCHITECT_MAX',invariant=1);doc.build(s,onFirstPage=footer,onLaterPages=footer)
