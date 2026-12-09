@@ -94,10 +94,12 @@ def section(id,eyebrow,title,body):return '<section id="'+id+'" class="split-sec
 def review_html(a,r):return '<section class="section" data-source-requalification-20261107="documentary-review"><div class="shell"><h2>Source-specific reassessment — '+E(r['checkedOn'])+'</h2><p><strong>'+a['ref']+' / '+E(a['referenceName'])+':</strong> '+E(r['sourceBaseline'])+'</p><p><strong>Implemented scope:</strong> '+E(r.get('demonstratedScope',a['overview']))+'</p><p><strong>Retained source evidence:</strong> '+E(r['developmentEvidence'])+'</p><p><strong>Remaining limits:</strong> '+E(r['currentLimitations'])+'</p><p><strong>Development:</strong> '+E(r['currentCandidateSummary'])+'</p><p><strong>Price decision:</strong> '+E(r['priceDecisionReason'])+'</p><p>Individual documentary review. Underlying private software was not freshly executed in this catalogue update. No market value, rights clearance or production acceptance is certified.</p></div></section>'
 connections=read('assets/application-combinations-v2.json')['connections']
 refresh=read('audits/PORTFOLIO_SOURCE_PRICE_REFRESH_20261209.json')
-refresh_refs={x['ref'] for x in c['projects']}
+status_only='--source-status-only' in sys.argv
+refresh_refs={'TA-IP-094','TA-IP-110','TA-IP-135'} if status_only else {x['ref'] for x in c['projects']}
 rows=[];idrows=[];cards=[]
 oldcsv=list(csv.DictReader((R/'displays/catalogue.csv').open(encoding='utf-8-sig')));csvfields=list(oldcsv[0]);bycsv={x['Reference']:x for x in oldcsv}
 for a in c['projects']:
+ if status_only and a['ref'] not in refresh_refs:continue
  ref=a['ref'];v=D[ref];price=P[ref];r=Q[ref];values=price['values'];usd=price['valuesUSD'];folder=R/'displays/products'/a['slug'];folder.mkdir(exist_ok=True)
  s=(folder/'index.html').read_text() if (folder/'index.html').exists() else template
  if ref=='TA-IP-031':s=s.replace('MT2050 Experimental Dynamics',E(a['title']))
@@ -158,6 +160,16 @@ for a in c['projects']:
  idrows.append(dict(Asset_ID=ref,Canonical_project_title=a['title'],Feminine_name=a['referenceName'],Project_display=a['displayUrl'],Asset_dossier=a['profileUrl'],Factsheet_PDF=a['factsheetUrl'],Product_brief=a['briefUrl']))
  search=' '.join([ref,a['title'],a['referenceName'],a['summary'],CAT[a['categoryId']],*a['potentialBuyers'],*a['capabilities']]).lower()
  cards.append('<article class="asset-card" data-project-ref="'+ref+'" data-name="'+E(a['title'].lower(),quote=True)+'" data-search="'+E(search,quote=True)+'" data-family="'+a['categoryId']+'" data-buyers="'+' '.join(a['buyerGroupIds'])+'" data-stage="'+a['maturity']+'" data-price="'+str(values['sellerAskEUR'])+'" style="--accent:#c5a46d"><div class="card-top"><span>'+ref+'</span><span>'+E(a['referenceName'])+'</span></div><p class="card-family">'+E(CAT[a['categoryId']])+'</p><h3>'+E(a['title'])+'</h3><p class="card-description">'+E(a['summary'])+'</p><div class="buyer-card-fit"><strong>Potential acquirers</strong><p>'+E(' · '.join(a['potentialBuyers']))+'</p></div><div class="card-bottom"><span class="stage">'+a['maturity']+'</span><strong>'+money(values['sellerAskEUR'])+'</strong></div><small class="price-usd" data-currency="USD">≈ '+dollars(usd['sellerAskUSD'])+'</small><p class="card-cost">Recreation estimate: '+money(values['replacementCostEUR'])+'<small class="price-usd" data-currency="USD">≈ '+dollars(usd['replacementCostUSD'])+'</small></p><a class="card-link" href="products/'+a['slug']+'/index.html">Open project display ↗</a><label class="select-asset"><input type="checkbox" class="asset-select" data-alias="'+E(a['referenceName'],quote=True)+'" data-profile="'+a['profileUrl']+'" data-display="'+a['displayUrl']+'" value="'+ref+'" data-title="'+E(a['title'],quote=True)+'" data-price="'+str(values['sellerAskEUR'])+'"> Include in enquiry</label></article>')
+if status_only:
+ updated={row['Reference']:row for row in rows}
+ with (R/'displays/catalogue.csv').open('w',encoding='utf-8-sig',newline='') as f:
+  w=csv.DictWriter(f,fieldnames=csvfields,lineterminator='\n');w.writeheader();w.writerows(updated.get(row['Reference'],row) for row in oldcsv)
+ (R/'displays/assets/buyer-dossiers.json').write_bytes((R/'assets/buyer-dossiers.json').read_bytes())
+ for alias in read('assets/route-aliases.json')['aliases']:
+  target=R/'displays/products'/alias['legacySlug']/'product-brief.md'
+  if target.exists() and alias['ref'] in refresh_refs:target.write_bytes((R/'displays/products'/alias['slug']/'product-brief.md').read_bytes())
+ print('Updated only three source-status dossiers; preserved priced catalogue, identities and price ledger.')
+ sys.exit(0)
 for filename,records in [('displays/catalogue.csv',rows),('displays/identity-register.csv',idrows)]:
  with (R/filename).open('w',encoding='utf-8-sig',newline='') as f:w=csv.DictWriter(f,fieldnames=list(records[0]),lineterminator="\n");w.writeheader();w.writerows(records)
 s=(R/'displays/index.html').read_text()
