@@ -7,7 +7,7 @@ const NARRATION_PITCH=.78,NARRATION_PAUSE_MS=180,NARRATION_MUSIC_FACTOR=.3125,NA
 let enabled=false,volume=.12,rate=.9,saveTick=0;
 try{
   enabled=localStorage.getItem(STORE)==='on';
-  const v=Number(localStorage.getItem(VOL));if(Number.isFinite(v)&&v>=0&&v<=.5)volume=v;
+  const savedVolume=localStorage.getItem(VOL);const v=Number(savedVolume);if(savedVolume!==null&&savedVolume.trim()!==''&&Number.isFinite(v)&&v>=0&&v<=.5)volume=v;
   const r=Number(localStorage.getItem(RATE));if(Number.isFinite(r)&&r>=.8&&r<=1.3)rate=r;
 }catch{}
 
@@ -28,7 +28,7 @@ style.textContent=`
 document.head.appendChild(style);
 
 const audio=document.createElement('audio');
-audio.src=source;audio.loop=true;audio.preload='metadata';audio.volume=volume;audio.setAttribute('playsinline','');document.body.appendChild(audio);
+audio.src=source;audio.loop=true;audio.preload='none';audio.volume=volume;audio.setAttribute('playsinline','');document.body.appendChild(audio);
 
 const canSpeak='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 const box=document.createElement('div');box.className='ta-audio';box.dataset.blocked='false';
@@ -49,7 +49,7 @@ const remember=()=>{try{if(Number.isFinite(audio.currentTime))sessionStorage.set
 const restore=()=>{try{const t=Number(sessionStorage.getItem(TIME));if(Number.isFinite(t)&&t>0&&audio.duration&&t<audio.duration-1)audio.currentTime=t}catch{}};
 const setEnabled=v=>{enabled=v;try{localStorage.setItem(STORE,v?'on':'off')}catch{}};
 const baseMusicVolume=()=>Math.min(.5,Math.max(0,volume));
-const duck=()=>{if(!audio.paused)audio.volume=Math.min(NARRATION_MUSIC_MAX,Math.max(NARRATION_MUSIC_MIN,baseMusicVolume()*NARRATION_MUSIC_FACTOR))};
+const duck=()=>{if(!audio.paused)audio.volume=Math.min(baseMusicVolume(),NARRATION_MUSIC_MAX,Math.max(NARRATION_MUSIC_MIN,baseMusicVolume()*NARRATION_MUSIC_FACTOR))};
 const unduck=()=>{audio.volume=baseMusicVolume()};
 const playMusic=async(user=false)=>{if(user)setEnabled(true);try{await audio.play();musicUI(true,false)}catch{musicUI(false,true)}};
 const pauseMusic=()=>{audio.pause();setEnabled(false);remember();musicUI(false,false)};

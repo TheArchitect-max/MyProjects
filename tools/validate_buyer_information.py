@@ -11,7 +11,7 @@ def validate():
  dossiers=json.loads((ROOT/'assets/buyer-dossiers.json').read_text())
  applications=json.loads((ROOT/'assets/application-combinations-v2.json').read_text())
  records={p['ref']:p for p in dossiers['projects']};refs={a['ref'] for a in catalogue['projects']}
- assert set(records)==refs and len(dossiers['projects'])==128
+ assert set(records)==refs and len(dossiers['projects'])==141
  assert set(dossiers)=={'schema','basisDate','purpose','definitions','projects'}
  assert set(applications)=={'schema','basisDate','purpose','connections'}
  assert applications['schema']=='public-application-combinations-2' and applications['basisDate']=='2026-11-19'
@@ -25,10 +25,10 @@ def validate():
   editions+=bool(p['developmentEdition']);conditions+=len(p['sellerConditions'])
   for sub,name in [('displays/products','index.html'),('displays/products','product-brief.md')]:
    text=(ROOT/sub/a['slug']/name).read_text()
-   assert a['ref'] in text and p['version'].replace('&','&amp;') in text
+   assert a['ref'] in text and p['version'] in (text if name.endswith('.md') else __import__('html').unescape(text))
    assert 'Acquisition evidence profile' in text
    for c in p['assessmentCriteria']:assert c['grade'] in text
-   assert p['sellerConditions'][0].replace('&','&amp;') in text
+   assert p['sellerConditions'][0] in (text if name.endswith('.md') else __import__('html').unescape(text))
   assert (ROOT/'displays/assets/buyer-dossiers.json').read_bytes()==(ROOT/'assets/buyer-dossiers.json').read_bytes()
  connections=applications['connections'];assert len(connections)==len({c['id'] for c in connections})==37
  members=set();slugs=set()
@@ -50,8 +50,8 @@ def validate():
  for page in ['portfolio-thesis','assurance','connections','commercialization','evidence','identities','transaction','transfer','sources','musk']:
   text=(ROOT/(page+'.html')).read_text();assert 'location.replace' not in text and re.search(r'im\.js\?v=showroom\d+(?:-[a-z0-9]+)*',text)
  with (ROOT/'displays/catalogue.csv').open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
- assert len(rows)==128
+ assert len(rows)==141
  for row in rows:
   p=records[row['Reference']];assert row['Product_edition']==p['version'] and row['Handover_position']==p['transferPosition'] and row['Seller_conditions']
- return dict(result='PASS',publicBuyerDossiers=128,assessmentCriteria=640,explicitDevelopmentEditions=editions,handoverConditions=conditions,proposedApplications=37,distinctApplicationMembers=84,buyerInformationPages=10,productBriefsAndDisplaysChecked=256,catalogueRows=128,standaloneVfxAssetPreserved=True)
+ return dict(result='PASS',publicBuyerDossiers=141,assessmentCriteria=705,explicitDevelopmentEditions=editions,handoverConditions=conditions,proposedApplications=37,distinctApplicationMembers=84,buyerInformationPages=10,productBriefsAndDisplaysChecked=282,catalogueRows=141,standaloneVfxAssetPreserved=True)
 if __name__=='__main__':print(json.dumps(validate(),indent=2))

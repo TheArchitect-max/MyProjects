@@ -60,3 +60,7 @@ The same calculation supplies the home, pricing and acquisition pages, the local
 After editing catalogue prices, regenerate publications with `python tools/sync_project_publications.py`, rebuild the calculation report with `node tools/build_calculation_check.cjs`, and validate the maths and public pages. `python tools/build_pages.py` maintains the page shells and versioned script references. The full-portfolio tests cover future price updates, rounding, scope selection and consistency across published surfaces.
 
 © 2026 THEARCHITECT_MAX. First-party rights reserved.
+
+## Current publication audit and maintenance
+
+The 10 December source observation is separate from the 9 December priced offer. See [the dated source register](https://thearchitect-max.github.io/MyProjects/source-review-20261210.html). The active read-only CI suite includes all current identity, pricing, disclosure, buyer-document, route, transcript and publication-integrity checks. Historical scripts with hard-coded earlier catalogue sizes are snapshot-specific and are not current acceptance gates. Do not execute historic price rebuild scripts on the live publication. Browser acceptance uses a disposable loopback HTTP server in CI only, not a deployed service. A static-page PASS does not certify private software, independent rights, external links, market value or actual commercial readiness.
