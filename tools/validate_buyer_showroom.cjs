@@ -65,7 +65,7 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
 
  // Company-independent quality reference is a development ambition, never implied buyer approval.
  assert.equal((musk.match(/id="engineering-reference"/g)||[]).length,1);
- assert(musk.includes('Engineered for the most demanding technological environments.'));
+ assert(musk.includes('Engineering ambition for demanding technological environments.'));
  assert(musk.includes('Accessible to companies of every scale.'));
  assert(musk.includes('Independent, proprietary software and research assets developed against rigorous engineering principles'));
  assert(musk.includes('without independently recreating its entire development foundation'));
