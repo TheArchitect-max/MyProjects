@@ -7,6 +7,7 @@
   const active=now=>Number.isFinite(now)&&now>=start&&now<end;
   if(typeof module==='object'&&module.exports){module.exports={active,start,end};return;}
   function refresh(){document.querySelectorAll('[data-framework-sale]').forEach(node=>{node.hidden=!active(Date.now());});}
-  refresh(); window.addEventListener('pageshow',refresh); document.addEventListener('visibilitychange',refresh);
-  const delay=end-Date.now(); if(delay>0&&delay<2147483647)window.setTimeout(refresh,delay);
+  refresh(); window.addEventListener('pageshow',refresh); document.addEventListener('visibilitychange',refresh); document.addEventListener('framework-publications:rendered',refresh);
+  function schedule(){const now=Date.now();const next=now<start?start:now<end?end:null;if(next!==null){window.setTimeout(()=>{refresh();schedule();},Math.min(next-now,2147483647));}}
+  schedule();
 })();
