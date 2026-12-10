@@ -3,7 +3,7 @@
 const childProcess=require('node:child_process');
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),script=fs.readFileSync(path.join(root,'assets/im.js'),'utf8'),marker='render().catch';
-assert(script.includes(marker));const source=script.slice(0,script.lastIndexOf(marker))+'globalThis.showroom={load,validate,home,portfolio,project,buyers,acquisition,policy,notice,filterAssets,valuation,validatePricing,calculationPage,connectionsPage,assurancePage,evidencePage,transferPage,transactionPage,commercializationPage,sourcesPage,identityPage,filterIdentity,filterConnections,validateEvaluationSources,muskPage,filterMusk,strategicEconomicScopes,strategicEconomicModel,strategicEconomicsSection,validateStrategicFit,muskSourceSection,dossierPage,portfolioThesisPage,professionalServicesPage,contributionPage,validateBuyerInformation,connectionValues,connectionSummary,canonicalWorkflowLink,bindConnections};})();';
+assert(script.includes(marker));const source=script.slice(0,script.lastIndexOf(marker))+'globalThis.showroom={load,validate,home,portfolio,project,buyers,acquisition,policy,notice,filterAssets,valuation,validatePricing,calculationPage,connectionsPage,assurancePage,evidencePage,transferPage,transactionPage,commercializationPage,sourcesPage,identityPage,filterIdentity,filterConnections,validateEvaluationSources,muskPage,filterMusk,strategicEconomicScopes,strategicEconomicModel,strategicEconomicsSection,validateStrategicFit,muskSourceSection,dossierPage,portfolioThesisPage,professionalServicesPage,contributionPage,bindContribution,validateBuyerInformation,connectionValues,connectionSummary,canonicalWorkflowLink,bindConnections};})();';
 const data=JSON.parse(fs.readFileSync(path.join(root,'assets/buyer-catalogue.json'),'utf8'));
 const prices=JSON.parse(fs.readFileSync(path.join(root,'assets/pricing-catalogue.json'),'utf8'));
 const dossiers=JSON.parse(fs.readFileSync(path.join(root,'assets/buyer-dossiers.json'),'utf8')),applications=JSON.parse(fs.readFileSync(path.join(root,'assets/application-combinations-v2.json'),'utf8'));
@@ -91,7 +91,7 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  assert.throws(()=>r.validate({...d,projects:[{...d.projects[0],unapprovedField:'not publishable'},...d.projects.slice(1)]}));
  let loadedMathScripts=0;const cachedShell={...sandbox,PricingMath:undefined,document:{currentScript:sandbox.document.currentScript,createElement:tag=>{assert.equal(tag,'script');return {}},head:{appendChild:script=>{assert.equal(new URL(script.src).pathname,'/MyProjects/assets/pricing-math.js');loadedMathScripts++;cachedShell.PricingMath=require(path.join(root,'assets/pricing-math.js'));script.onload()}}}};
  vm.createContext(cachedShell);vm.runInContext(source,cachedShell);const cachedData=await cachedShell.showroom.load();assert.equal(cachedData.calculation.status,'PASS');assert.equal(loadedMathScripts,1);
- const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,25);assert(navigation.includes('philosophy.html">Philosophy</a>'));assert.equal((r.home(d).match(/id="founding-philosophy"/g)||[]).length,1);assert(navigation.includes('governance-framework.html">Governance framework</a>'));assert(navigation.includes('governance-framework.html#publications">Publications</a>'));assert.equal((r.home(d).match(/id="governance-framework"/g)||[]).length,1);assert(navigation.includes('strategy.html">Development & investment strategy</a>'));assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('141 assets'));
+ const navigation=r.home(d).match(/<nav class="nav-links"[\s\S]*?<\/nav>/)[0];assert.equal((navigation.match(/<a /g)||[]).length,26);assert(navigation.includes('independent-development.html">Development model</a>'));assert.equal((r.home(d).match(/id="independent-development-model"/g)||[]).length,1);const independentModel=fs.readFileSync(path.join(root,'independent-development.html'),'utf8');for(const term of ['Human Intelligence. Artificial Intelligence. Human Authority.','Harm Booij','Initiative and problem definition','Execution within delegated authority','Human-Directed, AI-Augmented Independent Research'])assert(independentModel.includes(term));assert.equal((independentModel.match(/<th scope="row">/g)||[]).length,9);assert(navigation.includes('philosophy.html">Philosophy</a>'));assert.equal((r.home(d).match(/id="founding-philosophy"/g)||[]).length,1);assert(navigation.includes('governance-framework.html">Governance framework</a>'));assert(navigation.includes('governance-framework.html#publications">Publications</a>'));assert.equal((r.home(d).match(/id="governance-framework"/g)||[]).length,1);assert(navigation.includes('strategy.html">Development & investment strategy</a>'));assert(navigation.includes('interviews/">Interviews</a>'));assert(r.home(d).includes('Private technology.<br><em>Public proof.</em>'));assert(r.home(d).includes('Philosopher in Meditation'));assert(r.dossierPage(d).includes('141 assets'));
 
  // Portfolio-level ambition is explicit, verbatim, and never presented as a completed project.
  const completionCopy=[
@@ -101,9 +101,9 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  ];
  const completionHome=r.home(d);
  assert.equal((completionHome.match(/id="development-investment-strategy"/g)||[]).length,1);
- assert(completionHome.includes("CREATE → BUILD → VALIDATE → OWN → SELECT → COMMERCIALIZE → SCALE"));
+ assert(completionHome.includes("CREATE → BUILD → VALIDATE → OWN → SELECT → CAPITALIZE → SCALE"));
  const strategy=fs.readFileSync(path.join(root,"strategy.html"),"utf8");
- for(const term of ["Independent IP Development","Development portfolio versus commercial acquisition catalogue","not an offer of securities","market demand","Independent commercialization"])assert(strategy.includes(term));
+ for(const term of ["Capital-Efficient IP Development","Development portfolio versus investment portfolio","not an offer of securities","market demand","Independent commercialization"])assert(strategy.includes(term));
  assert(fs.readFileSync(path.join(root,"sitemap.xml"),"utf8").includes("/MyProjects/strategy.html"));
  assert.equal((completionHome.match(/id="completion-commitment"/g)||[]).length,1);
  assert(completionHome.includes('<h2 id="completion-commitment-title">Our Commitment to Complete Product Realization</h2>'));
@@ -171,14 +171,23 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
 
  for(const w of d.strategic.workstreams)for(const m of w.members){const c=d.applications.connections.find(c=>c.members.some(x=>x.ref===m.ref));assert(c?d.applications.connections.some(c=>c.id===m.canonicalConnectionId&&c.members.some(x=>x.ref===m.ref)):m.canonicalConnectionId===null)}
  const badLink=JSON.parse(JSON.stringify(d.strategic));badLink.workstreams[0].members[0].canonicalConnectionId='TA-CN-999';assert.throws(()=>r.validateStrategicFit(badLink,d));
- // Assert the revised no-solicitation policy across public routes and navigation.
- const legacyContribution=r.contributionPage(),developmentHome=r.home(d),devPage=fs.readFileSync(path.join(root,'independent-development.html'),'utf8');
- assert(legacyContribution.includes('Voluntary financial contributions are not solicited'));
- for(const html of [legacyContribution,developmentHome,r.professionalServicesPage(),r.policy(),devPage])assert(!/copy-btc-address|bitcoin:|Voluntary BTC Contribution|View voluntary contribution details|btc-network-warning/i.test(html));
- assert(developmentHome.includes('id="independent-development-model"'));
- assert(navigation.includes('independent-development.html">Development model</a>'));
- assert(devPage.includes('22,038')&&devPage.includes('144 private')&&devPage.includes('Ultimate authority, acceptance and responsibility remain human'));
- assert(devPage.includes('UPDATE DOCUMENTS')&&devPage.includes('not a live counter'));
- assert(fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('/MyProjects/independent-development.html'));
- console.log(JSON.stringify({result:'PASS',legacyContributionNonSoliciting:true,independentDevelopmentPolicyChecked:true,buyerProfilesRendered:141,mainPagesRendered:pages,applicationFilters:12,buyerFilters:10,uniqueProjectPresentations:141,perAssetBuyerFitAndDocuments:true,completePriceRecords:141,priceFieldsPerAsset:8,priceSourcesLinked:true,usdAmountsInCollection:282,calculationRows:141,unknownProjectFieldsRejected:true,strategicWorkstreams:6,distinctStrategicAssets:26,officialCompanySources:8,strategicSchemaAndFiltersChecked:true,connectionRoutes:37,distinctConnectedAssets:84,versionedConnectionMigrationChecked:true,overlappingAssetTotalsDeduplicated:true,connectionStageAndDOMFiltersChecked:true,connectionSchemaNegativeCases:12},null,2));
+ // Check the public destination independently, including the Base58Check checksum.
+ const address='38dn8ZDf11cYSMv8X1UUARsE2wqdmtjd36',contribution=r.contributionPage();
+ assert(contribution.includes('readonly spellcheck="false" aria-describedby="btc-network-warning">'+address+'</textarea>'));
+ assert(contribution.includes('Send only BTC on the Bitcoin network.'));
+ assert(contribution.includes('No source-code access, software license, ownership rights or exclusive rights.'));
+ assert(contribution.includes('No entitlement to development work'));
+ assert(contribution.includes('No equity, profit share, investment return or repayment promise.'));
+ assert(r.home(d).includes('View voluntary contribution details'));
+ assert(r.professionalServicesPage().includes('Voluntary BTC contribution details'));
+ const alphabet='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';let decoded=0n;
+ for(const ch of address){assert(alphabet.includes(ch));decoded=decoded*58n+BigInt(alphabet.indexOf(ch));}
+ const raw=Buffer.from(decoded.toString(16).padStart(50,'0'),'hex'),sha=x=>require('node:crypto').createHash('sha256').update(x).digest();
+ assert.equal(raw.length,25);assert.equal(raw[0],5);assert(raw.subarray(21).equals(sha(sha(raw.subarray(0,21))).subarray(0,4)));
+ let click,copied,focused=false,addressSelected=false;const status={textContent:''};
+ sandbox.document.getElementById=id=>({'copy-btc-address':{addEventListener:(event,fn)=>{assert.equal(event,'click');click=fn}},'btc-contribution-address':{focus:()=>{focused=true},select:()=>{addressSelected=true}},'btc-copy-status':status}[id]);
+ sandbox.navigator={clipboard:{writeText:async value=>{copied=value}}};r.bindContribution();await click();
+ assert.equal(copied,address);assert(status.textContent.includes('BTC address copied'));
+ sandbox.navigator.clipboard.writeText=async()=>{throw new Error('Clipboard denied')};await click();assert(focused&&addressSelected);assert(status.textContent.includes('selected'));
+ console.log(JSON.stringify({result:'PASS',contributionAddressChecksumValid:true,contributionCopyAndFallbackChecked:true,buyerProfilesRendered:141,mainPagesRendered:pages,applicationFilters:12,buyerFilters:10,uniqueProjectPresentations:141,perAssetBuyerFitAndDocuments:true,completePriceRecords:141,priceFieldsPerAsset:8,priceSourcesLinked:true,usdAmountsInCollection:282,calculationRows:141,unknownProjectFieldsRejected:true,strategicWorkstreams:6,distinctStrategicAssets:26,officialCompanySources:8,strategicSchemaAndFiltersChecked:true,connectionRoutes:37,distinctConnectedAssets:84,versionedConnectionMigrationChecked:true,overlappingAssetTotalsDeduplicated:true,connectionStageAndDOMFiltersChecked:true,connectionSchemaNegativeCases:12},null,2));
 })().catch(error=>{console.error(error);process.exitCode=1});
