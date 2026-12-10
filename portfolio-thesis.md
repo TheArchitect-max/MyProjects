@@ -8,7 +8,7 @@ The portfolio represents an extensive collection of independently initiated soft
 
 As of December 9, 2026, the identity register contains **141 private software and research IP asset candidates**. There are 141 individually assessed seller asking references; all 141 feminine portfolio aliases are verified in the respective source repositories.
 
-**Catalogue scope:** Each of the **141 assets** is associated with one private source repository and one unique feminine portfolio alias. All 141 source identities were verified against the central register on 9 December 2026. The dated catalogue is distinct from the full repository inventory, which may also contain uncatalogued private work and public publication repositories. Supporting work is included only within its documented unique scope. The agreed first-party work, rights and transfer perimeter govern each acquisition.
+**Catalogue scope:** Each of the **141 assets** is associated with one private source repository and one unique feminine portfolio alias. All 141 source identities were verified against the central register on 9 December 2026. Only the two public publication repositories are excluded. Private supporting work is priced separately without duplicating underlying assets. The agreed first-party work, rights and transfer perimeter govern each acquisition.
 
 The portfolio is characterized by technological diversity, independently managed development initiatives, and an overarching emphasis on intellectual property creation, engineering methodologies, and long-term technological independence.
 
@@ -25,7 +25,7 @@ This distinction is essential to maintaining transparency between existing devel
 
 ### 2.1 Established Repository Portfolio
 
-The current acquisition inventory comprises 141 distinct private software and research asset candidates. The catalogue does not automatically include every private repository. Supporting projects include unique work only.
+The current acquisition inventory comprises 141 distinct private software and research asset candidates. Only the two public publication repositories are excluded; the private supporting projects include unique work only.
 
 The repository inventory establishes the existence and organizational scope of these initiatives. It does not, by itself, establish that every repository contains a complete product, independently validated technology, or commercially deployable software.
 
@@ -198,8 +198,3 @@ These prospective outcomes are dependent on further engineering development, suc
 *Disclosure: This document is an independent, seller-authored portfolio description. No affiliation, endorsement, commissioning, acquisition commitment, or buyer interest from any external organization is claimed.*
 
 *Interpretation: Statements concerning current status describe the available portfolio inventory and its represented development scope. Statements concerning future capabilities, commercial applications, strategic opportunities, and financial outcomes are forward-looking and must not be construed as independently verified existing achievements.*
-
-
-### Development inventory clarification — 10 December 2026
-
-The 9 December acquisition register identifies 141 private asset candidates. The 10 December authenticated account inventory records 146 repositories: 144 private and two public. Three additional private repositories are not part of the dated catalogue. This does not revise any asking reference, historical identity verification or offered scope. See the Independent Development Model on the public portfolio website.
