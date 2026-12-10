@@ -22,9 +22,10 @@ class Text(HTMLParser):
  def handle_data(self,s):
   if not self.skip:self.words.append(s)
 def visible(p):return norm(' '.join(Text(p.read_text()).words))
+errors=[]
 def must(text,values,context):
  for value in values:
-  assert norm(value) in text,(context,str(value)[:150])
+  if norm(value) not in text:errors.append((context,str(value)[:200]))
 def formatted(n):return f'{n:,}'
 c=read('assets/buyer-catalogue.json');d=read('assets/buyer-dossiers.json');p=read('assets/pricing-catalogue.json');q=read('assets/portfolio-reassessment-20261107.json');status=read('audits/PORTFOLIO_MAIN_STATUS_20261210.json');apps=read('assets/application-combinations-v2.json');s=read('assets/evaluation-sources.json');m=read('assets/musk-opportunities.json')
 projects=c['projects'];P={x['ref']:x for x in p['projects']};V={x['ref']:x for x in d['projects']};Q={x['id']:x for x in q['assessments']}
@@ -65,7 +66,8 @@ results=[]
 for route,terms in routes.items():
  path=D/route;assert path.is_file(),route
  text=visible(path)
- for term in terms:assert norm(term).casefold() in text.casefold(),(route,term)
+ for term in terms:
+  if norm(term).casefold() not in text.casefold():errors.append((route,term))
  results.append({'route':route,'checks':len(terms),'status':'PASS'})
 static={
 'strategy.html':['CREATE','BUILD','VALIDATE','OWN','SELECT','CAPITALIZE','SCALE','not an offer of securities','encrypted acquisition archive'],
@@ -103,4 +105,7 @@ manifest=read('acquisition-dossier/archive-manifest.json');assert manifest['reco
 base='7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93'
 for file in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/pricing-catalogue.json','assets/portfolio-identity-ledger.json','assets/portfolio-reassessment-20261107.json','displays/price-reconciliation.csv']:
  assert (R/file).read_bytes()==subprocess.check_output(['git','show',base+':'+file],cwd=R),file
+if errors:
+ print(json.dumps({'status':'FAIL','errorCount':len(errors),'errors':errors[:100]},ensure_ascii=False))
+ raise SystemExit(1)
 print(json.dumps({'status':'PASS','sections':results,'sectionRoutes':len(results),'canonicalAssets':141,'productProfiles':141,'productDisplays':141,'briefs':141,'factsheets':141,'contentComparisons':checks,'pricesUnchanged':True,'interviewsPublished':2,'interviewsNotPublished':139},ensure_ascii=False))
