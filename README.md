@@ -80,3 +80,7 @@ The permanent framework page and homepage now provide direct free public PDF acc
 ## Commercial brand independence
 
 [Product Naming & Commercial Brand Independence](https://thearchitect-max.github.io/MyProjects/brand-independence.html) separates buyer-selected commercial branding from original technical and portfolio identities. See `COMMERCIAL_BRAND_INDEPENDENCE_20261210.md` for publication scope and maintenance. No private product is renamed or claimed universally rebranding-ready.
+
+## Founding philosophy
+
+[A Philosophy of Self-Determination](https://thearchitect-max.github.io/MyProjects/philosophy.html) provides a universal professional statement of the intellectual orientation behind the portfolio. Seven founding principles connect philosophy, governance, technology and strategy without substituting values for evidence or changing acquisition terms. See [editorial and maintenance record](audits/FOUNDING_PHILOSOPHY_20261210.md).
