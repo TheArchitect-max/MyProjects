@@ -41,6 +41,7 @@ jobs:
           python tools/validate_acquisition_dossier.py
           SHOWROOM_RENDER_DIR=/tmp/showroom-render node tools/validate_buyer_showroom.cjs
           python tools/audit_full_publication.py /tmp/showroom-render
+          python tools/validate_section_content.py /tmp/showroom-render
       - name: Verify page generator syntax and portfolio documentation
         run: |
           python -c "import ast,pathlib; ast.parse(pathlib.Path('tools/build_pages.py').read_text(encoding='utf-8'))"

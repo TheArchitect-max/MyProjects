@@ -69,7 +69,7 @@ def page(title, summary, route, base, content, article=False):
     <span>© 2026 THEARCHITECT_MAX</span>
     <nav class="journal-links" aria-label="Footer"><a href="{prefix}interviews/">All interviews</a><a href="{prefix}">Portfolio overview</a></nav>
   </div></footer>
-  <script src="{prefix}assets/audio-player.js?v=music3" defer></script>
+  <script src="{prefix}assets/audio-player.js?v=music4" defer></script>
 </body>
 </html>
 '''
@@ -77,7 +77,7 @@ def page(title, summary, route, base, content, article=False):
 
 def render_index(stories, base):
     prefix = urlsplit(base).path
-    summary = 'Harm Booij explains why he started each project, who it is for and what he wants it to become.'
+    summary = 'Published creator interviews explain the origins, intended audience and future vision of selected projects.'
     feature = ''
     rows = []
     for project, story in stories:
@@ -99,7 +99,7 @@ def render_index(stories, base):
       </li>''')
     listing = '\n'.join(rows)
     content = f'''    <header class="journal-masthead">
-      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p></div>
+      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p></div>
       {feature}
     </header>
     <ul class="story-list" aria-label="Project interviews">

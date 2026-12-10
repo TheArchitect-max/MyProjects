@@ -64,3 +64,7 @@ After editing catalogue prices, regenerate publications with `python tools/sync_
 ## Current publication audit and maintenance
 
 The 10 December source observation is separate from the 9 December priced offer. See [the dated source register](https://thearchitect-max.github.io/MyProjects/source-review-20261210.html). The active read-only CI suite includes all current identity, pricing, disclosure, buyer-document, route, transcript and publication-integrity checks. Historical scripts with hard-coded earlier catalogue sizes are snapshot-specific and are not current acceptance gates. Do not execute historic price rebuild scripts on the live publication. Browser acceptance uses a disposable loopback HTTP server in CI only, not a deployed service. A static-page PASS does not certify private software, independent rights, external links, market value or actual commercial readiness.
+
+## Section-level editorial audit — 10 December 2026
+
+The content gate distinguishes dated source observations, priced scope, hypothetical financial models, actual published interviews and independently unverified claims. See `audits/SECTION_CONTENT_AUDIT_20261210.md` and `tools/validate_section_content.py`. No new asking prices, project maturities, professional rates, owner statements or product capabilities are invented. The site remains a static catalogue; no live deployment acceptance is required.
