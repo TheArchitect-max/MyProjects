@@ -1,0 +1,7 @@
+# Public showcase disclosure boundary — 10 December 2026
+
+The public website is an IP portfolio digital showcase. Its purpose is to communicate assets, capabilities, applications, maturity, evidence boundaries, commercial opportunities and valuation references. Proprietary engineering procedures, development methods, internal tooling and implementation know-how are not public marketing content. Confidential material requires explicitly authorized disclosure.
+
+This change replaces process-oriented descriptions in the strategy section, homepage, independent development model and professional services with buyer-facing descriptions. All nine human/AI role pairs remain present. Existing commercial options, contribution functionality, project catalogue, valuation records and source references are not changed. The development equipment description has been generalized to avoid disclosing internal resources.
+
+Targeted source checks: JavaScript syntax, absence of process sequences in the updated surfaces, preservation of commercial options and contribution function, and preservation of the nine role pairs. Existing product-specific test environment references are outside this targeted change and require separate evidence-preserving review; this is not a full public repository secrecy audit. Previously published information may persist in Git history, caches or external copies. No history rewrite or deletion of private project documentation is authorized or attempted.

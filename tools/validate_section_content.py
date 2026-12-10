@@ -72,7 +72,7 @@ for route,terms in routes.items():
 static={
 'philosophy.html':['Self-Determination','Intellectual Independence','Architecture of Becoming','Creation Beyond Circumstance','Freedom from External Definition','Purpose Beyond Recognition','The Unfinished Architecture','Philosophy is not proof of performance.','Your past does not have to determine the architecture of your future.'],
 'brand-independence.html':['One technology. Distinct identity layers.','Historical asset identity','no domain availability','No automatic rename capability','Rebranding is not included'],
-'strategy.html':['CREATE','BUILD','VALIDATE','OWN','SELECT','CAPITALIZE','SCALE','not an offer of securities','encrypted acquisition archive'],
+'strategy.html':['Existing technology. Confidential know-how.','Technology and application','Evidence and maturity','Intellectual property and rights','Commercial opportunity','not an offer of securities','encrypted acquisition archive'],
 'source-review-20261210.html':['119 unchanged main heads','19 identity-only changes','three documentary or engineering scope updates','Open candidates have not been exhaustively re-reviewed'],
 'portfolio-register.html':['141 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],
 'portfolio-evaluation.html':['60 labelled developed software','58 labelled prototypes','23 labelled research software','NOT RUN / NOT VERIFIED'],
