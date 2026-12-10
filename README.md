@@ -76,3 +76,7 @@ The content gate distinguishes dated source observations, priced scope, hypothet
 ### Publication presentation refinement — 10 December 2026
 
 The permanent framework page and homepage now provide direct free public PDF access. The publication page uses edition-specific vector covers, a transparent comparison of the two separately available products, and an explicit cross-cutting AI governance overview. The owner-supplied e-book promotion remains date-gated. No paid or private material is distributed. See [refinement record](audits/FRAMEWORK_PUBLICATION_REFINEMENT_20261210.md).
+
+## Commercial brand independence
+
+[Product Naming & Commercial Brand Independence](https://thearchitect-max.github.io/MyProjects/brand-independence.html) separates buyer-selected commercial branding from original technical and portfolio identities. See `COMMERCIAL_BRAND_INDEPENDENCE_20261210.md` for publication scope and maintenance. No private product is renamed or claimed universally rebranding-ready.

@@ -23,8 +23,15 @@ styles={
 def para(t,style='body'):return Paragraph(escape(str(t)),styles[style])
 def heading(t):return para(t,'heading')
 def bullets(xs):return [para('• '+x) for x in xs]
+from publish_brand_independence import P as brand_policy
 def footer(canvas,doc):
- canvas.saveState();canvas.setStrokeColor(colors.HexColor('#b1a48e'));canvas.line(18*mm,16*mm,192*mm,16*mm);canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#555555'));canvas.drawString(18*mm,11*mm,'THEARCHITECT_MAX | SOFTWARE IP | BUYER INFORMATION');canvas.drawRightString(192*mm,11*mm,str(doc.page));canvas.restoreState()
+ canvas.saveState();
+ if doc.page==2:
+  canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#333333'))
+  for i,line in enumerate(brand_policy['pdfLines']):
+   assert pdfmetrics.stringWidth(line,'ProjectSans',7)<=174*mm
+   canvas.drawString(18*mm,(20.5-i*3)*mm,line)
+ canvas.setStrokeColor(colors.HexColor('#b1a48e'));canvas.line(18*mm,16*mm,192*mm,16*mm);canvas.setFont('ProjectSans',7);canvas.setFillColor(colors.HexColor('#555555'));canvas.drawString(18*mm,11*mm,'THEARCHITECT_MAX | SOFTWARE IP | BUYER INFORMATION');canvas.drawRightString(192*mm,11*mm,str(doc.page));canvas.restoreState()
 refresh_refs={'TA-IP-094','TA-IP-110','TA-IP-135'} if '--source-status-only' in sys.argv else {x['ref'] for x in json.loads((R/'assets/buyer-catalogue.json').read_text())['projects']}
 for a in c['projects']:
  if a['ref'] not in refresh_refs:continue

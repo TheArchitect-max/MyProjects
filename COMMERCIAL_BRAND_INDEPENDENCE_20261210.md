@@ -1,0 +1,7 @@
+# Product Naming & Commercial Brand Independence — 10 December 2026
+
+The portfolio presents technology and associated agreed rights, not a requirement to use the original commercial naming. Buyer-selected brand, public interface and domain are separate from internal technical identifiers and historical portfolio provenance. The original source identity, edition and compatibility routes remain stable; internal renaming is optional and requires controlled migration where appropriate. Buyer responsibility includes clearance, registration, rebranding, costs, deployment and compliance unless separately contracted. No automatic rebranding capability, mark/domain availability, unrestricted rights or production readiness is asserted.
+
+## Maintenance
+
+Canonical policy: `assets/brand-independence.json`. Static guide: `brand-independence.html`. Main frontend includes the policy in the overview, acquisition, rights, terms, register, transaction and all individual profiles. Static publication updater: `tools/publish_brand_independence.py`, invoked by shell and project generators. Factsheet generator includes the concise policy on page two. CI checks 141 profiles, displays, briefs and four-page PDFs and unchanged price/identity data. No private source, product branding implementation, or legal registration is changed.
