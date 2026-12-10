@@ -51,6 +51,13 @@ def validate():
    text=(folder/name).read_text()
    assert set(SOURCE_HASH.findall(text))<=known_source_hashes,(a['id'],name,'unregistered hash')
    assert not PRIVATE.search(SOURCE_HASH.sub('[SOURCE_PROVENANCE]',text)),(a['id'],name)
+ extra=ROOT/'displays/additional-assets-20261210.json'
+ additional=json.loads(extra.read_text())['projects']
+ for file in [extra,ROOT/'new-assets.html']+[f for a in additional for f in [ROOT/'projects'/a['slug']/'index.html',ROOT/'displays/products'/a['slug']/'index.html',ROOT/'displays/products'/a['slug']/'product-brief.md']]:
+  raw=file.read_text()
+  assert not PRIVATE.search(raw),file
+  assert not SOURCE_PATH.search(raw),file
+  assert not re.search(r'github\.com/TheArchitect-max/',raw,re.I),file
  assert not list(ROOT.glob('**/*Recovery_Key*'))
  assert not (ROOT/'audit-20261021').exists()
  return {'result':'PASS','publicAssets':141,'publicDocumentsChecked':423,'registeredSourceHashCount':len(known_source_hashes),'privateImplementationPathsAbsent':True,'credentialsAndPersonalContactsAbsent':True,'rawBenchmarkMetricsAbsent':True,'recoveryKeyAbsent':True}

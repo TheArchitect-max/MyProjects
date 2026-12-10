@@ -1,0 +1,359 @@
+{
+  "schema": "public-additional-asset-register-1",
+  "basisDate": "2026-12-10",
+  "inventory": {
+    "allRepositories": 148,
+    "privateRepositories": 146,
+    "publicRepositories": 2,
+    "existingAcquisitionRegister": 141,
+    "additionalRegisteredAssets": 5,
+    "additionalIndicativePrices": 3,
+    "additionalUnpriced": 2
+  },
+  "pricingBoundary": "Additional individually assessed references are separate from the existing 141-asset acquisition offer pending full catalogue integration. No independent market appraisal, rights clearance or product acceptance is established.",
+  "displayCurrency": {
+    "base": "EUR",
+    "quote": "USD",
+    "rate": 1.0968,
+    "date": "2026-11-18",
+    "sourceId": "ECB-FX",
+    "rounding": "ECB 18 November 2026 EUR/USD 1.0968; half-up to whole USD. EUR is authoritative. Portfolio conversion rounds the aggregate; USD is not a valuation."
+  },
+  "sources": [
+    {
+      "id": "WIPO-COST",
+      "title": "WIPO — IP Valuation Basics: The Cost Method",
+      "url": "https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html",
+      "meaning": "Reproduction and replacement cost are valuation approaches; buyer value can differ from estimated cost."
+    },
+    {
+      "id": "KNAB-2026",
+      "title": "Knab — Zzp Uurtarievenboekje 2026, page 78",
+      "url": "https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78",
+      "meaning": "Dutch software developer mean hourly rate EUR 94, excluding VAT."
+    },
+    {
+      "id": "UPWORK-RATES",
+      "title": "Upwork — Hourly Rates by Skill & Experience in 2026",
+      "url": "https://www.upwork.com/resources/upwork-hourly-rates/",
+      "meaning": "Broad global developer rate context, not a quotation for an individual asset."
+    },
+    {
+      "id": "IVSC-STANDARDS",
+      "title": "IVSC — International Valuation Standards",
+      "url": "https://ivsc.org/standards/",
+      "meaning": "Intangible-asset valuation and disclosure context; no IVS compliance or appraisal claimed."
+    }
+  ],
+  "projects": [
+    {
+      "ref": "TA-IP-143",
+      "referenceName": "Cecily",
+      "title": "Interview Audio Production Engine",
+      "slug": "interview-audio-production-engine",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/interview-audio-production-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/product-brief.md",
+      "identityVerified": true,
+      "stage": "Prototype — bounded technical scope",
+      "category": "Audio, publishing & media",
+      "summary": "Private interview-to-audio production software for converting approved interview text into disclosed synthetic narration.",
+      "buyers": [
+        "Media production studios",
+        "Digital publishers",
+        "Interview and accessibility production teams"
+      ],
+      "applications": [
+        "Convert existing approved interviews into synthetic audio",
+        "Support audio quality assessment and synchronized presentation",
+        "Maintain editorial control over publication"
+      ],
+      "evidence": "Retained project records report successful bounded technical qualification. Full-length production and public delivery remain unqualified.",
+      "boundary": "No autonomous publishing, authentic human voice claim, rights to third-party models or supplied interview content, or completed production service. Existing third-party and separately offered assets are excluded.",
+      "priceStatus": "INDICATIVE_SELLER_REFERENCE",
+      "finance": {
+        "ref": "TA-IP-143",
+        "values": {
+          "sellerAskEUR": 5500,
+          "negotiationLowEUR": 4400,
+          "negotiationHighEUR": 6875,
+          "replacementCostEUR": 19000,
+          "marketComparableProxyEUR": 14535,
+          "incomeLicensingProxyEUR": 13466,
+          "probabilityAdjustedStrategicValueEUR": 7207,
+          "triangulatedEconomicReferenceEUR": 12873
+        },
+        "valuesUSD": {
+          "sellerAskUSD": 6032,
+          "negotiationLowUSD": 4826,
+          "negotiationHighUSD": 7541,
+          "replacementCostUSD": 20839,
+          "marketComparableProxyUSD": 15942,
+          "incomeLicensingProxyUSD": 14770,
+          "probabilityAdjustedStrategicValueUSD": 7905,
+          "triangulatedEconomicReferenceUSD": 14119
+        },
+        "calculationInputs": {
+          "stage": "P",
+          "potential": "M",
+          "sector": "Media & Creator Technology",
+          "route": "Media / creator software"
+        },
+        "costBudgets": [
+          {
+            "kind": "Scoped implementation reproduction budget",
+            "workPackages": [
+              {
+                "scope": "Defined existing first-party asset scope",
+                "lowEffortHours": 180
+              }
+            ],
+            "assumedHours": 180,
+            "hourlyRateEUR": 94,
+            "rawEngineeringCostEUR": 16920,
+            "coordinationToolingAllowance": 0.15,
+            "withAllowanceEUR": 19458,
+            "adoptedRecreationIncrementEUR": 19000,
+            "rounding": "DOWN_TO_EUR_500",
+            "previousRecreationCostEUR": 0,
+            "currentRecreationCostEUR": 19000
+          }
+        ],
+        "futureReference": {
+          "milestoneConditionedEconomicReferenceEUR": null
+        },
+        "sourceIds": [
+          "WIPO-COST",
+          "KNAB-2026",
+          "UPWORK-RATES",
+          "IVSC-STANDARDS"
+        ],
+        "arithmetic": "PASS"
+      }
+    },
+    {
+      "ref": "TA-IP-144",
+      "referenceName": "Amara",
+      "title": "Universal Personal Resonance Intelligence Platform",
+      "slug": "universal-personal-resonance-intelligence-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-personal-resonance-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/product-brief.md",
+      "identityVerified": true,
+      "stage": "Concept only",
+      "category": "AI & decision software",
+      "summary": "Research concept for explainable discovery of content aligned with explicitly authorized personal interests.",
+      "buyers": [
+        "Content-discovery research teams",
+        "Information retrieval companies",
+        "Personalization research organizations"
+      ],
+      "applications": [
+        "Interest-aware content discovery (proposed)",
+        "Explainable relevance assessment (proposed)",
+        "Consent-aware personal discovery (proposed)"
+      ],
+      "evidence": "Initial project statement only. No implemented application or empirical recommendation results.",
+      "boundary": "No user data, deployed recommendation system, demonstrated recommendation quality or product implementation is offered.",
+      "priceStatus": "HOLD_INSUFFICIENT_SCOPE",
+      "finance": null
+    },
+    {
+      "ref": "TA-IP-145",
+      "referenceName": "Eulalia",
+      "title": "Universal Acoustic Intelligence & Signal Interpretation Platform",
+      "slug": "universal-acoustic-intelligence-signal-interpretation-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/product-brief.md",
+      "identityVerified": true,
+      "stage": "Concept only",
+      "category": "Scientific observation & life sciences",
+      "summary": "Research concept for acoustic intelligence and signal interpretation across potential application domains.",
+      "buyers": [
+        "Audio research organizations",
+        "Acoustic sensing specialists",
+        "Signal-analysis software companies"
+      ],
+      "applications": [
+        "Acoustic signal interpretation (proposed)",
+        "Research into acoustic information extraction (proposed)",
+        "Exploration of domain-specific acoustic applications (proposed)"
+      ],
+      "evidence": "Initial project statement only. No implemented or validated acoustic-analysis system.",
+      "boundary": "No demonstrated signal recognition, surveillance capability, acoustic hardware, operating product or independent technical qualification.",
+      "priceStatus": "HOLD_INSUFFICIENT_SCOPE",
+      "finance": null
+    },
+    {
+      "ref": "TA-IP-146",
+      "referenceName": "Irene",
+      "title": "Universal AI Incident, Evidence & Damage Assessment Platform",
+      "slug": "universal-ai-incident-evidence-damage-assessment-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-ai-incident-evidence-damage-assessment-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/product-brief.md",
+      "identityVerified": true,
+      "stage": "Research specification and initial diagnostic",
+      "category": "Evidence & investigation software",
+      "summary": "Early research asset concerning AI incident investigation, evidence assessment and economic loss analysis.",
+      "buyers": [
+        "Digital investigation teams",
+        "Enterprise risk and assurance organizations",
+        "Insurance and forensic research teams"
+      ],
+      "applications": [
+        "AI incident investigation (planned)",
+        "Structured evidence review (planned)",
+        "Economic loss assessment and uncertainty analysis (planned)"
+      ],
+      "evidence": "Written research and product scope plus a limited initial integrity diagnostic. No executed qualification is recorded.",
+      "boundary": "Not a validated forensic product; no authenticated custody, legal liability, compensation determination or real-case validation. Future investigation functionality is excluded from current pricing.",
+      "priceStatus": "INDICATIVE_SELLER_REFERENCE",
+      "finance": {
+        "ref": "TA-IP-146",
+        "values": {
+          "sellerAskEUR": 2500,
+          "negotiationLowEUR": 2000,
+          "negotiationHighEUR": 3125,
+          "replacementCostEUR": 9000,
+          "marketComparableProxyEUR": 5528,
+          "incomeLicensingProxyEUR": 0,
+          "probabilityAdjustedStrategicValueEUR": 1968,
+          "triangulatedEconomicReferenceEUR": 4044
+        },
+        "valuesUSD": {
+          "sellerAskUSD": 2742,
+          "negotiationLowUSD": 2194,
+          "negotiationHighUSD": 3428,
+          "replacementCostUSD": 9871,
+          "marketComparableProxyUSD": 6063,
+          "incomeLicensingProxyUSD": 0,
+          "probabilityAdjustedStrategicValueUSD": 2159,
+          "triangulatedEconomicReferenceUSD": 4435
+        },
+        "calculationInputs": {
+          "stage": "R",
+          "potential": "M",
+          "sector": "Identity, Privacy & Assurance",
+          "route": "Definition-stage documentation / licensing"
+        },
+        "costBudgets": [
+          {
+            "kind": "Scoped implementation reproduction budget",
+            "workPackages": [
+              {
+                "scope": "Defined existing first-party asset scope",
+                "lowEffortHours": 84
+              }
+            ],
+            "assumedHours": 84,
+            "hourlyRateEUR": 94,
+            "rawEngineeringCostEUR": 7896,
+            "coordinationToolingAllowance": 0.15,
+            "withAllowanceEUR": 9080.4,
+            "adoptedRecreationIncrementEUR": 9000,
+            "rounding": "DOWN_TO_EUR_500",
+            "previousRecreationCostEUR": 0,
+            "currentRecreationCostEUR": 9000
+          }
+        ],
+        "futureReference": {
+          "milestoneConditionedEconomicReferenceEUR": null
+        },
+        "sourceIds": [
+          "WIPO-COST",
+          "KNAB-2026",
+          "UPWORK-RATES",
+          "IVSC-STANDARDS"
+        ],
+        "arithmetic": "PASS"
+      }
+    },
+    {
+      "ref": "TA-IP-147",
+      "referenceName": "Eudora",
+      "title": "AI-Augmented Individual Research & Development Platform",
+      "slug": "ai-augmented-individual-research-development-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/ai-augmented-individual-research-development-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/product-brief.md",
+      "identityVerified": true,
+      "stage": "Research specification only",
+      "category": "Research & scientific software",
+      "summary": "Research and software-design asset addressing human-directed AI-assisted individual research and development.",
+      "buyers": [
+        "Research technology organizations",
+        "R&D software developers",
+        "Research and innovation management teams"
+      ],
+      "applications": [
+        "Research support software (planned)",
+        "Assessment of AI-assisted individual research (planned)",
+        "Research capability and quality studies (planned)"
+      ],
+      "evidence": "Written project-specific specification with recorded documentary review. No runtime software or demonstrated empirical productivity improvement.",
+      "boundary": "General confidential development know-how, separately offered governance publications, other project IP, future software, patentability and independently established productivity claims are excluded.",
+      "priceStatus": "INDICATIVE_SELLER_REFERENCE",
+      "finance": {
+        "ref": "TA-IP-147",
+        "values": {
+          "sellerAskEUR": 1500,
+          "negotiationLowEUR": 1200,
+          "negotiationHighEUR": 1875,
+          "replacementCostEUR": 6500,
+          "marketComparableProxyEUR": 3232,
+          "incomeLicensingProxyEUR": 0,
+          "probabilityAdjustedStrategicValueEUR": 1151,
+          "triangulatedEconomicReferenceEUR": 2674
+        },
+        "valuesUSD": {
+          "sellerAskUSD": 1645,
+          "negotiationLowUSD": 1316,
+          "negotiationHighUSD": 2057,
+          "replacementCostUSD": 7129,
+          "marketComparableProxyUSD": 3545,
+          "incomeLicensingProxyUSD": 0,
+          "probabilityAdjustedStrategicValueUSD": 1262,
+          "triangulatedEconomicReferenceUSD": 2933
+        },
+        "calculationInputs": {
+          "stage": "R",
+          "potential": "M",
+          "sector": "Research & Scientific Software",
+          "route": "Definition-stage documentation / licensing"
+        },
+        "costBudgets": [
+          {
+            "kind": "Scoped implementation reproduction budget",
+            "workPackages": [
+              {
+                "scope": "Defined existing first-party asset scope",
+                "lowEffortHours": 64
+              }
+            ],
+            "assumedHours": 64,
+            "hourlyRateEUR": 94,
+            "rawEngineeringCostEUR": 6016,
+            "coordinationToolingAllowance": 0.15,
+            "withAllowanceEUR": 6918.4,
+            "adoptedRecreationIncrementEUR": 6500,
+            "rounding": "DOWN_TO_EUR_500",
+            "previousRecreationCostEUR": 0,
+            "currentRecreationCostEUR": 6500
+          }
+        ],
+        "futureReference": {
+          "milestoneConditionedEconomicReferenceEUR": null
+        },
+        "sourceIds": [
+          "WIPO-COST",
+          "KNAB-2026",
+          "UPWORK-RATES",
+          "IVSC-STANDARDS"
+        ],
+        "arithmetic": "PASS"
+      }
+    }
+  ]
+}

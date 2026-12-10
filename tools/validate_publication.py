@@ -45,8 +45,9 @@ def validate():
  from xml.etree import ElementTree as ET
  ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
  locs=[e.text for e in ET.parse(ROOT/'displays/sitemap.xml').findall('s:url/s:loc',ns)]
- assert len(locs)==len(set(locs))==142
- assert set(locs)=={'https://thearchitect-max.github.io/MyProjects/displays/'}|{a['displayUrl'] for a in data['projects']}
+ additional=json.loads((ROOT/'displays/additional-assets-20261210.json').read_text())['projects'];assert len(additional)==5
+ assert len(locs)==len(set(locs))==147
+ assert set(locs)=={'https://thearchitect-max.github.io/MyProjects/displays/'}|{a['displayUrl'] for a in data['projects']+additional}
  aliases=json.loads((ROOT/'assets/route-aliases.json').read_text())['aliases'];assert len(aliases)==len({a['legacySlug'] for a in aliases}) and len(aliases)>=9
  for a in aliases:
   assert set(a)=={'ref','legacySlug','slug'}

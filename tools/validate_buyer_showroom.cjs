@@ -189,5 +189,16 @@ vm.createContext(sandbox);vm.runInContext(source,sandbox);
  sandbox.navigator={clipboard:{writeText:async value=>{copied=value}}};r.bindContribution();await click();
  assert.equal(copied,address);assert(status.textContent.includes('BTC address copied'));
  sandbox.navigator.clipboard.writeText=async()=>{throw new Error('Clipboard denied')};await click();assert(focused&&addressSelected);assert(status.textContent.includes('selected'));
+ const extra=JSON.parse(fs.readFileSync(path.join(root,'displays/additional-assets-20261210.json'),'utf8'));
+ assert.equal(extra.projects.length,5);
+ assert.equal(new Set([...d.projects,...extra.projects].map(a=>a.ref)).size,146);
+ assert.equal(new Set([...d.projects,...extra.projects].map(a=>a.referenceName.toLowerCase())).size,146);
+ assert.equal(extra.projects.filter(a=>a.finance).length,3);
+ let additionalAsk=0,additionalCost=0;
+ for(const a of extra.projects){assert(a.identityVerified);for(const url of [a.profileUrl,a.displayUrl,a.briefUrl]){const rel=new URL(url).pathname.replace('/MyProjects/','');const file=path.join(root,rel.endsWith('/')?rel+'index.html':rel);const html=fs.readFileSync(file,'utf8');assert(html.includes(a.ref)&&html.includes(a.referenceName));assert(!/github\.com\/TheArchitect-max\/|\b[a-f0-9]{40}\b/i.test(html));}if(a.finance){assert.equal(sandbox.PricingMath.checkProject(a.finance,prices).status,'PASS');assert.equal(a.finance.values.sellerAskEUR,Math.floor(a.finance.values.replacementCostEUR*.3/500)*500);additionalAsk+=a.finance.values.sellerAskEUR;additionalCost+=a.finance.values.replacementCostEUR;}else assert.equal(a.priceStatus,'HOLD_INSUFFICIENT_SCOPE');}
+ assert.equal(additionalAsk,9500);assert.equal(additionalCost,34500);
+ for(const html of [r.home(d),r.portfolio(d),r.identityPage(d),r.valuation(d)])assert(html.includes('newly-registered-assets'));
+ assert(fs.readFileSync(path.join(root,'displays/index.html'),'utf8').includes('newly-registered-assets'));
+ console.log(JSON.stringify({additionalIdentities:146,additionalProfiles:5,additionalPriceChecks:3,unpriced:2,additionalAsk,additionalCost}));
  console.log(JSON.stringify({result:'PASS',contributionAddressChecksumValid:true,contributionCopyAndFallbackChecked:true,buyerProfilesRendered:141,mainPagesRendered:pages,applicationFilters:12,buyerFilters:10,uniqueProjectPresentations:141,perAssetBuyerFitAndDocuments:true,completePriceRecords:141,priceFieldsPerAsset:8,priceSourcesLinked:true,usdAmountsInCollection:282,calculationRows:141,unknownProjectFieldsRejected:true,strategicWorkstreams:6,distinctStrategicAssets:26,officialCompanySources:8,strategicSchemaAndFiltersChecked:true,connectionRoutes:37,distinctConnectedAssets:84,versionedConnectionMigrationChecked:true,overlappingAssetTotalsDeduplicated:true,connectionStageAndDOMFiltersChecked:true,connectionSchemaNegativeCases:12},null,2));
 })().catch(error=>{console.error(error);process.exitCode=1});

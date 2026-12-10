@@ -10,6 +10,8 @@ from html import escape as E
 from decimal import Decimal
 import json,re,csv,subprocess,sys
 R=Path(__file__).resolve().parents[1]; BASE='https://thearchitect-max.github.io/MyProjects/'
+if (R/'displays/additional-assets-20261210.json').exists() and '--connections-only' not in sys.argv:
+    raise SystemExit('Full publication regeneration blocked: additional registered assets must be preserved during canonical catalogue integration.')
 def read(n):return json.loads((R/n).read_text())
 def write(n,d):(R/n).write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
 def ul(xs):return '<ul>'+''.join('<li>'+E(str(x))+'</li>' for x in xs)+'</ul>'
