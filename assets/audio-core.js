@@ -63,6 +63,13 @@ audio.addEventListener('timeupdate',()=>{const n=Date.now();if(n-saveTick>2500){
 if(canSpeak){
   const synth=window.speechSynthesis;
   const readToggle=box.querySelector('.ta-read-toggle'),readStatus=box.querySelector('.ta-read-status'),readStop=box.querySelector('.ta-read-stop'),readRate=box.querySelector('.ta-read-rate');
+  const main=document.querySelector('main#main')||document.querySelector('main');
+  if(main?.querySelector('section.interview-chapter')&&window.__TA_INTERVIEW_DIALOGUE__&&window.__TA_MALE_VOICE_POLICY__?.speakExplicit){
+    window.__TA_INTERVIEW_DIALOGUE__.install({main,box,synth,narration,readToggle,readStatus,readStop,readRate,
+      getRate:()=>rate,setRate:v=>{rate=v;try{localStorage.setItem(RATE,String(rate))}catch{}},
+      duck,unduck,speak:window.__TA_MALE_VOICE_POLICY__.speakExplicit});
+    return;
+  }
   readRate.value=String(rate);
   const visible=el=>{const s=getComputedStyle(el);return s.display!=='none'&&s.visibility!=='hidden'&&el.getClientRects().length>0&&!el.closest('[aria-hidden="true"],script,style,noscript')};
   const clean=t=>String(t||'').replace(/\s+/g,' ').replace(/\s+([,.;:!?])/g,'$1').trim();

@@ -84,3 +84,7 @@ The permanent framework page and homepage now provide direct free public PDF acc
 ## Founding philosophy
 
 [A Philosophy of Self-Determination](https://thearchitect-max.github.io/MyProjects/philosophy.html) provides a universal professional statement of the intellectual orientation behind the portfolio. Seven founding principles connect philosophy, governance, technology and strategy without substituting values for evidence or changing acquisition terms. See [editorial and maintenance record](audits/FOUNDING_PHILOSOPHY_20261210.md).
+
+## Interview dialogue playback
+
+Existing interview pages offer browser-generated question/answer playback using two selectable voices where available. Original interview text is unchanged. No pre-rendered interview MP3, hosted service or private product runtime is required. See [implementation and validation](INTERVIEW_DIALOGUE_PLAYBACK_2026-12-10.md).
