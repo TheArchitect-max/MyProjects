@@ -57,7 +57,7 @@ routes={
 'contribution.html':['Entirely voluntary','No equity','does not connect to a wallet or process transactions'],
 'policy.html':['without its recovery key','browser-local preferences','No enquiry transmission'],
 'notice.html':['to the extent owned or controlled','Third-party materials and trademarks retain their own rights'],
-'commercialization.html':['potential fit','not existing customers'],
+'commercialization.html':['intended fit','not existing customers'],
 'connections.html':['37','84','acquisition-planning proposals','standalone asset'],
 'musk.html':['Engineering ambition for demanding technological environments','Discounted buyer benefit less integration cost','negative purchase price','not a certified market valuation','26 distinct assets','Price inputs: 2026-12-09']
 }
