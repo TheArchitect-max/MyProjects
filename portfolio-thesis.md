@@ -202,4 +202,4 @@ These prospective outcomes are dependent on further engineering development, suc
 
 ### Development inventory clarification — 10 December 2026
 
-The 9 December acquisition register identifies 141 private asset candidates. The 10 December authenticated account inventory records 146 repositories: 144 private and two public. Three additional private repositories are not part of the dated catalogue. This does not revise any asking reference, historical identity verification or offered scope. See the [Independent Development Model](https://thearchitect-max.github.io/MyProjects/independent-development.html).
+The 9 December acquisition register identifies 141 private asset candidates. The 10 December authenticated account inventory records 146 repositories: 144 private and two public. Three additional private repositories are not part of the dated catalogue. This does not revise any asking reference, historical identity verification or offered scope. See the Independent Development Model on the public portfolio website.
