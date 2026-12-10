@@ -74,11 +74,12 @@ static={
 'brand-independence.html':['One technology. Distinct identity layers.','Historical asset identity','no domain availability','No automatic rename capability','Rebranding is not included'],
 'strategy.html':['Existing technology. Confidential know-how.','Technology and application','Evidence and maturity','Intellectual property and rights','Commercial opportunity','not an offer of securities','encrypted acquisition archive'],
 'source-review-20261210.html':['119 unchanged main heads','19 identity-only changes','three documentary or engineering scope updates','Open candidates have not been exhaustively re-reviewed'],
-'portfolio-register.html':['141 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],
+'portfolio-register.html':['146 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],
 'portfolio-evaluation.html':['60 labelled developed software','58 labelled prototypes','23 labelled research software','NOT RUN / NOT VERIFIED'],
 'portfolio-pricing-review.html':[formatted(ask),formatted(recreation),formatted(package),'30% of the adopted incremental recreation cost','45 full scoped budgets','59 partial scoped budgets','37 retained estimates','not their current operating status','140,859','1,690,308'],
 'interviews/index.html':['2 published interviews','additional interviews are not yet published'],
-'displays/index.html':['141 individual project presentations','141 INDEPENDENT ASSETS']
+'displays/index.html':['141 individual project presentations','141 INDEPENDENT ASSETS'],
+'new-assets.html':['TA-IP-143','TA-IP-144','TA-IP-145','TA-IP-146','TA-IP-147']
 }
 for route,terms in static.items():
  must(visible(R/route),terms,route);results.append({'route':route,'checks':len(terms),'status':'PASS'})
