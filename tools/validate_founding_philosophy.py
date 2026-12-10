@@ -34,6 +34,9 @@ locs=[e.text for e in ET.parse(R/'sitemap.xml').iterfind('.//{*}loc')]
 assert locs.count(BASE+'philosophy.html')==1
 for f in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/pricing-catalogue.json','assets/portfolio-identity-ledger.json','assets/route-aliases.json','assets/portfolio-reassessment-20261107.json','assets/brand-independence.json','displays/price-reconciliation.csv']:
  assert (R/f).read_bytes()==subprocess.check_output(['git','show','b21f132ea6a888f0db4958106ecd57179274995f:'+f],cwd=R),f
-# This change is editorial only; all 485 existing product-display publication files remain intact.
-assert not subprocess.check_output(['git','diff','--name-only','b21f132ea6a888f0db4958106ecd57179274995f','--','displays/'],cwd=R).strip()
-print(json.dumps({'status':'PASS','principles':7,'complementaryFoundations':4,'homepageNavigationAndFooter':True,'strategyAndGovernanceCrosslinks':True,'assetPriceAndBrandRecordsUnchanged':True,'displayTreeUnchanged':True}))
+# Preserve all historic individual displays, allowing only registered additions and index/sitemap updates.
+extra=json.loads(read('displays/additional-assets-20261210.json'))['projects']
+allowed={'displays/index.html','displays/sitemap.xml','displays/additional-assets-20261210.json'}|{f"displays/products/{a['slug']}/{name}" for a in extra for name in ['index.html','product-brief.md']}
+changes=set(subprocess.check_output(['git','diff','--name-only','b21f132ea6a888f0db4958106ecd57179274995f','--','displays/'],cwd=R,text=True).splitlines())
+assert changes<=allowed,changes-allowed
+print(json.dumps({'status':'PASS','principles':7,'complementaryFoundations':4,'homepageNavigationAndFooter':True,'strategyAndGovernanceCrosslinks':True,'assetPriceAndBrandRecordsUnchanged':True,'historicIndividualDisplaysUnchanged':True,'registeredAdditionsOnly':True}))
