@@ -1,5 +1,7 @@
 # Independent development model and consistency audit — 10 December 2026
 
+> **Superseded policy changes — correction, 10 December 2026.** The owner clarified that the task was additive and did not authorize removal of commercial or voluntary contribution options. The original strategy, philosophy, governance, contribution routes, portfolio descriptions, register, README and section validator were restored byte-for-byte against pre-PR-46 main d60b6a03c5509840d37e5649a1f0c2f7f3c41f4a. The shared frontend, homepage, generator, sitemap and tests retain original functionality and add only the Independent Development Model and corresponding navigation/validation. The new page includes all nine human/AI role pairs and human final authority. The dated repository inventory remains distinct from the dated catalogue. The historical account below describes PR #46, not the corrected policy. No changes were made to price records or private repositories.
+
 ## Scope and governing decisions
 
 Human initiative and authority direct AI-assisted engineering. The founder reports independent development without external investors, borrowing or subsidy obligations; THE ARCHITECT does not solicit external development finance or voluntary contributions. Commercial acquisition, licensing, licensed publications and separately agreed professional engagements remain optional, distinct transactions. A buyer may independently choose its strategy after transfer. No transaction or public page establishes control over unrelated research.
