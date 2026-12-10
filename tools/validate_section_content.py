@@ -70,6 +70,7 @@ for route,terms in routes.items():
   if norm(term).casefold() not in text.casefold():errors.append((route,term))
  results.append({'route':route,'checks':len(terms),'status':'PASS'})
 static={
+'brand-independence.html':['One technology. Distinct identity layers.','Historical asset identity','no domain availability','No automatic rename capability','Rebranding is not included'],
 'strategy.html':['CREATE','BUILD','VALIDATE','OWN','SELECT','CAPITALIZE','SCALE','not an offer of securities','encrypted acquisition archive'],
 'source-review-20261210.html':['119 unchanged main heads','19 identity-only changes','three documentary or engineering scope updates','Open candidates have not been exhaustively re-reviewed'],
 'portfolio-register.html':['141 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],

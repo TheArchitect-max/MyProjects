@@ -245,3 +245,7 @@ from xml.sax.saxutils import escape as xml_escape
 urls=[BASE+"displays/"]+[a["displayUrl"] for a in c["projects"]]
 assert len(urls)==len(set(urls))
 (R/"displays/sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml_escape(u)+'</loc></url>' for u in urls)+'</urlset>\n')
+
+# Preserve the buyer-selected brand policy after product publication regeneration.
+from publish_brand_independence import apply as apply_brand_independence
+apply_brand_independence()

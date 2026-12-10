@@ -11,3 +11,6 @@ for path in R.rglob('*.html'):
  new=re.sub(r'audio-player\.js\?v=music3\b','audio-player.js?v=music4',old)
  if old!=new:path.write_text(new)
 print('Current page shells, sitemap and cache identifiers synchronized.')
+
+from publish_brand_independence import apply as apply_brand_independence
+apply_brand_independence()
