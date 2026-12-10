@@ -1,0 +1,15 @@
+# Governance framework publications — 10 December 2026
+
+## Scope and implementation
+
+The existing static acquisition portfolio is extended, not replaced. The new standalone `governance-framework.html` reuses the established tenebrist palette, typography, proof cards, buttons and section structure. The homepage, shared navigation/footer, strategy page, homepage fallback, sitemap and generator link to the new page. The two editions remain Version 1.0; the owner-supplied regular reference prices are USD 39.99 and USD 99.00, respectively. The owner-supplied e-book December sale is USD 14.50. Final retailer prices and availability govern. The promotion is hidden outside 10–31 December 2026, Europe/Amsterdam, including at midnight on 1 January 2027. The permanent page and links remain accessible.
+
+The five professional perspectives are framed as the creator's personal views, not independent reviews. No changes were made to project IDs, project prices, source repositories, underlying IP or existing portfolio content. The new cover presentation uses native HTML/CSS typography, not an uploaded commercial poster. The public overview is HTML; the official Payhip product page is linked. The original standalone PDF and artwork have not been uploaded: the connected repository interface did not expose a direct local binary-file transfer. No paid or private files are included. No account, payment, checkout, data service or application runtime is implemented.
+
+## Validation
+
+Read-back of branch files and execution in the available JavaScript environment: 18 content, integration, responsive-rule and syntax/date assertions passed; 4 simulated DOM and expiry lifecycle checks passed; exact reverse-diff comparison confirms the existing JavaScript bundle is unchanged outside the intended additions. The expiry boundary is tested at the millisecond before, at and after the cutoff, and invalid timestamps fail closed. The homepage defaults to hidden promotional content without JavaScript; a render event refreshes it when the async catalogue is ready. A reproducible Node test is supplied as `node tools/test_framework_publications.cjs`. Its equivalent checks were exercised in the available JavaScript environment; a local Node process, real browser rendering, full repository CI and live deployment were not executed here. The external storefront URLs are owner-supplied; live storefront access was unavailable during verification. The page makes no claim of external certification or commercial results.
+
+## Existing CI integration
+
+The first PR run identified two expected navigation-count mismatches (23 links versus the previous 21) in the established showroom and Chromium audits. The arithmetic, display mirror and aggregate offer checks passed. Both navigation gates now expect exactly 23 entries and explicitly verify the framework route; the Chromium audit additionally exercises the publication page, both campaign states at fixed dates, the five owner perspectives, and mobile overflow. No existing validation has been removed. The corrected PR must pass the complete established CI before merge.

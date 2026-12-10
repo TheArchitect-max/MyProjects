@@ -1,0 +1,19 @@
+/* Publication presentation: use the existing portfolio palette and components. */
+.framework-hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(240px,.6fr);gap:clamp(28px,6vw,88px);align-items:center}
+.framework-hero h1{font-size:clamp(2.8rem,5.7vw,5.8rem);line-height:1.04}
+.framework-full-title{font-family:var(--serif);font-size:clamp(1.15rem,2.1vw,1.8rem);color:var(--ivory);margin:26px 0 0;line-height:1.4}
+.framework-cover{margin:0 auto;width:min(100%,360px);padding:16px;background:linear-gradient(145deg,#19140e,#080705);border:1px solid var(--line2);box-shadow:var(--shadow)}
+.framework-cover-inner{min-height:440px;padding:24px 12px;border:1px solid var(--gold2);display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px;text-align:center;background:#10100f}
+.framework-cover-brand,.framework-cover-small{font-size:.68rem;letter-spacing:.1em;color:var(--gold);line-height:1.6}
+.framework-cover-inner strong{font-family:var(--serif);font-size:clamp(1.05rem,2.2vw,1.55rem);line-height:1.42;font-weight:600;color:var(--ivory)}
+.framework-cover-rule{width:80%;height:1px;background:var(--gold2)}
+.framework-cover-author{font-family:var(--serif);font-size:1.1rem;letter-spacing:.09em}
+.framework-cover figcaption{font-size:.65rem;color:var(--muted);padding:12px 0 0;text-align:center}
+.framework-editions{margin-top:24px}
+.framework-editions .proof-card{display:flex;flex-direction:column;align-items:flex-start}
+.framework-editions .actions{margin-top:auto;padding-top:16px}
+.framework-price,.framework-sale-price{font:2.1rem var(--serif);color:var(--gold)}
+.framework-price small{display:block;font: .75rem var(--sans);color:var(--muted);margin-top:8px}
+.framework-sale{margin:24px 0}.framework-sale[hidden]{display:none!important}
+.framework-sale h3{margin-bottom:12px}
+@media(max-width:760px){.framework-hero-grid{grid-template-columns:1fr}.framework-cover-inner{min-height:390px}.framework-hero .hero-copy{padding-bottom:0}.framework-hero h1{font-size:clamp(2.6rem,9vw,4.2rem)}}
