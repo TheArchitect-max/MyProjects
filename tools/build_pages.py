@@ -18,7 +18,7 @@ def shell(title,summary,canonical,interview_url=''):
  if canonical.endswith('/musk.html'):
   return html.replace('seller14','seller16-quality-reference-20261121').replace('showroom49-content-audit-20261210','showroom49-content-audit-20261210')
  if canonical == BASE:
-  return html.replace('seller14','seller17-completion-20261121').replace('showroom49-content-audit-20261210','showroom50-framework-20261210').replace('Development &amp; investment strategy</a></p></div>','Development &amp; investment strategy</a> · <a href="/MyProjects/governance-framework.html">Governance framework &amp; publications</a></p></div>').replace('<script src="/MyProjects/assets/audio-player.js','<script src="/MyProjects/assets/framework-publications.js?v=1" defer></script><script src="/MyProjects/assets/audio-player.js')
+  return html.replace('seller14','seller17-completion-20261121').replace('showroom49-content-audit-20261210','showroom51-publications-20261210').replace('Development &amp; investment strategy</a></p></div>','Development &amp; investment strategy</a> · <a href="/MyProjects/governance-framework.html">Governance framework &amp; publications</a></p></div>').replace('<script src="/MyProjects/assets/audio-player.js','<script src="/MyProjects/assets/framework-publications.js?v=1" defer></script><script src="/MyProjects/assets/audio-player.js')
  return html
 
 def redirect(url,ref=''):
