@@ -40,7 +40,7 @@ assert (ask,recreation,package)==(26202500,109954500,23582250)
 assert p['displayCurrency']['rate']==1.0968 and p['displayCurrency']['date']=='2026-11-18'
 # All rendered section routes are individually checked, not just their presence.
 routes={
-'index.html':['Build technology first. Deploy capital selectively.','Our Commitment to Complete Product Realization',formatted(ask),formatted(recreation),formatted(package),'Confidential diligence by agreement'],
+'index.html':['A Philosophy of Self-Determination','Build technology first. Deploy capital selectively.','Our Commitment to Complete Product Realization',formatted(ask),formatted(recreation),formatted(package),'Confidential diligence by agreement'],
 'portfolio-thesis.html':['141','143','2','conditional future','Legal'],
 'professional-services.html':['€200/hour','€250–€350/hour','indicative commercial offers','extent owned or controlled','This page does not submit inquiries'],
 'portfolio.html':['141','Business relevance first','potential acquirers'],
@@ -70,6 +70,7 @@ for route,terms in routes.items():
   if norm(term).casefold() not in text.casefold():errors.append((route,term))
  results.append({'route':route,'checks':len(terms),'status':'PASS'})
 static={
+'philosophy.html':['Self-Determination','Intellectual Independence','Architecture of Becoming','Creation Beyond Circumstance','Freedom from External Definition','Purpose Beyond Recognition','The Unfinished Architecture','Philosophy is not proof of performance.','Your past does not have to determine the architecture of your future.'],
 'brand-independence.html':['One technology. Distinct identity layers.','Historical asset identity','no domain availability','No automatic rename capability','Rebranding is not included'],
 'strategy.html':['CREATE','BUILD','VALIDATE','OWN','SELECT','CAPITALIZE','SCALE','not an offer of securities','encrypted acquisition archive'],
 'source-review-20261210.html':['119 unchanged main heads','19 identity-only changes','three documentary or engineering scope updates','Open candidates have not been exhaustively re-reviewed'],
