@@ -1,0 +1,264 @@
+{
+  "schema": "project-disciplines-1",
+  "basis": "Current registered MyProjects inventory; one primary editorial discipline per asset. Thematic organisation does not change commercial categories, price, maturity, source rights or acquisition scope.",
+  "groups": [
+    {
+      "roman": "I",
+      "id": "fundamental-physics",
+      "title": "Fundamental Physics and Cosmology",
+      "description": "Fundamental physical structure, cosmological models, mathematical geometry and foundational questions.",
+      "refs": [
+        "TA-IP-110",
+        "TA-IP-112",
+        "TA-IP-114",
+        "TA-IP-117",
+        "TA-IP-119",
+        "TA-IP-121",
+        "TA-IP-122",
+        "TA-IP-123"
+      ]
+    },
+    {
+      "roman": "II",
+      "id": "time-causality-energy",
+      "title": "Time, Causality and Energy",
+      "description": "Temporal and causal hypotheses, geophysical research, energy conversion and lunar energy systems.",
+      "refs": [
+        "TA-IP-057",
+        "TA-IP-058",
+        "TA-IP-074",
+        "TA-IP-113",
+        "TA-IP-116"
+      ]
+    },
+    {
+      "roman": "III",
+      "id": "consciousness-intelligence-perception",
+      "title": "Consciousness, Intelligence and Perception",
+      "description": "Research into cognition, consciousness, neural dynamics, perception and observational signal interpretation.",
+      "refs": [
+        "TA-IP-020",
+        "TA-IP-023",
+        "TA-IP-037",
+        "TA-IP-064",
+        "TA-IP-070",
+        "TA-IP-072",
+        "TA-IP-077",
+        "TA-IP-099",
+        "TA-IP-101",
+        "TA-IP-125",
+        "TA-IP-141"
+      ]
+    },
+    {
+      "roman": "IV",
+      "id": "discovery-methodology",
+      "title": "Scientific Discovery and Methodology",
+      "description": "Computational discovery, formal reasoning, reproducible research, mathematical methods and research governance.",
+      "refs": [
+        "TA-IP-011",
+        "TA-IP-031",
+        "TA-IP-036",
+        "TA-IP-042",
+        "TA-IP-053",
+        "TA-IP-062",
+        "TA-IP-075",
+        "TA-IP-104",
+        "TA-IP-118",
+        "TA-IP-129",
+        "TA-IP-130",
+        "TA-IP-147"
+      ]
+    },
+    {
+      "roman": "V",
+      "id": "life-environment-materials",
+      "title": "Life Sciences, Environment and Materials",
+      "description": "Biological observations, physiology, medical-signal research, plants and materials evidence.",
+      "refs": [
+        "TA-IP-006",
+        "TA-IP-008",
+        "TA-IP-015",
+        "TA-IP-043",
+        "TA-IP-048",
+        "TA-IP-051",
+        "TA-IP-066",
+        "TA-IP-078"
+      ]
+    },
+    {
+      "roman": "VI",
+      "id": "ai-engineering",
+      "title": "AI Engineering and Information Intelligence",
+      "description": "Learning architectures, model orchestration, capability discovery and information relevance.",
+      "refs": [
+        "TA-IP-013",
+        "TA-IP-024",
+        "TA-IP-028",
+        "TA-IP-076",
+        "TA-IP-091",
+        "TA-IP-144"
+      ]
+    },
+    {
+      "roman": "VII",
+      "id": "evidence-governance",
+      "title": "Evidence, Investigation and Knowledge Governance",
+      "description": "Evidence-led decisions, investigations, organisational memory, legal research and accountable information management.",
+      "refs": [
+        "TA-IP-005",
+        "TA-IP-019",
+        "TA-IP-029",
+        "TA-IP-033",
+        "TA-IP-047",
+        "TA-IP-049",
+        "TA-IP-065",
+        "TA-IP-071",
+        "TA-IP-083",
+        "TA-IP-095",
+        "TA-IP-146"
+      ]
+    },
+    {
+      "roman": "VIII",
+      "id": "spatial-signal-perception",
+      "title": "Visual, Spatial and Signal Technologies",
+      "description": "Imaging, geometry, acoustics, sensor observations, spatial design and multimedia perception.",
+      "refs": [
+        "TA-IP-012",
+        "TA-IP-016",
+        "TA-IP-050",
+        "TA-IP-052",
+        "TA-IP-056",
+        "TA-IP-067",
+        "TA-IP-073",
+        "TA-IP-081",
+        "TA-IP-107",
+        "TA-IP-136",
+        "TA-IP-145"
+      ]
+    },
+    {
+      "roman": "IX",
+      "id": "aerospace-mobility",
+      "title": "Aerospace, Mobility and Transport Engineering",
+      "description": "Mission studies, vehicle engineering, flight simulation and transportation research.",
+      "refs": [
+        "TA-IP-001",
+        "TA-IP-017",
+        "TA-IP-030",
+        "TA-IP-032",
+        "TA-IP-034",
+        "TA-IP-080",
+        "TA-IP-089",
+        "TA-IP-090",
+        "TA-IP-093",
+        "TA-IP-098"
+      ]
+    },
+    {
+      "roman": "X",
+      "id": "operations-digital-twins",
+      "title": "Systems, Operations and Digital Twins",
+      "description": "Resilience, state continuity, maintenance, system simulation, operational planning and digital records.",
+      "refs": [
+        "TA-IP-002",
+        "TA-IP-003",
+        "TA-IP-004",
+        "TA-IP-010",
+        "TA-IP-025",
+        "TA-IP-027",
+        "TA-IP-054",
+        "TA-IP-059",
+        "TA-IP-087",
+        "TA-IP-096",
+        "TA-IP-102",
+        "TA-IP-124"
+      ]
+    },
+    {
+      "roman": "XI",
+      "id": "software-infrastructure-security",
+      "title": "Software Infrastructure, Assurance and Cybersecurity",
+      "description": "Computing infrastructure, execution integrity, provenance, authentication, cryptanalysis and secure architecture.",
+      "refs": [
+        "TA-IP-007",
+        "TA-IP-009",
+        "TA-IP-018",
+        "TA-IP-022",
+        "TA-IP-035",
+        "TA-IP-039",
+        "TA-IP-041",
+        "TA-IP-044",
+        "TA-IP-061",
+        "TA-IP-063",
+        "TA-IP-079",
+        "TA-IP-082",
+        "TA-IP-097",
+        "TA-IP-131",
+        "TA-IP-135",
+        "TA-IP-139"
+      ]
+    },
+    {
+      "roman": "XII",
+      "id": "media-publishing-learning",
+      "title": "Media, Publishing, Music and Learning",
+      "description": "Creative production, publishing, audio, video, music learning and controlled media workflows.",
+      "refs": [
+        "TA-IP-021",
+        "TA-IP-038",
+        "TA-IP-046",
+        "TA-IP-055",
+        "TA-IP-060",
+        "TA-IP-068",
+        "TA-IP-069",
+        "TA-IP-084",
+        "TA-IP-085",
+        "TA-IP-092",
+        "TA-IP-094",
+        "TA-IP-100",
+        "TA-IP-105",
+        "TA-IP-109",
+        "TA-IP-120",
+        "TA-IP-143"
+      ]
+    },
+    {
+      "roman": "XIII",
+      "id": "games-interactive",
+      "title": "Games and Interactive Simulation",
+      "description": "Original game development, interactive worlds, decision practice and entertainment simulation.",
+      "refs": [
+        "TA-IP-088",
+        "TA-IP-103",
+        "TA-IP-111",
+        "TA-IP-127",
+        "TA-IP-132",
+        "TA-IP-133",
+        "TA-IP-140",
+        "TA-IP-142"
+      ]
+    },
+    {
+      "roman": "XIV",
+      "id": "commercial-specialist",
+      "title": "Commercial, Enterprise and Specialist Applications",
+      "description": "Commercial research, product realisation, property, commerce and specialised business tools.",
+      "refs": [
+        "TA-IP-014",
+        "TA-IP-026",
+        "TA-IP-040",
+        "TA-IP-045",
+        "TA-IP-086",
+        "TA-IP-106",
+        "TA-IP-108",
+        "TA-IP-115",
+        "TA-IP-126",
+        "TA-IP-134",
+        "TA-IP-137",
+        "TA-IP-138"
+      ]
+    }
+  ]
+}
