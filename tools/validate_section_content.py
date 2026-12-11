@@ -77,7 +77,7 @@ static={
 'portfolio-register.html':['146 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],
 'portfolio-evaluation.html':['60 labelled developed software','58 labelled prototypes','23 labelled research software','NOT RUN / NOT VERIFIED'],
 'portfolio-pricing-review.html':[formatted(ask),formatted(recreation),formatted(package),'30% of the adopted incremental recreation cost','45 full scoped budgets','59 partial scoped budgets','37 retained estimates','not their current operating status','140,859','1,690,308'],
-'interviews/index.html':['2 published interviews','additional interviews are not yet published'],
+'interviews/index.html':['3 published interviews','additional interviews are not yet published'],
 'displays/index.html':['141 individual project presentations','141 INDEPENDENT ASSETS'],
 'new-assets.html':['TA-IP-143','TA-IP-144','TA-IP-145','TA-IP-146','TA-IP-147']
 }
@@ -103,7 +103,7 @@ for a in projects:
  checks+=len(expected)*2+2+16*4
 # Verify actual register rows and explicitly dated archive scope; no new transcript is fabricated.
 assert len(status['projects'])==141 and all(z['summary']==Q[z['ref']]['latestMainReviewLabel'] for z in status['projects'])
-assert len(list((R/'interviews').glob('*/transcript.json')))==2
+assert len(list((R/'interviews').glob('*/transcript.json')))==3
 manifest=read('acquisition-dossier/archive-manifest.json');assert manifest['recoveryKeyIncluded'] is False
 base='7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93'
 for file in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/pricing-catalogue.json','assets/portfolio-identity-ledger.json','assets/portfolio-reassessment-20261107.json','displays/price-reconciliation.csv']:
@@ -111,4 +111,4 @@ for file in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/
 if errors:
  print(json.dumps({'status':'FAIL','errorCount':len(errors),'errors':errors[:100]},ensure_ascii=False))
  raise SystemExit(1)
-print(json.dumps({'status':'PASS','sections':results,'sectionRoutes':len(results),'canonicalAssets':141,'productProfiles':141,'productDisplays':141,'briefs':141,'factsheets':141,'contentComparisons':checks,'pricesUnchanged':True,'interviewsPublished':2,'interviewsNotPublished':139},ensure_ascii=False))
+print(json.dumps({'status':'PASS','sections':results,'sectionRoutes':len(results),'canonicalAssets':141,'productProfiles':141,'productDisplays':141,'briefs':141,'factsheets':141,'contentComparisons':checks,'pricesUnchanged':True,'interviewsPublished':3,'interviewsNotPublished':138},ensure_ascii=False))

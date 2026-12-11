@@ -88,3 +88,7 @@ The permanent framework page and homepage now provide direct free public PDF acc
 ## Interview dialogue playback
 
 Existing interview pages offer browser-generated question/answer playback using two selectable voices where available. Original interview text is unchanged. No pre-rendered interview MP3, hosted service or private product runtime is required. See [implementation and validation](INTERVIEW_DIALOGUE_PLAYBACK_2026-12-10.md).
+
+## URANIA creator interview — 2026-12-11
+
+The complete English edition of [URANIA — Reality as a Question of Scientific Inquiry](interviews/reality-substrate-hypothesis-testing-platform/index.html) is published as the third creator interview. The canonical [transcript](interviews/reality-substrate-hypothesis-testing-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. The public text distinguishes documented software acceptance from unresolved scientific qualification and public beta readiness. No private implementation or new audio assets are published. The existing interviews are retained.
