@@ -1,6 +1,6 @@
 # Technology & Third-Party Transparency Programme
 
-Status: P0 accepted and merged; P1/B01 accepted (15/15 source anchors); P2/B01 documentary tree and recognized-manifest checkpoint accepted, R3 adds 51 tracked source scans (101 cumulative) and records an encoded-source integrity HOLD; wider dependency discovery in progress, 11 December 2026. All text is English. This directory is public; no confidential evidence may be committed here, including on branches or in pull requests.
+Status: P0 accepted and merged; P1/B01 accepted (15/15 source anchors); P2/B01 documentary tree and recognized-manifest checkpoint accepted, R4 adds 48 tracked source scans (149 cumulative) and independently confirms one source-transport consistency failure; affected product qualification remains HOLD; wider dependency discovery in progress, 11 December 2026. All text is English. This directory is public; no confidential evidence may be committed here, including on branches or in pull requests.
 
 The original dated programme intake covers 149 repository inventory entries (147 private, two public). A follow-up authenticated enumeration identified 151 entries (149 private, two public); additional entries remain subject to P1 intake reconciliation. 141 existing offer identities and five separately presented candidates are enumerated in the public intake; one remaining private slot is restricted pending approval. This is not a new portfolio offer or a dependency audit result.
 
