@@ -1,0 +1,7 @@
+# Public and confidential disclosure policy
+
+MyProjects is public, including raw files, branches, pull requests and history. Confidential source inventory, exact unpublished repository names/IDs, credentials, internal paths, model/data receipts, security reports, detailed dependency trees and proprietary implementation details belong in access-controlled private source repositories or expressly approved private evidence storage, not this repository.
+
+Public output is limited to already approved asset identities and individually reviewed summaries: third-party names and broad roles where safe, license classification and restrictions at an approved level, bounded runtime dependency statement, audit date, scope, status and coverage. Each release requires explicit allowlist review. Unpublished private assets remain anonymous aggregate slots until approved. Never publish raw manifests or SBOMs by default. Never claim affiliation or endorsement. Third-party rights remain with their holders; acquisition terms cover agreed first-party work and transferable rights only.
+
+The public register must distinguish acquisition assets, separately registered candidates and publication infrastructure. Existing pricing, asset IDs, aliases and commercial offers cannot be changed by this programme. GitHub Pages is static publication only, not a SaaS server; GitHub Actions is CI only, not application hosting; no database, user accounts, sessions or payment execution on GitHub.

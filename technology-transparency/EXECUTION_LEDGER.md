@@ -1,0 +1,16 @@
+# Execution and verification ledger
+
+Baseline: 11 December 2026. Authenticated repository enumeration: 149 total, 147 private, two public, zero archived. The existing public identity ledger contains 141 acquisition assets; the existing additional-assets page contains five candidates. One private identity is not included in the public intake. Identity-to-source reconciliation is a P1 gate. No new asset ID is assigned.
+
+| Phase | State | Next evidence |
+|---|---|---|
+| P0 | CANDIDATE | Read back all programme files; verify register counts and unique IDs; check changed paths; record merge/main verification separately |
+| P1 | NOT_STARTED | Freeze B01 source identities and heads in private evidence |
+| P2 | NOT_STARTED | Inspect pilot source manifests, notices and execution boundaries |
+| P3 | NOT_STARTED | Resolve pilot release SBOMs where supported |
+| P4 | NOT_STARTED | Version-specific upstream rights evidence |
+| P5 | NOT_STARTED | Runtime and offline qualification |
+| P6 | NOT_STARTED | Approved public summaries and website candidate |
+| P7 | NOT_STARTED | Change control and periodic requalification |
+
+B01–B11 all NOT_STARTED; the restricted slot is HOLD_PUBLICATION, not a finding of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
