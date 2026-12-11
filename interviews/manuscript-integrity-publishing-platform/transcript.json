@@ -1,0 +1,203 @@
+{
+  "ref": "TA-IP-105",
+  "title": "MIPP — The Integrity of Authorship",
+  "published": "2026-12-11",
+  "summary": "How can artificial intelligence support literary development and rigorous publication preparation without displacing the individuality of the author?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of MIPP (Euterpe), on literary identity, editorial accountability and the role of artificial intelligence in the development of a book."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The person behind the platform",
+      "questions": [
+        {
+          "question": "Harm, what prompted you to develop a manuscript integrity platform?",
+          "answer": [
+            "My work as an author and as a software architect brought me to the same problem from two directions. Writing a book requires creative freedom, but bringing a manuscript to publication requires continuity, judgement and discipline. A change to one chapter can affect an entire narrative. I wanted an instrument that would help me preserve the author’s intentions while making the consequences of editorial decisions more visible."
+          ]
+        },
+        {
+          "question": "How does your experience as an author influence the design?",
+          "answer": [
+            "I approach a manuscript as more than a collection of sentences. Its voice, rhythm, philosophical concerns and internal relationships form a whole. An apparently competent revision can weaken that whole by removing ambiguity or imposing a more conventional style. The purpose of MIPP is to support deliberate improvement, not to make every book conform to the same editorial ideal."
+          ]
+        },
+        {
+          "question": "Are you developing a writing machine or an author’s instrument?",
+          "answer": [
+            "An author’s instrument. I want software to help organise the work, identify potential defects and preserve the integrity of revisions. The responsibility for the meaning of the text remains with the author. A system that quietly replaces an individual literary voice with its own preferences may produce fluent prose, but it has not necessarily improved the manuscript."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "From manuscript to accountable publication",
+      "questions": [
+        {
+          "question": "What exactly is the Manuscript Integrity & Publishing Platform?",
+          "answer": [
+            "MIPP is a proprietary, local-first editorial production and publication assurance platform. Its working foundation supports manuscript intake, chapter assembly, evidence-based quality control, defect management and an explicit release decision. It is designed to accompany a book from development to an author-controlled publication handoff. It is not an autonomous novelist or a service that publishes books on the author’s behalf."
+          ]
+        },
+        {
+          "question": "What does manuscript integrity mean in practical terms?",
+          "answer": [
+            "It means being able to identify the manuscript under review, understand its development and establish which checks apply to that particular version. Narrative continuity, factual support and editorial consistency all matter, but they require different kinds of assessment. The software can preserve a reliable record of those assessments. It cannot turn a recorded approval into proof that the underlying judgement was correct."
+          ]
+        },
+        {
+          "question": "Why is the quality process divided into eight gates and forty stages?",
+          "answer": [
+            "The project is founded on an existing, preserved book quality assurance and release protocol. Its stages make the progression from preparation to release explicit. Evidence must support applicable approvals; serious unresolved defects prevent release. A new manuscript version invalidates dependent approvals rather than inheriting them automatically. The aim is to prevent a book from being declared ready merely because the workflow appears complete."
+          ]
+        },
+        {
+          "question": "Can the platform write, revise and assemble a book?",
+          "answer": [
+            "The current repository version supports chapter-based authoring, import and assembly into a Word document, with traceability to the chapter sources. It also provides preliminary structural and textual diagnostics. Substantive literary editing still requires judgement. Later separately developed modules explore creative direction and originality controls, but neither automatic authorship nor comprehensive professional editorial assessment has been established."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "Protecting the individuality of the author",
+      "questions": [
+        {
+          "question": "Why is preserving an author’s voice particularly important in the age of artificial intelligence?",
+          "answer": [
+            "An author’s voice is not a set of decorative preferences. It emerges through choices about perception, language, silence, structure and what remains unresolved. AI assistance can be useful, but it can also smooth away precisely those qualities that distinguish one writer from another. I want an editorial process that recognises intentional irregularity and does not mistake stylistic uniformity for literary quality."
+          ]
+        },
+        {
+          "question": "Your creative framework refers to chiaroscuro, tenebrism and sfumato. What do these mean for literature?",
+          "answer": [
+            "I use these artistic concepts as ways of thinking about narrative. Chiaroscuro concerns the contrast between revelation and uncertainty; tenebrism concentrates dramatic attention on a particular pressure or conflict; sfumato allows transitions and meanings to remain nuanced rather than sharply defined. They are creative principles, not mathematical measures of literary merit. Their value depends on how they serve the particular work."
+          ]
+        },
+        {
+          "question": "How can software help resist generic AI-generated writing?",
+          "answer": [
+            "It can flag familiar phrases, repetitive constructions and other patterns that deserve scrutiny, while preserving author-defined restrictions and narrative anchors. The separately developed originality controls explore this approach. But originality is not established by the absence of a flagged phrase. A conventional expression may be appropriate, and an apparently unusual sentence may still be derivative. Editorial judgement remains indispensable."
+          ]
+        },
+        {
+          "question": "Does a rigorous quality protocol risk making literature too mechanical?",
+          "answer": [
+            "Only if we confuse the rules governing the process with rules governing the imagination. A book may deliberately resist conventional structure, sustain ambiguity or leave a question unanswered. The quality process should help distinguish those choices from unintended inconsistencies. I want discipline in how a work is examined, not uniformity in what a work is permitted to become."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What has been built, and what remains open?",
+      "questions": [
+        {
+          "question": "When did MIPP begin, and what has been delivered?",
+          "answer": [
+            "The repository was created in October 2026. Its executable v0.1.0 foundation includes local book workspaces, chapter assembly, manuscript fingerprints, ordered quality stages, evidence records, defect controls and an author-authorised release handoff. A local read-only dashboard presents the status of the work. These are concrete software capabilities rather than a specification for a future application."
+          ]
+        },
+        {
+          "question": "What evidence supports that software foundation?",
+          "answer": [
+            "The retained October validation report records eighteen successful unit tests, package assembly and checks of the local dashboard. A synthetic three-page Word document was generated and visually inspected. Those results concern the software and its test material. They do not establish that a real manuscript is ready for publication, that its claims are correct or that its literary quality has been independently assessed."
+          ]
+        },
+        {
+          "question": "How far has the later editorial development progressed?",
+          "answer": [
+            "Separate offline builds are documented through v0.7.0. Their recorded scope includes an organised author-reference archive, configurable literary modes and advisory originality controls. The latest staging record reports 102 successful tests and the preservation of 1,309 source entries. However, the full later source packages have not been imported into the repository. I distinguish the documented offline work from the executable version presently available in GitHub."
+          ]
+        },
+        {
+          "question": "What cannot the platform currently establish?",
+          "answer": [
+            "It cannot independently verify every factual assertion, judge the literary merit of a manuscript, resolve copyright questions or guarantee the quality of its final rendering. Its document inspection also has limitations for complex formatting. Real editorial assessment, format checks and rights review remain necessary. A successful software test is not a professional certification of the book passing through it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "The author’s workspace and publication boundary",
+      "questions": [
+        {
+          "question": "Who could ultimately benefit from MIPP?",
+          "answer": [
+            "Independent authors, editorial teams and small publishers managing manuscripts with multiple revisions are potential users. Fiction writers may need to examine continuity and character development; nonfiction authors may need to trace claims and supporting references. The shared requirement is a reliable record of what has been examined and approved. Whether the platform improves those workflows must ultimately be demonstrated in practice."
+          ]
+        },
+        {
+          "question": "How would the platform handle an author’s creative archives?",
+          "answer": [
+            "The intention is to preserve original material and distinguish its historical value from its suitability for active use. A reference can inform a creative brief without becoming an instruction that is automatically executed. The documented offline archive work reflects that distinction. References also retain their individual provenance and rights; organising a collection does not confer permission to reproduce another author’s work."
+          ]
+        },
+        {
+          "question": "Does MIPP publish books through Draft2Digital?",
+          "answer": [
+            "No. The existing software prepares a manual handoff containing an approved Word manuscript and author-supplied publication metadata after the release conditions are met. The author remains responsible for submission, distribution decisions and the distributor’s requirements. The platform does not log in, upload or sell books. Preparing a publication package is not the same as obtaining distributor acceptance."
+          ]
+        },
+        {
+          "question": "How important are privacy and control over unpublished manuscripts?",
+          "answer": [
+            "They are fundamental. An unpublished manuscript may represent years of work and contain material that an author has no intention of disclosing. The present application operates locally. Any future model-assisted workflow must make external access explicit, preserve the original text and allow proposed changes to be reviewed. Convenience must not silently transfer control over the manuscript or the author’s intellectual property."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "A more accountable relationship between authorship and AI",
+      "questions": [
+        {
+          "question": "What is the ultimate objective of MIPP?",
+          "answer": [
+            "I want a coherent author-controlled environment in which creative development, editorial scrutiny and publication preparation reinforce one another. The author should be able to understand the history of the manuscript, examine proposed changes and make informed release decisions. The instrument should improve the conditions under which literature is created without claiming ownership of the creative act itself."
+          ]
+        },
+        {
+          "question": "Could MIPP eventually detect inconsistencies across an entire novel?",
+          "answer": [
+            "That is a significant development objective. A future system could organise relationships between characters, events, locations and timelines, then identify possible contradictions across chapters. It would need to distinguish evidence from inference and deliberate narrative uncertainty from an actual defect. The present preliminary checks do not constitute a validated understanding of an entire fictional world."
+          ]
+        },
+        {
+          "question": "How would you establish that the platform improves literary work?",
+          "answer": [
+            "By examining actual manuscripts under controlled editorial conditions, comparing the workflow with appropriate alternatives and asking whether reviewers can find meaningful defects without damaging intentional stylistic choices. Measures of continuity, traceability and time saved are useful, but literary quality also requires informed human assessment. Neither the number of rules nor the number of passing tests can establish that a book is better."
+          ]
+        },
+        {
+          "question": "What remains before MIPP can become a more complete authoring product?",
+          "answer": [
+            "The separately documented offline builds need source reconciliation and fresh acceptance. More sophisticated editing, evidence-linked continuity analysis and technical format verification require further development. Any future AI integration must respect privacy and author approval. A broader commercial service would require separate security and operational qualification; the current local application is not such a service."
+          ]
+        },
+        {
+          "question": "If you had to express the purpose of MIPP in one final thought, what would it be?",
+          "answer": [
+            "A manuscript should emerge from revision more fully itself, not merely more compliant with a machine’s expectations. I want MIPP to help authors examine their work with greater precision while preserving the freedom that makes authorship meaningful. The final decision about what a book becomes must remain with the person who creates it."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Author",
+    "Creator of the Manuscript Integrity & Publishing Platform (MIPP)"
+  ],
+  "details": {
+    "Project": "Manuscript Integrity & Publishing Platform",
+    "Portfolio Reference": "TA-IP-105",
+    "Reference name": "Euterpe",
+    "Intellectual Property": "Proprietary research and software asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation consulted on 11 December 2026. Source basis: README, Product Blueprint, Architecture, Validation Report and v0.3–v0.7 staging records. GitHub executable version v0.1.0; later offline builds remain unsynchronised. Recorded validations were not independently rerun. No literary certification or live publication is claimed."
+}

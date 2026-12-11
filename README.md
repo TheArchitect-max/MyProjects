@@ -108,3 +108,7 @@ The complete English edition of [UEAIP — Giving Artificial Intelligence a Digi
 ## UDCP creator interview — 2026-12-11
 
 The complete English edition of [UDCP — The Boundaries of Digital Replication](interviews/universal-digital-cloning-platform/index.html) is published as the seventh creator interview. The canonical [transcript](interviews/universal-digital-cloning-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes accepted recorded-state software and experimental structural verification from unresolved WP3 industry qualification and unvalidated scientific prediction. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The six existing interviews are retained.
+
+## MIPP creator interview — 2026-12-11
+
+The complete English edition of [MIPP — The Integrity of Authorship](interviews/manuscript-integrity-publishing-platform/index.html) is published as the eighth creator interview. The canonical [transcript](interviews/manuscript-integrity-publishing-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes the executable v0.1.0 repository foundation from documented unsynchronised offline development through v0.7.0 and explains the limits of automated literary judgement and publication assurance. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The seven existing interviews are retained.
