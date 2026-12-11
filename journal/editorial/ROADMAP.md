@@ -1,4 +1,4 @@
-# Roadmap and daily operations — v1.0
+# Roadmap and daily operations — v1.1
 
 | Phase | Deliverable | Exit gate |
 |---|---|---|
@@ -8,14 +8,14 @@
 | J3 | Discovery and accessibility | Archive by year and category, keyboard/mobile checks, link and feed regression |
 | J4 | Long-term editorial library | Periodic thematic review, correction register and export-ready annual collections |
 
-J0 static foundation accepted. J1 first issue approved and prepared for release; deployment verification separate. J2–J4 remain planned. Do not auto-publish.
+J0 static foundation accepted. J1 first issue approved and prepared for release; deployment verification separate. J2 daily publication controls are being implemented. J3–J4 remain planned. No unconditional publication: execute only under the active standing mandate and passing release gates.
 
 ## Daily procedure (Europe/Amsterdam)
 1. Select one substantive topic from approved public material, observations or an editorial conversation; keep source notes privately.
 2. Frame thesis, counterargument and evidence needs. Research material claims; mark limitations.
 3. Draft the English article; select or create public-safe illustration; record rights.
 4. Perform editorial, factual, source, confidentiality and accessibility review.
-5. Obtain explicit owner full-text approval before committing to the public repository. HOLD on any unresolved gate.
+5. Check the standing conditional mandate (MANDATE.json) and record issue-specific editorial clearance. Do not request repeated approval when all conditions pass. HOLD on any unresolved gate, revoked mandate or scope exception.
 6. Assign the next unused immutable issue identifier at publication; use actual publication date. Update article page, index/archive, registry, RSS and sitemap together. No backdating or synthetic approvals.
 7. BUILD → TEST → FIX → VALIDATE → MERGE → VERIFY MAIN → UPDATE DOCUMENTS → NEXT BUILD. Confirm deployed page separately from Git state. Record corrections and release outcome.
 
@@ -28,10 +28,10 @@ J0 static foundation accepted. J1 first issue approved and prepared for release;
 - Saturday: Unexplored Possibilities — Alternative concepts and disciplined speculation.
 - Sunday: The Architect's Reflection — Independent intellectual reflection.
 
-The rhythm is guidance, not a mandatory topic schedule. Inaugural issue TA-J-0001: The Architecture of Unasked Questions; full-text R1 approval recorded. Future issue numbers are assigned only after approval. Keep the calendar and drafts private; do not use a public branch as a private workspace.
+The rhythm is guidance, not a mandatory topic schedule. Inaugural issue TA-J-0001: The Architecture of Unasked Questions; full-text R1 approval recorded. Future issue numbers are assigned only after mandate and quality clearance. Do not publish a second issue on an already occupied local date; resume on the next calendar date. Keep the calendar and drafts private; do not use a public branch as a private workspace.
 
 ## Technical boundaries
-Static public HTML, local CSS and JSON/RSS; no application server, GitHub Actions runtime, database, users, sessions, payment handling or external API. Existing public catalogue hosting is retained for static publishing only. No new scheduled service. Archive/category sections start on the landing page and can split into stable year/category routes when volume warrants.
+Static public HTML, local CSS and JSON/RSS; no application server, GitHub Actions runtime, database, users, sessions, payment handling or external API. Existing public catalogue hosting is retained for static publishing only. No hosted GitHub workflow or application runtime. An external ChatGPT editorial task may initiate a daily editorial session; it does not serve the website. Its execution and permissions are verified separately. Archive/category sections start on the landing page and can split into stable year/category routes when volume warrants.
 
 ## Validation
 Before release: check IDs and dates, exact registry/index/feed/sitemap parity, canonical and internal links, semantic landmarks, heading order, alt text and responsive keyboard navigation. Compare changed files to scope; retain existing catalogue, interviews, prices and other routes. Document actual test results, never imply browser or deployment checks that were not run.
