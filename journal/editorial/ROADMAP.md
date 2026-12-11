@@ -1,0 +1,37 @@
+# Roadmap and daily operations — v1.0
+
+| Phase | Deliverable | Exit gate |
+|---|---|---|
+| J0 | Public foundation, identity, disciplines, editorial rules | Navigation and empty state correct; no confidential material |
+| J1 | First complete issue, original artwork or justified text-only choice | Owner approves full text; evidence, rights and confidentiality checks pass |
+| J2 | Daily workflow and archive | Two consecutive approved releases with unique IDs, correct dates, RSS and sitemap |
+| J3 | Discovery and accessibility | Archive by year and category, keyboard/mobile checks, link and feed regression |
+| J4 | Long-term editorial library | Periodic thematic review, correction register and export-ready annual collections |
+
+J0 is the only phase attempted in this foundation change. J1–J4 are planned, not certified. Do not auto-publish.
+
+## Daily procedure (Europe/Amsterdam)
+1. Select one substantive topic from approved public material, observations or an editorial conversation; keep source notes privately.
+2. Frame thesis, counterargument and evidence needs. Research material claims; mark limitations.
+3. Draft the English article; select or create public-safe illustration; record rights.
+4. Perform editorial, factual, source, confidentiality and accessibility review.
+5. Obtain explicit owner full-text approval before committing to the public repository. HOLD on any unresolved gate.
+6. Assign the next unused immutable issue identifier at publication; use actual publication date. Update article page, index/archive, registry, RSS and sitemap together. No backdating or synthetic approvals.
+7. BUILD → TEST → FIX → VALIDATE → MERGE → VERIFY MAIN → UPDATE DOCUMENTS → NEXT BUILD. Confirm deployed page separately from Git state. Record corrections and release outcome.
+
+## Weekly rhythm
+- Monday: Beyond Assumptions — Question inherited premises and definitions.
+- Tuesday: Engineering Intelligence — Software architecture, engineering and technological reasoning.
+- Wednesday: The Scientific Frontier — Research questions, evidence and falsifiable hypotheses.
+- Thursday: The Human Condition — Human behaviour, institutions and philosophy.
+- Friday: Inside the Architecture — Public-safe reflections on engineering and development.
+- Saturday: Unexplored Possibilities — Alternative concepts and disciplined speculation.
+- Sunday: The Architect's Reflection — Independent intellectual reflection.
+
+The rhythm is guidance, not a mandatory topic schedule. Initial proposed topic: The Architecture of Unasked Questions. No issue number is consumed until approval. Keep the calendar and drafts private; do not use a public branch as a private workspace.
+
+## Technical boundaries
+Static public HTML, local CSS and JSON/RSS; no application server, GitHub Actions runtime, database, users, sessions, payment handling or external API. Existing public catalogue hosting is retained for static publishing only. No new scheduled service. Archive/category sections start on the landing page and can split into stable year/category routes when volume warrants.
+
+## Validation
+Before release: check IDs and dates, exact registry/index/feed/sitemap parity, canonical and internal links, semantic landmarks, heading order, alt text and responsive keyboard navigation. Compare changed files to scope; retain existing catalogue, interviews, prices and other routes. Document actual test results, never imply browser or deployment checks that were not run.
