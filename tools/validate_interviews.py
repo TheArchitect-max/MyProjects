@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
+from build_interviews import EDITORIAL_IDS, EDITORIAL_FUNCTIONS, reading_minutes
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,6 +112,18 @@ def validate():
         assert marked == [path] and dossier.profile_interview == path, slug
         assert path in [a['href'] for a in index.anchors] and path + '#future-vision' in [a['href'] for a in index.anchors], slug
         article = Page(sources[slug].with_name('index.html'))
+        info = story.get('editorial')
+        assert info and info['standard'] == '1.0', slug
+        assert tuple(s['id'] for s in story['sections']) == EDITORIAL_IDS, slug
+        assert tuple(s['editorialFunction'] for s in story['sections']) == EDITORIAL_FUNCTIONS, slug
+        assert len(story['sections'][4]['questions']) >= 3, slug
+        assert info['disclosure'] in article.text, slug
+        assert 'not a transcript of an independently conducted interview' in info['disclosure'], slug
+        assert info['type'] and info['edition'] in ('Standard', 'Compact', 'Extended'), slug
+        assert info['revised'] >= story['published'], slug
+        assert any(f'{reading_minutes(story)} min read' in t for t in article.text), slug
+        assert all(alias in article.ids for s in story['sections'] for alias in s.get('aliases', [])), slug
+        assert {urlsplit(project['profileUrl']).path, '/MyProjects/project-disciplines.html'} <= {a['href'] for a in article.anchors}, slug
         assert article.headings == [story['title']], slug
         assert article.canonical == SITE + 'interviews/' + slug + '/' and sitemap.count(article.canonical) == 1, slug
         assert len(article.ids) == len(set(article.ids)), slug

@@ -4,12 +4,13 @@
   "published": "2026-12-11",
   "summary": "What can the gravitational behaviour and expansion of the universe tell us about the physical nature of dark matter and dark energy?",
   "introduction": [
-    "A conversation with Harm Booij, creator and architect of FDSRP, on dark matter, dark energy, black holes and the search for physical explanations that withstand independent observation."
+    "Dark matter and dark energy are names for profound unresolved questions, not a licence to assume a new explanation. Harm Booij discusses the observational and computational research programme behind the Fundamental Dark Sector Research Platform."
   ],
   "sections": [
     {
       "id": "who",
-      "heading": "The questions behind the research",
+      "heading": "The unresolved questions of the dark sector",
+      "editorialFunction": "THE ORIGIN",
       "questions": [
         {
           "question": "Harm, what prompted you to undertake research into the dark sector of the universe?",
@@ -32,8 +33,28 @@
       ]
     },
     {
+      "id": "why",
+      "heading": "Why the existing explanations deserve serious examination",
+      "editorialFunction": "THE FUNDAMENTAL QUESTION",
+      "questions": [
+        {
+          "question": "Why create a separate research platform when cosmologists already possess sophisticated software?",
+          "answer": [
+            "The aim is not to replace the instruments and computational methods developed by cosmologists. It is to construct a coherent environment for comparing hypotheses, tracing the origins of measurements and reproducing reference calculations. Each result must be connected to the assumptions, observations and uncertainty that produced it. That makes disagreements inspectable rather than simply numerical."
+          ]
+        },
+        {
+          "question": "Could dark matter and dark energy originate from the same underlying phenomenon?",
+          "answer": [
+            "That is a legitimate research question, but unity cannot be the starting assumption. The two components have markedly different roles in cosmological models. Dark matter contributes to gravitational structure formation, whereas dark energy is associated with expansion dynamics. A common-origin hypothesis would need to explain both behaviours, preserve successful existing predictions and produce a distinguishable new prediction."
+          ]
+        }
+      ]
+    },
+    {
       "id": "what",
-      "heading": "The nature of the invisible universe",
+      "heading": "A comparative architecture for competing cosmologies",
+      "editorialFunction": "THE ARCHITECTURE",
       "questions": [
         {
           "question": "What exactly is the dark sector?",
@@ -48,12 +69,6 @@
           ]
         },
         {
-          "question": "Could dark matter and dark energy originate from the same underlying phenomenon?",
-          "answer": [
-            "That is a legitimate research question, but unity cannot be the starting assumption. The two components have markedly different roles in cosmological models. Dark matter contributes to gravitational structure formation, whereas dark energy is associated with expansion dynamics. A common-origin hypothesis would need to explain both behaviours, preserve successful existing predictions and produce a distinguishable new prediction."
-          ]
-        },
-        {
           "question": "Are you also questioning gravity itself?",
           "answer": [
             "Yes, in the sense that the platform is intended to compare general relativity with mathematically specified alternatives where appropriate. A model that explains galaxy rotation alone is insufficient if it cannot also account for lensing, cosmic background measurements or structure formation. Established physics is the reference against which an alternative must demonstrate its value, not an obstacle to be removed."
@@ -62,38 +77,9 @@
       ]
     },
     {
-      "id": "why",
-      "heading": "From unexplained observations to scientific evidence",
-      "questions": [
-        {
-          "question": "Why create a separate research platform when cosmologists already possess sophisticated software?",
-          "answer": [
-            "The aim is not to replace the instruments and computational methods developed by cosmologists. It is to construct a coherent environment for comparing hypotheses, tracing the origins of measurements and reproducing reference calculations. Each result must be connected to the assumptions, observations and uncertainty that produced it. That makes disagreements inspectable rather than simply numerical."
-          ]
-        },
-        {
-          "question": "How would the platform distinguish a genuine anomaly from an error in the analysis?",
-          "answer": [
-            "An unexpected result must first be tested against conventional explanations: calibration, selection effects, statistical fluctuations, correlations between measurements, model assumptions and computational errors. A discrepancy that disappears under a justified correction is informative, but it is not evidence of new physics. A persistent discrepancy becomes scientifically interesting only when its uncertainty and alternatives have been assessed."
-          ]
-        },
-        {
-          "question": "Can the same observations be used to construct and then prove a hypothesis?",
-          "answer": [
-            "They can motivate a hypothesis, but they cannot provide independent confirmation of a prediction derived from them. The research programme therefore requires a distinction between exploratory analysis and subsequent testing. A model should make a quantitative prediction under specified conditions before previously unused observations are examined. Otherwise, we risk mistaking flexibility for explanatory power."
-          ]
-        },
-        {
-          "question": "What if the standard cosmological model remains the best explanation?",
-          "answer": [
-            "Then that is the result to report. A research platform has scientific value when it can clarify where alternatives fail, not merely when it generates a dramatic conclusion. The ambition to discover something new must never become an obligation to find something new. The established model should remain the benchmark for as long as it provides the strongest account of the relevant evidence."
-          ]
-        }
-      ]
-    },
-    {
       "id": "when",
-      "heading": "What has been built, and what remains unresolved?",
+      "heading": "What the DESI comparisons actually establish",
+      "editorialFunction": "THE EVIDENCE",
       "questions": [
         {
           "question": "How far has FDSRP progressed beyond its initial research design?",
@@ -122,8 +108,52 @@
       ]
     },
     {
+      "id": "challenge",
+      "heading": "The strongest objections to a new physical explanation",
+      "editorialFunction": "THE CHALLENGE",
+      "questions": [
+        {
+          "question": "How would the platform distinguish a genuine anomaly from an error in the analysis?",
+          "answer": [
+            "An unexpected result must first be tested against conventional explanations: calibration, selection effects, statistical fluctuations, correlations between measurements, model assumptions and computational errors. A discrepancy that disappears under a justified correction is informative, but it is not evidence of new physics. A persistent discrepancy becomes scientifically interesting only when its uncertainty and alternatives have been assessed."
+          ]
+        },
+        {
+          "question": "Can the same observations be used to construct and then prove a hypothesis?",
+          "answer": [
+            "They can motivate a hypothesis, but they cannot provide independent confirmation of a prediction derived from them. The research programme therefore requires a distinction between exploratory analysis and subsequent testing. A model should make a quantitative prediction under specified conditions before previously unused observations are examined. Otherwise, we risk mistaking flexibility for explanatory power."
+          ]
+        },
+        {
+          "question": "What if the standard cosmological model remains the best explanation?",
+          "answer": [
+            "Then that is the result to report. A research platform has scientific value when it can clarify where alternatives fail, not merely when it generates a dramatic conclusion. The ambition to discover something new must never become an obligation to find something new. The established model should remain the benchmark for as long as it provides the strongest account of the relevant evidence."
+          ]
+        },
+        {
+          "question": "A more flexible model can often improve the fit to existing cosmological data. Why should that impress anyone?",
+          "answer": [
+            "A better fit is not necessarily a better explanation. Additional parameters can accommodate noise or absorb systematic errors. A defensible comparison must account for model flexibility, establish which predictions genuinely differ, and test them on observations not used to select the model. The purpose is to discriminate between explanations, rather than reward whichever has the greatest freedom."
+          ]
+        },
+        {
+          "question": "What if a new dark-sector model fits expansion measurements but conflicts with gravitational lensing or the growth of structure?",
+          "answer": [
+            "That conflict matters. A physical explanation must satisfy the applicable independent constraints within its stated domain, not only the dataset on which it performs well. If the disagreement survives a justified assessment of uncertainties and systematics, the model must be revised, restricted or rejected. A single favourable cosmological probe cannot settle the question."
+          ]
+        },
+        {
+          "question": "What would make you stop pursuing a proposed unification of dark matter and dark energy?",
+          "answer": [
+            "If the proposed common mechanism cannot reproduce established limiting behaviour or generate a discriminating prediction, unification has not earned its place. If well-controlled independent observations contradict it, maintaining separate explanations may be scientifically preferable. Unity is a hypothesis, not a requirement of the programme."
+          ]
+        }
+      ]
+    },
+    {
       "id": "where",
-      "heading": "An independent instrument for cosmological research",
+      "heading": "Independent research and the limits of the instrument",
+      "editorialFunction": "THE APPLICATION",
       "questions": [
         {
           "question": "Where do the observations used in FDSRP originate?",
@@ -153,7 +183,8 @@
     },
     {
       "id": "future-vision",
-      "heading": "Towards a defensible physical explanation",
+      "heading": "Towards a prediction that survives independent testing",
+      "editorialFunction": "THE ULTIMATE OBJECTIVE",
       "questions": [
         {
           "question": "What is the ultimate scientific objective of FDSRP?",
@@ -178,7 +209,14 @@
           "answer": [
             "Recognition is not a scientific acceptance criterion. A result would need to withstand critical examination irrespective of its author or its implications. If the work contributes an important finding, others must be able to evaluate it. The priority is to establish whether the claim is true within its stated domain, not to anticipate the honours it might attract."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "final-question",
+      "heading": "The question that should outlive the hypothesis",
+      "editorialFunction": "THE FINAL QUESTION",
+      "questions": [
         {
           "question": "What question would you like the next generation of researchers to carry forward?",
           "answer": [
@@ -198,5 +236,12 @@
     "Portfolio Reference": "TA-IP-123",
     "Intellectual Property": "Proprietary, standalone research software asset"
   },
-  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Editorial source basis: FDSRP repository (main, consulted 11 December 2026); README, scientific programme, release ledger, acceptance specification and DESI validation dossiers. Historical validation evidence is reported as documented, not independently rerun. No unpublished implementation details are disclosed."
+  "editorialNote": "Source review: FDSRP README, Scientific Programme and Release Registry, consulted 11 December 2026. Published DESI BAO likelihood and released-chain comparisons are documented. The later original-parameterised runtime recorded genuine failures and corrections; completion of independent posterior sampling and multi-probe scientific qualification has not been established. Next evidence gate: Resolve the original-parameterised runtime qualification and establish independent posterior and multi-probe comparisons. Source-project validation was not independently rerun for this editorial revision. The creator commissioned the revision and website publication; the text is an editorial reconstruction rather than a recorded conversation.",
+  "editorial": {
+    "standard": "1.0",
+    "type": "Scientific Research Interview",
+    "edition": "Standard",
+    "revised": "2026-12-11",
+    "disclosure": "Written, AI-assisted creator interview prepared from project documentation at the creator’s request. It is not a transcript of an independently conducted interview."
+  }
 }

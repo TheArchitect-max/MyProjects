@@ -115,3 +115,7 @@
 @media (prefers-reduced-motion: reduce) {
   html:has(.journal) { scroll-behavior: auto; }
 }
+.article-editorial-meta,.article-disclosure{color:var(--quiet);font-size:.87rem;line-height:1.55;max-width:76ch}
+.article-disclosure{border-left:2px solid var(--accent);padding-left:.8rem;margin:.75rem 0 1.15rem}
+.story-description .story-meta{color:var(--quiet);font-size:.81rem;margin:.35rem 0 .55rem}
+.chapter-anchor{display:block;position:relative;scroll-margin-top:1rem}

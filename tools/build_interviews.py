@@ -1,5 +1,6 @@
 """Publish creator interviews as static, individually addressable catalogue pages."""
 from datetime import date
+from math import ceil
 from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -10,6 +11,32 @@ import re
 FIVE_WS = ('who', 'what', 'why', 'where', 'when')
 SHORT_LABELS = {key: key.capitalize() for key in (*FIVE_WS, 'how')}
 SHORT_LABELS['future-vision'] = 'Future vision'
+EDITORIAL_IDS = ('who', 'why', 'what', 'when', 'challenge', 'where', 'future-vision', 'final-question')
+EDITORIAL_FUNCTIONS = ('THE ORIGIN', 'THE FUNDAMENTAL QUESTION', 'THE ARCHITECTURE', 'THE EVIDENCE', 'THE CHALLENGE', 'THE APPLICATION', 'THE ULTIMATE OBJECTIVE', 'THE FINAL QUESTION')
+
+
+def chapter_label(section):
+    if 'editorialFunction' in section:
+        return f"{EDITORIAL_IDS.index(section['id']) + 1:02d} / {section['editorialFunction']}"
+    return SHORT_LABELS.get(section['id'], section['heading'])
+
+
+def date_text(value):
+    value = date.fromisoformat(value)
+    return f"{value.day} {value.strftime('%B %Y')}"
+
+
+def reading_minutes(story):
+    words = ' '.join(text for section in story['sections'] for qa in section['questions'] for text in [qa['question'], *qa['answer']]).split()
+    return max(1, ceil(len(words) / 220))
+
+
+def story_meta(story):
+    info = story.get('editorial')
+    if not info:
+        return ''
+    label = f"{info['edition']} edition · {reading_minutes(story)} min read · Revised {date_text(info['revised'])}"
+    return f'<p class="story-meta">{escape(label)}</p>'
 
 
 def story_path(slug):
@@ -45,7 +72,7 @@ def page(title, summary, route, base, content, article=False):
   <meta property="og:description" content="{escape(summary)}">
   <link rel="canonical" href="{base}{route}">
   <link rel="stylesheet" href="{prefix}assets/im4.css?v=im36">
-  <link rel="stylesheet" href="{prefix}assets/interviews.css?v={'1' if article else '2'}">
+  <link rel="stylesheet" href="{prefix}assets/interviews.css?v=3">
 </head>
 <body class="journal">
   <a class="skip" href="#main">Skip to content</a>
@@ -89,11 +116,11 @@ def render_index(stories, base):
                 raise ValueError(f"Excerpt does not match an answer in {story['ref']}")
             feature = f'''<figure class="journal-excerpt">
           <blockquote>“{escape(excerpt['text'])}”</blockquote>
-          <figcaption>Harm Booij on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
+          <figcaption>From the written interview with Harm Booij on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
         </figure>'''
         rows.append((project['title'], project['slug'], f'''      <li class="story-row">
         <div class="story-identity"><span class="journal-label">{escape(project['ref'])}</span><p>{escape(project['title'])}</p></div>
-        <div class="story-description"><h3><a data-interview-project href="{url}">{escape(story['title'])}</a></h3><p>{escape(story['summary'])}</p></div>
+        <div class="story-description"><h3><a data-interview-project href="{url}">{escape(story['title'])}</a></h3>{story_meta(story)}<p>{escape(story['summary'])}</p></div>
         <div class="story-actions"><a class="journal-button" href="{url}" aria-label="Read the interview about {escape(project['title'])}">Read interview</a>
           <a class="text-link" href="{url}#future-vision" aria-label="Future vision for {escape(project['title'])}">Future vision</a></div>
       </li>'''))
@@ -117,7 +144,7 @@ def render_index(stories, base):
     </section>''')
     listing = '\n'.join(grouped_sections)
     content = f'''    <header class="journal-masthead">
-      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p><p><a class="journal-button" href="{prefix}project-disciplines.html">Browse all interview titles by discipline</a></p></div>
+      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p class="article-disclosure">Written, AI-assisted creator interviews based on project documentation, not transcripts of independently conducted conversations.</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p><p><a class="journal-button" href="{prefix}project-disciplines.html">Browse all interview titles by discipline</a></p></div>
       {feature}
     </header>
     <nav class="interview-alphabet" aria-label="Jump to project initial"><span>Browse A–Z</span>{navigation}</nav>
@@ -132,7 +159,8 @@ def paragraphs(lines):
 def render_section(section):
     key = section['id']
     heading = escape(section['heading'])
-    label = f'<p class="journal-label">{SHORT_LABELS[key]}</p>' if key in SHORT_LABELS else ''
+    label = f'<p class="journal-label">{escape(chapter_label(section))}</p>' if key in SHORT_LABELS or 'editorialFunction' in section else ''
+    anchors = ''.join(f'<span id="{escape(alias)}" class="chapter-anchor" aria-hidden="true"></span>' for alias in section.get('aliases', []))
     questions = []
     for qa in section['questions']:
         questions.append(f'''        <div class="exchange">
@@ -142,7 +170,7 @@ def render_section(section):
           </div>
         </div>''')
     return f'''      <section class="interview-chapter" id="{key}" aria-labelledby="{key}-heading">
-        {label}<h2 id="{key}-heading">{heading}</h2>
+        {anchors}{label}<h2 id="{key}-heading">{heading}</h2>
 {chr(10).join(questions)}
       </section>'''
 
@@ -154,11 +182,22 @@ def render_article(project, story, base):
     if (len(set(section_ids)) != len(sections) or not set((*FIVE_WS, 'future-vision')) <= set(section_ids)
             or not all(re.fullmatch(r'[a-z][a-z0-9-]*', key) for key in section_ids)):
         raise ValueError(f"Invalid interview chapters for {project['ref']}")
-    topics = '\n'.join(f'<li><a href="#{s["id"]}">{escape(SHORT_LABELS.get(s["id"], s["heading"]))}</a></li>' for s in sections)
+    editorial = story.get('editorial')
+    aliases = [alias for section in sections for alias in section.get('aliases', [])]
+    if len(set(section_ids + aliases)) != len(section_ids + aliases) or not all(re.fullmatch(r'[a-z][a-z0-9-]*', key) for key in aliases):
+        raise ValueError(f'Invalid legacy anchors for {project["ref"]}')
+    if editorial and (tuple(section_ids) != EDITORIAL_IDS or tuple(s.get('editorialFunction') for s in sections) != EDITORIAL_FUNCTIONS):
+        raise ValueError(f'Invalid editorial structure for {project["ref"]}')
+    topics = '\n'.join(f'<li><a href="#{s["id"]}">{escape(chapter_label(s))}</a></li>' for s in sections)
     published = date.fromisoformat(story['published'])
     title = escape(story['title'])
     display_url = urlsplit(project['displayUrl']).path
     project_name = escape(project['title'])
+    profile_url = urlsplit(project['profileUrl']).path
+    metadata = ''
+    if editorial:
+        revision = date.fromisoformat(editorial['revised'])
+        metadata = f'''\n        <p class="article-editorial-meta">{escape(editorial['type'])} · {escape(editorial['edition'])} edition · {reading_minutes(story)} min read (estimated at 220 words/minute) · Revised <time datetime="{revision.isoformat()}">{date_text(editorial['revised'])}</time></p>\n        <p class="article-disclosure">{escape(editorial['disclosure'])}</p>'''
     details = '\n'.join(f'<div><dt>{escape(k)}</dt><dd>{escape(v)}</dd></div>' for k, v in story['details'].items())
     credits = '<br>'.join(escape(line) for line in story['credit'])
     chapters = '\n'.join(render_section(s) for s in sections)
@@ -166,7 +205,7 @@ def render_article(project, story, base):
       <header class="article-masthead">
         <nav class="journal-breadcrumb" aria-label="Breadcrumb"><a href="{prefix}interviews/">Interviews</a><span aria-hidden="true">/</span><a href="{display_url}">{project_name}</a></nav>
         <h1>{title}</h1>
-        <p class="article-byline">An interview with <strong>Harm Booij</strong> <span aria-hidden="true">·</span> <time datetime="{published.isoformat()}">{published.day} {published.strftime('%B %Y')}</time></p>
+        <p class="article-byline">An interview with <strong>Harm Booij</strong> <span aria-hidden="true">·</span> <time datetime="{published.isoformat()}">{published.day} {published.strftime('%B %Y')}</time></p>{metadata}
         <div class="article-start"><a class="journal-button" href="#{sections[0]['id']}">Start the interview</a><a class="text-link" href="#future-vision">Jump to the future vision</a></div>
       </header>
       <div class="interview-layout">
@@ -182,7 +221,7 @@ def render_article(project, story, base):
             <p class="credit">{credits}</p>
             <dl class="interview-facts">{details}</dl>
             <p class="editorial-note">{escape(story['editorialNote'])}</p>
-            <div class="article-start"><a class="journal-button" href="{display_url}">View project display</a><a class="text-link" href="{prefix}interviews/">All interviews</a></div>
+            <div class="article-start"><a class="journal-button" href="{display_url}">View project display</a><a class="text-link" href="{profile_url}">Asset dossier</a><a class="text-link" href="{prefix}project-disciplines.html">Project disciplines</a><a class="text-link" href="{prefix}interviews/">All interviews</a></div>
           </footer>
         </div>
       </div>
