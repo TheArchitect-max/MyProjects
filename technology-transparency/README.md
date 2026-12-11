@@ -1,8 +1,8 @@
 # Technology & Third-Party Transparency Programme
 
-Status: P0 governance and public intake baseline, 11 December 2026. All text is English. This directory is public; no confidential evidence may be committed here, including on branches or in pull requests.
+Status: P0 accepted and merged; P1/B01 identity and source-anchor checks 15/15 PASS, formal acceptance HOLD pending permanent private evidence designation, 11 December 2026. All text is English. This directory is public; no confidential evidence may be committed here, including on branches or in pull requests.
 
-The programme covers all 149 repository inventory entries (147 private, two public). 141 existing offer identities and five separately presented candidates are enumerated in the public intake; one remaining private slot is restricted pending approval. This is not a new portfolio offer or a dependency audit result.
+The original dated programme intake covers 149 repository inventory entries (147 private, two public). A follow-up authenticated enumeration identified 151 entries (149 private, two public); additional entries remain subject to P1 intake reconciliation. 141 existing offer identities and five separately presented candidates are enumerated in the public intake; one remaining private slot is restricted pending approval. This is not a new portfolio offer or a dependency audit result.
 
 ## Controlled programme
 

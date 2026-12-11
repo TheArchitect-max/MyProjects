@@ -4,8 +4,8 @@ Baseline: 11 December 2026. Authenticated repository enumeration: 149 total, 147
 
 | Phase | State | Next evidence |
 |---|---|---|
-| P0 | CANDIDATE | Read back all programme files; verify register counts and unique IDs; check changed paths; record merge/main verification separately |
-| P1 | NOT_STARTED | Freeze B01 source identities and heads in private evidence |
+| P0 | PASS — MERGED / MAIN VERIFIED | Integrated CI 48737894688; PR #68 merged and public intake read back |
+| P1 | IN_PROGRESS | B01 identity and anchor checks 15/15 PASS; private evidence staging and inventory drift reconciliation remain open |
 | P2 | NOT_STARTED | Inspect pilot source manifests, notices and execution boundaries |
 | P3 | NOT_STARTED | Resolve pilot release SBOMs where supported |
 | P4 | NOT_STARTED | Version-specific upstream rights evidence |
@@ -13,7 +13,7 @@ Baseline: 11 December 2026. Authenticated repository enumeration: 149 total, 147
 | P6 | NOT_STARTED | Approved public summaries and website candidate |
 | P7 | NOT_STARTED | Change control and periodic requalification |
 
-B01–B11 all NOT_STARTED; the restricted slot is HOLD_PUBLICATION, not a finding of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
+B01 P1 technical checks PASS (15/15); formal acceptance awaits private evidence storage designation. B02–B11 remain NOT_STARTED. Restricted slots are HOLD_PUBLICATION, not findings of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
 
 ## P0 regression correction — 11 December 2026
 
@@ -30,3 +30,13 @@ CI run 48720241139: browser-publication job PASS; public files, disclosure, inte
 ## P0 integration refresh — 11 December 2026
 
 CI run 48720704584 passed both jobs for candidate cec1e5123693a918f815f463446d13aeca36e671. Main advanced independently with the Journal foundation, first issue, standing editorial mandate and audio controls. Integration preserves the entire latest main tree and README, adds only the programme changes, and updates the exact navigation assertions to 28 unique routes including one Journal and one Project disciplines destination. No public page or Journal file is edited. Fresh CI on the integrated candidate is mandatory before merge; prior PASS is retained as historical evidence only.
+
+## P0 acceptance and P1/B01 baseline — 11 December 2026
+
+P0: CI run 48737894688 passed both jobs for integrated candidate 5fce6b5f23769de9c1a61d147207fd579894d65a. PR #68 merged; main verified at 83af9f24da8e83dbec2c53a83ffcc5c5bbbe5b65. The latest main Journal content and all 28 navigation destinations were preserved. The 149-entry dated public intake was read back unchanged.
+
+P1/B01: authenticated enumeration, stable repository-to-asset mapping, identity file retrieval at each observed default-branch commit, commit/tree/identity blob anchors and uniqueness checks passed for TA-IP-001 through TA-IP-015 (15/15). Fifteen distinct private repository identities were confirmed. Detailed anchors are retained on an access-controlled private evidence staging branch and read back; no confidential paths or source hashes are disclosed here. The staging destination was selected for this execution and is not yet expressly designated by the owner as permanent evidence storage. B01 technical checks PASS; formal acceptance remains HOLD pending that designation. No product source, dependency graph, license, runtime or commercial qualification was performed.
+
+Inventory drift: the 11 December follow-up authenticated enumeration returned 151 repositories: 149 private, two public, zero archived. The original 149-entry snapshot is preserved unchanged. The two additional private entries require intake reconciliation and approval; no new public identities or asset IDs have been assigned by this programme. The public intake currently contains 146 previously published private asset identities and two public publication repositories; the arithmetic difference of three private slots is provisional pending full identity-to-source reconciliation. P1 must account for the original baseline plus all subsequent inventory changes before its global exit gate.
+
+Next: confirm permanent private evidence handling, then B01 P2 dependency discovery; retain source anchors and reconcile new inventory separately. No public page, prices, offers, interviews or Journal content changed.
