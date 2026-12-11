@@ -14,3 +14,7 @@ Baseline: 11 December 2026. Authenticated repository enumeration: 149 total, 147
 | P7 | NOT_STARTED | Change control and periodic requalification |
 
 B01–B11 all NOT_STARTED; the restricted slot is HOLD_PUBLICATION, not a finding of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
+
+## P0 regression correction — 11 December 2026
+
+CI run 48710863168 failed in the showroom and Chromium tests on stale navigation expectations (26 vs 27). The unchanged base already contains a distinct Project disciplines route. Both tests now require 27 links and exactly one Project disciplines link; no production navigation, asset data, pricing or publication content changed. Initial arithmetic, display mathematics, package offer and 24 publication checks passed. Corrected candidate requires fresh full CI; P0 is not accepted until merge and main verification.
