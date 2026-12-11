@@ -92,3 +92,7 @@ Existing interview pages offer browser-generated question/answer playback using 
 ## URANIA creator interview — 2026-12-11
 
 The complete English edition of [URANIA — Reality as a Question of Scientific Inquiry](interviews/reality-substrate-hypothesis-testing-platform/index.html) is published as the third creator interview. The canonical [transcript](interviews/reality-substrate-hypothesis-testing-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. The public text distinguishes documented software acceptance from unresolved scientific qualification and public beta readiness. No private implementation or new audio assets are published. The existing interviews are retained.
+
+## BIND-AI creator interview — 2026-12-11
+
+The complete English edition of [BIND-AI — The Biological Foundations of Intelligence](interviews/bio-inspired-neural-dynamics-active-inference-simulation-platform/index.html) is published as the fourth creator interview. The canonical [transcript](interviews/bio-inspired-neural-dynamics-active-inference-simulation-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. The public text distinguishes structural-data and synthetic software qualification from unresolved physiological, biological and clinical validation. No private implementation or new audio assets are published; the three existing interviews and all commercial terms are retained.
