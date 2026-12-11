@@ -4,7 +4,7 @@
 
 ## The Architect's Journal
 
-[The Architect's Journal](https://thearchitect-max.github.io/MyProjects/journal/) is the independent English-language editorial section. See the [public editorial foundation](journal/README.md), [style standard](journal/editorial/STYLE.md), [phased roadmap](journal/editorial/ROADMAP.md) and [issue contract](journal/editorial/ISSUE-CONTRACT.md). The inaugural issue, [The Architecture of Unasked Questions](https://thearchitect-max.github.io/MyProjects/journal/articles/2026/12/11/the-architecture-of-unasked-questions/), is approved for release; full-text owner approval precedes each issue. Private drafts and research notes stay outside this public repository.
+[The Architect's Journal](https://thearchitect-max.github.io/MyProjects/journal/) is the independent English-language editorial section. See the [public editorial foundation](journal/README.md), [style standard](journal/editorial/STYLE.md), [phased roadmap](journal/editorial/ROADMAP.md) and [issue contract](journal/editorial/ISSUE-CONTRACT.md). The inaugural issue, [The Architecture of Unasked Questions](https://thearchitect-max.github.io/MyProjects/journal/articles/2026/12/11/the-architecture-of-unasked-questions/), is approved for release; future qualifying issues are released under the owner's [standing editorial mandate](journal/editorial/MANDATE.json), subject to documented quality and confidentiality checks. Private drafts and research notes stay outside this public repository.
 
 ## Development and investment strategy
 
