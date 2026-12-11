@@ -128,3 +128,7 @@ The owner-approved English titles for all 146 registered projects are stored in 
 ## Interview title alignment — 2026-12-11
 
 The published directory and individual articles now use the approved register titles verbatim. Existing article routes, questions, answers, project names and alphabetic project-name grouping remain unchanged. The publication validators reject any discrepancy between a transcript title, directory heading, article heading and the editorial register. Withdrawn interviews remain unpublished.
+
+## Interview editorial standard — v1.0 (2026-12-11)
+
+[THE ARCHITECT — Interview Editorial Standard](INTERVIEW_EDITORIAL_STANDARD.md) governs future creator interviews and substantive revisions: eight editorial functions, six project-sensitive interview types, a standalone critical challenge, evidence and IP boundaries, explicit approval and publication disclosure, website metadata and a controlled production/validation workflow. The [editorial review checklist](INTERVIEW_EDITORIAL_REVIEW_CHECKLIST.md) records acceptance per interview. The six existing interviews remain unchanged; the policy does not retrospectively certify them, reinstate withdrawn interviews or authorise additional publication. The existing title register and automated publication validators continue to govern structural consistency.
