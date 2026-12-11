@@ -8,7 +8,7 @@
 | J3 | Discovery and accessibility | Archive by year and category, keyboard/mobile checks, link and feed regression |
 | J4 | Long-term editorial library | Periodic thematic review, correction register and export-ready annual collections |
 
-J0 is the only phase attempted in this foundation change. J1–J4 are planned, not certified. Do not auto-publish.
+J0 static foundation accepted. J1 first issue approved and prepared for release; deployment verification separate. J2–J4 remain planned. Do not auto-publish.
 
 ## Daily procedure (Europe/Amsterdam)
 1. Select one substantive topic from approved public material, observations or an editorial conversation; keep source notes privately.
@@ -28,7 +28,7 @@ J0 is the only phase attempted in this foundation change. J1–J4 are planned, n
 - Saturday: Unexplored Possibilities — Alternative concepts and disciplined speculation.
 - Sunday: The Architect's Reflection — Independent intellectual reflection.
 
-The rhythm is guidance, not a mandatory topic schedule. Initial proposed topic: The Architecture of Unasked Questions. No issue number is consumed until approval. Keep the calendar and drafts private; do not use a public branch as a private workspace.
+The rhythm is guidance, not a mandatory topic schedule. Inaugural issue TA-J-0001: The Architecture of Unasked Questions; full-text R1 approval recorded. Future issue numbers are assigned only after approval. Keep the calendar and drafts private; do not use a public branch as a private workspace.
 
 ## Technical boundaries
 Static public HTML, local CSS and JSON/RSS; no application server, GitHub Actions runtime, database, users, sessions, payment handling or external API. Existing public catalogue hosting is retained for static publishing only. No new scheduled service. Archive/category sections start on the landing page and can split into stable year/category routes when volume warrants.

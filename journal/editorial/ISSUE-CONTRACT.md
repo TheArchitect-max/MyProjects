@@ -8,4 +8,4 @@ Every issue page has one H1, title/deck, issue ID, byline, date, category, discl
 
 The landing page lists approved issues newest first; archive and category sections link to the same canonical URLs. RSS uses immutable GUIDs and actual publication dates. Site sitemap includes only canonical live routes. A published entry must be present in all four views; an unpublished one in none.
 
-Acceptance: full-text owner approval; factual review; confidentiality and rights clearance; accessible static rendering; unique IDs/routes; registry/index/RSS/sitemap parity; readback and deployment checks. Failure = HOLD. The first issue has not yet been approved.
+Acceptance: full-text owner approval; factual review; confidentiality and rights clearance; accessible static rendering; unique IDs/routes; registry/index/RSS/sitemap parity; readback and deployment checks. Failure = HOLD. Record actual full-text approvals in [APPROVALS.json](APPROVALS.json); approval is immutable per issue revision and is not inferred for future texts.

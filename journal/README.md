@@ -8,4 +8,4 @@ Public-facing copy is English. Target cadence: one approved article per calendar
 
 Only approved public material enters this tree. The owner is the editorial authority; AI assistance is disclosed. Do not invent personal experiences, quotations or endorsements. Projects explain what is built, Interviews why, Journal how questions are approached.
 
-Release state: J0 foundation implemented; static acceptance recorded in [the validation record](editorial/J0-VALIDATION.md); zero published issues. Article 0001 is proposed, not released. No automation, external runtime, database, accounts, payment processing or analytics added.
+Release state: J0 foundation implemented; static acceptance recorded in [the validation record](editorial/J0-VALIDATION.md); first issue TA-J-0001 approved for release on 11 December 2026. See [the issue](articles/2026/12/11/the-architecture-of-unasked-questions/) and [approval register](editorial/APPROVALS.json). Deployment verification is recorded separately. No automation, external runtime, database, accounts, payment processing or analytics added.
