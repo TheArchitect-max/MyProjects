@@ -10,3 +10,7 @@ Date: 11 December 2026. Base main: 758ee126d4c6cc4ffa1945953c670ef90d38ef5d. Own
 - Public Journal and first article URLs returned inaccessible-tool errors in a fresh retrieval attempt; deployment remains unconfirmed, not proven down.
 
 J2 controls implemented; phase remains open until the second consecutive quality-cleared daily release and verification. Scheduling is a separate ChatGPT task, not GitHub Actions or a website runtime. A scheduled run must fail closed if permissions, mandate or editorial gates are unavailable.
+
+## Merge and scheduling
+
+PR #71 merged at 4dac52266348ad4d6bab04d3b87d3e2fe4c022bc. Comparison against the accepted branch: zero changed files, zero commits behind. A daily ChatGPT editorial task was created and confirmed active, starting 12 December 2026 around 08:00 Europe/Amsterdam. The task is instructed to enforce the mandate and fail closed. Its first execution, scheduled-run GitHub write permissions, and live deployment have not yet been verified. This is an editorial scheduling mechanism, not a website runtime.
