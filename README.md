@@ -101,10 +101,6 @@ The complete English edition of [BIND-AI — The Biological Foundations of Intel
 
 The complete English edition of [UCIA — The Architecture of Intelligence](interviews/universal-cognitive-intelligence-architecture/index.html) is published as the fifth creator interview. The canonical [transcript](interviews/universal-cognitive-intelligence-architecture/transcript.json) contains six chapters and all 24 question-and-answer pairs. The public text distinguishes documented WP5B technical acceptance from unresolved historical qualification and unexecuted comparative AI evaluation. The merged source-project PR #13 records later acceptance than the older status documents. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The four existing interviews are retained.
 
-## UDCP creator interview — 2026-12-11
-
-The complete English edition of [UDCP — The Boundaries of Digital Replication](interviews/universal-digital-cloning-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/universal-digital-cloning-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes accepted recorded-state software and experimental structural verification from unresolved WP3 industry qualification and unvalidated scientific prediction. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The other published interviews are retained.
-
 ## FDSRP creator interview — 2026-12-11
 
 The complete English edition of [FDSRP — The Invisible Universe](interviews/fundamental-dark-sector-research-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/fundamental-dark-sector-research-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes authentic DESI BAO benchmark comparisons and released-chain reanalysis from independent sampling, external scientific qualification and unproven dark-sector explanations. The other published interviews are retained; UEAIP remains withdrawn. No source-project changes, private implementation, new audio assets or commercial-term changes are included.
@@ -115,8 +111,12 @@ The interview index groups published articles by the initial of the canonical pr
 
 ## MIPP interview withdrawal — 2026-12-11
 
-The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index and project cross-links were removed; the MIPP product display and dossier remain. The seven remaining interviews retain their alphabetical grouping.
+The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index and project cross-links were removed; the MIPP product display and dossier remain. The remaining interviews retain their alphabetical grouping.
 
 ## Project disciplines — 2026-12-11
 
 [Browse the complete thematic directory](https://thearchitect-max.github.io/MyProjects/project-disciplines.html). All 146 currently registered projects have exactly one primary discipline, across 14 disciplines, with alphabetical ordering within each. The four research disciplines follow the requested editorial taxonomy; the remaining domains extend it to the full inventory. The assignment source is `assets/project-disciplines.json`; [the complete repository index](PROJECT_DISCIPLINES.md) mirrors the static page. `python tools/build_project_disciplines.py --check` checks source coverage, destination integrity and reproducible output. Future registered projects require an explicit classification. Existing commercial categories, prices, rights, maturity, the 141-asset offer, additional-asset separation and published interview collection are unchanged.
+
+## UDCP interview withdrawal — 2026-12-11
+
+The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index, project cross-links and thematic-directory interview links were removed. The UDCP product display, dossier and primary thematic classification remain. The six remaining interviews retain their alphabetical grouping.
