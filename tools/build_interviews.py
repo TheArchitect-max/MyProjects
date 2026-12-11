@@ -117,7 +117,7 @@ def render_index(stories, base):
     </section>''')
     listing = '\n'.join(grouped_sections)
     content = f'''    <header class="journal-masthead">
-      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p></div>
+      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p><p><a class="journal-button" href="{prefix}project-disciplines.html">Browse all interview titles by discipline</a></p></div>
       {feature}
     </header>
     <nav class="interview-alphabet" aria-label="Jump to project initial"><span>Browse A–Z</span>{navigation}</nav>
