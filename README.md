@@ -104,3 +104,7 @@ The complete English edition of [UCIA — The Architecture of Intelligence](inte
 ## UEAIP creator interview — 2026-12-11
 
 The complete English edition of [UEAIP — Giving Artificial Intelligence a Digital Presence](interviews/universal-embodied-artificial-intelligence-platform/index.html) is published as the sixth creator interview. The canonical [transcript](interviews/universal-embodied-artificial-intelligence-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes the proposed digital-human architecture and documented structural audit from unresolved R0 acceptance, unimplemented runtime and unverified product feasibility. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The five existing interviews are retained.
+
+## UDCP creator interview — 2026-12-11
+
+The complete English edition of [UDCP — The Boundaries of Digital Replication](interviews/universal-digital-cloning-platform/index.html) is published as the seventh creator interview. The canonical [transcript](interviews/universal-digital-cloning-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes accepted recorded-state software and experimental structural verification from unresolved WP3 industry qualification and unvalidated scientific prediction. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The six existing interviews are retained.

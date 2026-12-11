@@ -1,0 +1,203 @@
+{
+  "ref": "TA-IP-124",
+  "title": "UDCP — The Boundaries of Digital Replication",
+  "published": "2026-12-11",
+  "summary": "What can a digital counterpart truly preserve, and where does the boundary between recorded information and physical reality lie?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of UDCP (Cressida), on the relationship between physical reality, recorded information and independently verifiable digital counterparts."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The person behind the research",
+      "questions": [
+        {
+          "question": "Harm, what prompted you to investigate the possibility of digital cloning?",
+          "answer": [
+            "I was interested in a deceptively simple question: what does it mean to make a copy of something? In software, we can reproduce a sequence of bytes exactly. But when the subject is a machine, a building or a living system, the information available to us is necessarily limited. I wanted to investigate how those different kinds of representation could be managed within one architecture without confusing a copy of the information with a copy of the thing itself."
+          ]
+        },
+        {
+          "question": "Why approach this question as an independent software architect?",
+          "answer": [
+            "I wanted to examine the assumptions shared by different disciplines rather than begin with a particular commercial modelling tool. An engineer and a researcher may work with very different representations, yet both need to know where a recorded state came from, what changed and what has been lost. The opportunity is to separate that common problem from the specialist science required in each field."
+          ]
+        },
+        {
+          "question": "Does the word cloning imply that you intend to reproduce physical reality?",
+          "answer": [
+            "No. The project concerns digital representations and their recorded properties. We cannot recover information that was never captured merely by duplicating a record. That limitation is not an inconvenience to conceal; it is a fundamental condition of the research. I want a platform that makes the boundary between the original and its representation explicit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "From recorded states to digital counterparts",
+      "questions": [
+        {
+          "question": "What exactly is the Universal Digital Cloning Platform?",
+          "answer": [
+            "UDCP is a proprietary software platform for creating, comparing and tracing digital representations of recorded entities. It already has a local reference application that preserves states, creates independently identified derivatives and records their ancestry. The longer-term ambition is to support appropriate domain-specific models and observations through a common foundation, without claiming that the platform can simulate everything."
+          ]
+        },
+        {
+          "question": "What is the difference between a digital copy, a clone and a digital twin?",
+          "answer": [
+            "An exact copy preserves a defined digital representation. A clone is a separately identified derivative whose relationship to its source can be examined. A digital twin, in the intended architecture, requires a meaningful relationship to an external entity and its observations. That relationship must be maintained and evaluated. An identical file is not automatically a functioning twin of a physical object."
+          ]
+        },
+        {
+          "question": "Could the same architecture represent both living and non-living entities?",
+          "answer": [
+            "At the level of recorded information, yes. A biological observation and an engineering model can both have an identity, a source, a version and documented limitations. But the scientific meaning of their properties differs profoundly. A record describing a cell does not establish how that cell will develop. Each domain needs its own qualified methods, measurements and interpretation."
+          ]
+        },
+        {
+          "question": "What does the word universal mean in the project name?",
+          "answer": [
+            "It refers to the intended common foundation for identity, recorded state, lineage, comparison and evidence. It does not imply a universal scientific model. A building and a biological specimen cannot be evaluated with the same predictive equations merely because their records share a structure. The architecture should preserve those differences rather than erase them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "The distinction between identity and information",
+      "questions": [
+        {
+          "question": "If two digital representations are exactly identical, are their originals also identical?",
+          "answer": [
+            "Not necessarily. Two components can have the same recorded dimensions and composition while differing in microscopic defects or manufacturing history. Their records may match because those differences were never measured. Digital equality is always relative to the representation being compared. It cannot certify physical equivalence beyond the information that the record contains."
+          ]
+        },
+        {
+          "question": "Could a digital representation of a human being preserve that person’s identity or consciousness?",
+          "answer": [
+            "A representation might preserve certain authorised observations, but that is not the same as preserving a human being or their subjective experience. Consciousness cannot be inferred from identical records. UDCP is not a means of reproducing people, creating organisms or transferring consciousness. The proposed biological research path is observational and non-human, subject to scientific, ethical and data-rights qualification."
+          ]
+        },
+        {
+          "question": "Why place such emphasis on the history of a digital object?",
+          "answer": [
+            "Because knowing its current state is often insufficient. We may need to understand which observations informed a design, which alternatives were examined and why a particular modification was made. A traceable derivative can help reconstruct that history. It is also important to distinguish recorded ancestry from independently authenticated provenance; an integrity check alone does not establish the truth of a source."
+          ]
+        },
+        {
+          "question": "Why not assign every clone a percentage of similarity to its original?",
+          "answer": [
+            "A single percentage would conceal the differences between what has been measured, what is comparable and what remains unknown. Identical recorded values can coexist with substantial uncertainty about physical behaviour. I would rather report precisely which properties match, which differ and which cannot be assessed. A similarity measure is only meaningful within a specified domain and method."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What has been built, and what remains unproven?",
+      "questions": [
+        {
+          "question": "When did UDCP begin, and what has been delivered so far?",
+          "answer": [
+            "The repository was created in November 2026. The accepted reference application supports six representation domains, recorded states, snapshots, variants, ancestry, comparison and local artifact storage. It includes a local browser interface and command-line access. A subsequent interchange contract improves the portability of recorded information. These are working software foundations, not six scientifically qualified simulation engines."
+          ]
+        },
+        {
+          "question": "What evidence supports the technical progress?",
+          "answer": [
+            "The documented R1 acceptance records 99 successful tests, followed by 51 interchange-contract tests and 37 pinned CPU acceptance gates for the later feasibility work. These exercises establish defined software behaviours, including preservation of recorded values and rejection of invalid input. They do not establish that a representation predicts the behaviour of its real-world counterpart."
+          ]
+        },
+        {
+          "question": "Why did you retain Python after investigating another implementation language?",
+          "answer": [
+            "The engineering question was whether a different language would provide a meaningful advantage. The study compared equivalent structural verification tasks, but it did not establish complete equivalence of the two semantic engines. Python therefore remains authoritative, with Rust retained as an experimental structural verifier. A faster isolated operation is not sufficient justification for replacing an accepted system."
+          ]
+        },
+        {
+          "question": "What is the next industrial research step?",
+          "answer": [
+            "A provisional investigation concerns the revision history and provenance of building-information models using IFC. The research candidate remains open and unaccepted. A published educational example is not evidence from a measured industrial asset, and no qualified industrial adapter has been delivered. Source suitability, mapping loss and genuine workflow needs must be established before committing to that direction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "From engineering records to research applications",
+      "questions": [
+        {
+          "question": "Who could ultimately benefit from this platform?",
+          "answer": [
+            "Engineering teams, systems integrators and researchers who need to preserve the relationship between original records and successive variants are potential users. For example, an investigation may depend on knowing which version of a design informed an experiment. The platform could help make such relationships inspectable. That benefit must be demonstrated against existing tools, not assumed from the breadth of the concept."
+          ]
+        },
+        {
+          "question": "How might the approach help in the built environment?",
+          "answer": [
+            "A building model may be revised repeatedly as decisions, measurements and requirements change. A structured comparison could help identify what has changed and trace each revision to its source. But the model is not the building itself. Important conditions may be missing, and reliable import and interpretation require domain-specific qualification. The proposed IFC research is intended to explore that boundary."
+          ]
+        },
+        {
+          "question": "Could UDCP be used for biological or materials research?",
+          "answer": [
+            "Potentially, where appropriate observations can be legally and scientifically qualified. A researcher could examine recorded variants and preserve their experimental context. Predicting how a biological system develops, or how a material behaves under stress, requires much more than record management. Such models would need separate calibration and independent evaluation. Those scientific capabilities have not been established."
+          ]
+        },
+        {
+          "question": "How would you protect the integrity and ownership of the information?",
+          "answer": [
+            "The design distinguishes proprietary software from the rights attached to external datasets, standards and artifacts. The existing application is intended for local operation. Any broader use would require appropriate authorization, security and data governance. A checksum can help detect a change relative to a trusted reference, but it is not proof of authorship, consent or the authenticity of a real-world observation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "Towards independently verifiable digital counterparts",
+      "questions": [
+        {
+          "question": "What is the ultimate objective of UDCP?",
+          "answer": [
+            "I want a coherent environment in which digital representations can be created, preserved, compared and extended with qualified domain capabilities. A researcher or engineer should be able to trace a variant back to its source and understand the limits of the information available. The broader ambition is reliable interoperability, not a single model that claims to reproduce all of reality."
+          ]
+        },
+        {
+          "question": "Could UDCP eventually predict how a real object changes over time?",
+          "answer": [
+            "That is a possible future research direction. A predictive counterpart would require suitable observations, a defined model, calibration and evaluation against independent data. Its uncertainty and applicability must be documented. Predictions should not acquire credibility simply because the model has an accurate-looking visual representation. No universal predictive fidelity has been demonstrated."
+          ]
+        },
+        {
+          "question": "What would constitute a convincing demonstration of the platform’s value?",
+          "answer": [
+            "A meaningful test would compare a defined workflow with established alternatives. We should measure whether users can reconstruct a revision history more reliably, identify meaningful differences and preserve information without unacceptable loss. For a predictive model, separate empirical measures would be necessary. If a simpler solution performs equally well at lower cost, that must influence the development decision."
+          ]
+        },
+        {
+          "question": "What remains before UDCP could become a standalone commercial product?",
+          "answer": [
+            "The first domain and its source formats must be qualified, and interoperability must be demonstrated on representative inputs. Security, rights, operational reliability and deployment require their own acceptance. The reference software is local-only, and neither commercial demand nor revenue has been established. A commercial product must follow evidence of actual usefulness, not precede it."
+          ]
+        },
+        {
+          "question": "If you had to express the purpose of UDCP in one final thought, what would it be?",
+          "answer": [
+            "A digital copy should tell us what has been preserved, not persuade us that nothing has been lost. I want UDCP to make the relationship between an entity, its recorded representation and every subsequent derivative understandable and verifiable. The value of a digital counterpart lies not in the illusion of perfect replication, but in the knowledge we can responsibly obtain from it."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Researcher",
+    "Creator of the Universal Digital Cloning Platform (UDCP)"
+  ],
+  "details": {
+    "Project": "Universal Digital Cloning Platform",
+    "Portfolio Reference": "TA-IP-124",
+    "Reference name": "Cressida",
+    "Intellectual Property": "Proprietary research and software asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository main and PRs #4–#6 consulted on 11 December 2026. Source basis: README, Master Blueprint, Domain and Science Strategy, Architecture, Roadmap, Commercial Deployment and ADR-0007. WP3 remains HOLD; validations were not independently rerun. No empirical scientific or production qualification is claimed."
+}
