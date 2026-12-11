@@ -45,7 +45,7 @@ def page(title, summary, route, base, content, article=False):
   <meta property="og:description" content="{escape(summary)}">
   <link rel="canonical" href="{base}{route}">
   <link rel="stylesheet" href="{prefix}assets/im4.css?v=im36">
-  <link rel="stylesheet" href="{prefix}assets/interviews.css?v=1">
+  <link rel="stylesheet" href="{prefix}assets/interviews.css?v={'1' if article else '2'}">
 </head>
 <body class="journal">
   <a class="skip" href="#main">Skip to content</a>
@@ -91,20 +91,37 @@ def render_index(stories, base):
           <blockquote>“{escape(excerpt['text'])}”</blockquote>
           <figcaption>Harm Booij on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
         </figure>'''
-        rows.append(f'''      <li class="story-row">
+        rows.append((project['title'], project['slug'], f'''      <li class="story-row">
         <div class="story-identity"><span class="journal-label">{escape(project['ref'])}</span><p>{escape(project['title'])}</p></div>
-        <div class="story-description"><h2><a href="{url}">{escape(story['title'])}</a></h2><p>{escape(story['summary'])}</p></div>
+        <div class="story-description"><h3><a data-interview-project href="{url}">{escape(story['title'])}</a></h3><p>{escape(story['summary'])}</p></div>
         <div class="story-actions"><a class="journal-button" href="{url}" aria-label="Read the interview about {escape(project['title'])}">Read interview</a>
           <a class="text-link" href="{url}#future-vision" aria-label="Future vision for {escape(project['title'])}">Future vision</a></div>
-      </li>''')
-    listing = '\n'.join(rows)
+      </li>'''))
+    groups = {}
+    for name, slug, row in sorted(rows, key=lambda item: (item[0].casefold(), item[1])):
+        initial = name.strip()[:1].upper()
+        letter = initial if 'A' <= initial <= 'Z' else 'Other'
+        groups.setdefault(letter, []).append(row)
+    letters = sorted(groups, key=lambda letter: (letter == 'Other', letter))
+    navigation = ''.join(f'<a href="#interviews-{letter.lower()}" data-interview-letter-link="{letter}">{letter}</a>' for letter in letters)
+    grouped_sections = []
+    for letter in letters:
+        group_id = 'interviews-' + letter.lower()
+        label = 'Projects beginning with ' + letter if letter != 'Other' else 'Other projects'
+        group_rows = '\n'.join(groups[letter])
+        grouped_sections.append(f'''    <section class="interview-letter-group" id="{group_id}" data-interview-letter="{letter}" aria-labelledby="{group_id}-heading">
+      <h2 class="interview-letter-heading" id="{group_id}-heading">{letter}</h2>
+      <ul class="story-list" aria-label="{label}">
+{group_rows}
+      </ul>
+    </section>''')
+    listing = '\n'.join(grouped_sections)
     content = f'''    <header class="journal-masthead">
       <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p></div>
       {feature}
     </header>
-    <ul class="story-list" aria-label="Project interviews">
-{listing}
-    </ul>'''
+    <nav class="interview-alphabet" aria-label="Jump to project initial"><span>Browse A–Z</span>{navigation}</nav>
+{listing}'''
     return page('Interviews with Harm Booij', summary, 'interviews/', base, content)
 
 

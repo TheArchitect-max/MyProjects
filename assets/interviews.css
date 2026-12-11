@@ -41,13 +41,20 @@
 .journal-excerpt a, .text-link, .project-return, .journal-breadcrumb a { text-decoration: underline; text-underline-offset: .23em; text-decoration-color: #9d825c; }
 .story-list, .chapter-menu ul { padding: 0; margin: 0; list-style: none; }
 .story-list { border-block: 1px solid var(--rule); margin-bottom: clamp(3rem, 6vw, 5rem); }
+.interview-alphabet { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-bottom: clamp(2rem, 4vw, 3rem); padding-block: .85rem; border-block: 1px solid var(--rule); }
+.interview-alphabet span { margin-right: .8rem; color: var(--quiet); font-size: .9rem; }
+.interview-alphabet a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: .5rem; border: 1px solid var(--rule); color: var(--accent); font-weight: 600; }
+.interview-alphabet a:hover { background: #2b2219; }
+.interview-letter-group { scroll-margin-top: 1.3rem; }
+.interview-letter-group .interview-letter-heading { margin: 0 0 .65rem; color: var(--accent); font: 600 clamp(1.7rem, 3vw, 2.3rem)/1.2 var(--serif); }
+.interview-letter-group .story-list { margin-bottom: clamp(2rem, 4vw, 3rem); }
 .story-row {
   display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 2.1fr) auto;
   align-items: center; gap: 1rem clamp(1.5rem, 4vw, 4.5rem); padding-block: clamp(1.8rem, 3.4vw, 3.2rem);
 }
 .story-row + .story-row { border-top: 1px solid var(--rule); }
 .story-identity p { margin: .3rem 0 0; color: var(--quiet); line-height: 1.45; }
-.story-description h2 { margin: 0 0 .55rem; font-size: clamp(1.65rem, 3.1vw, 2.65rem); line-height: 1.12; }
+.story-description h2, .story-description h3 { margin: 0 0 .55rem; font-size: clamp(1.65rem, 3.1vw, 2.65rem); line-height: 1.12; }
 .story-description p { margin: 0; max-width: 56ch; line-height: 1.6; }
 .story-actions { display: flex; flex-direction: column; align-items: center; gap: .65rem; }
 .journal-button {

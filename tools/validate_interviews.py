@@ -17,6 +17,10 @@ class Page(HTMLParser):
         self.text = []
         self.canonical = None
         self.profile_interview = None
+        self.interview_groups = []
+        self.interview_group = None
+        self.interview_order = []
+        self.alphabet_links = []
         self.in_body = False
         self.feed(path.read_text(encoding='utf-8'))
 
@@ -26,14 +30,23 @@ class Page(HTMLParser):
             self.in_body = True
         if 'id' in attrs:
             self.ids.append(attrs['id'])
+        if tag == 'section' and 'data-interview-letter' in attrs:
+            self.interview_group = attrs['data-interview-letter']
+            self.interview_groups.append((self.interview_group, attrs.get('id')))
         if tag == 'a':
             self.anchors.append(attrs)
+            if 'data-interview-project' in attrs:
+                self.interview_order.append((self.interview_group, attrs.get('href')))
+            if 'data-interview-letter-link' in attrs:
+                self.alphabet_links.append((attrs['data-interview-letter-link'], attrs.get('href')))
         if tag == 'link' and attrs.get('rel') == 'canonical':
             self.canonical = attrs['href']
         if attrs.get('id') == 'app':
             self.profile_interview = attrs.get('data-project-interview')
 
     def handle_endtag(self, tag):
+        if tag == 'section':
+            self.interview_group = None
         if tag == 'body':
             self.in_body = False
 
@@ -50,6 +63,19 @@ def validate():
     sitemap = [loc.text for loc in ElementTree.parse(ROOT / 'sitemap.xml').iterfind('.//{*}loc')]
     index = Page(ROOT / 'interviews/index.html')
     assert index.canonical == SITE + 'interviews/' and sitemap.count(index.canonical) == 1
+    # The catalogue title, not the article title or publication date, controls A–Z order.
+    expected_groups = {}
+    for project in sorted((p for p in projects if p['slug'] in sources),
+                          key=lambda p: (p['title'].casefold(), p['slug'])):
+        initial = project['title'].strip()[:1].upper()
+        letter = initial if 'A' <= initial <= 'Z' else 'Other'
+        expected_groups.setdefault(letter, []).append('/MyProjects/interviews/' + project['slug'] + '/')
+    letters = sorted(expected_groups, key=lambda letter: (letter == 'Other', letter))
+    assert index.interview_groups == [(letter, 'interviews-' + letter.lower()) for letter in letters]
+    assert index.alphabet_links == [(letter, '#interviews-' + letter.lower()) for letter in letters]
+    assert index.interview_order == [(letter, url) for letter in letters for url in expected_groups[letter]]
+    assert len(index.ids) == len(set(index.ids))
+    assert all(href[1:] in index.ids for _, href in index.alphabet_links)
     total_questions = 0
     total_chapters = 0
     for project in projects:
