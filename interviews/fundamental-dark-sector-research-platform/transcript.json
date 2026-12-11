@@ -1,0 +1,202 @@
+{
+  "ref": "TA-IP-123",
+  "title": "FDSRP — The Invisible Universe",
+  "published": "2026-12-11",
+  "summary": "What can the gravitational behaviour and expansion of the universe tell us about the physical nature of dark matter and dark energy?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of FDSRP, on dark matter, dark energy, black holes and the search for physical explanations that withstand independent observation."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The questions behind the research",
+      "questions": [
+        {
+          "question": "Harm, what prompted you to undertake research into the dark sector of the universe?",
+          "answer": [
+            "The striking thing about cosmology is the difference between our ability to describe the universe and our ability to explain what constitutes it. The motions of galaxies, the bending of light and the expansion of space can be measured. Yet the physical identity of much of what our models require remains unresolved. I wanted to develop a research instrument that treats that difference as a question to investigate rather than a gap to fill with speculation."
+          ]
+        },
+        {
+          "question": "You approach this as an independent software architect. What can that perspective contribute?",
+          "answer": [
+            "My contribution is the construction of a disciplined computational environment. I do not claim that independence confers scientific authority. It does, however, allow me to organise the work around questions that can be pursued over time, including questions that may ultimately produce a negative result. The value of the work must reside in the quality of its methods and evidence, not in the identity of the person undertaking it."
+          ]
+        },
+        {
+          "question": "Are you developing your own theory of dark matter and dark energy?",
+          "answer": [
+            "Not a predetermined theory. FDSRP is designed to investigate several physically distinct explanations. A new particle, a modification of gravity and an evolving cosmological field represent different possibilities with different consequences. The research must remain capable of rejecting my preferred explanation, should the observations require it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "The nature of the invisible universe",
+      "questions": [
+        {
+          "question": "What exactly is the dark sector?",
+          "answer": [
+            "It is a collective term for phenomena described in cosmology through dark matter and dark energy. Dark matter is inferred from gravitational effects that ordinary visible matter alone does not adequately explain under the standard model. Dark energy describes the component associated with accelerated cosmic expansion. These terms identify scientific problems and model components; they do not, by themselves, identify the underlying physical mechanisms."
+          ]
+        },
+        {
+          "question": "Could black holes account for dark matter?",
+          "answer": [
+            "Primordial black holes are one candidate worth examining. They would have formed in the early universe rather than through ordinary stellar collapse. Their possible contribution is constrained by observations, including gravitational lensing, accretion and other astrophysical effects. Black holes are not automatically the explanation for dark matter simply because both are difficult to observe directly. Any viable population must satisfy quantitative constraints across independent datasets."
+          ]
+        },
+        {
+          "question": "Could dark matter and dark energy originate from the same underlying phenomenon?",
+          "answer": [
+            "That is a legitimate research question, but unity cannot be the starting assumption. The two components have markedly different roles in cosmological models. Dark matter contributes to gravitational structure formation, whereas dark energy is associated with expansion dynamics. A common-origin hypothesis would need to explain both behaviours, preserve successful existing predictions and produce a distinguishable new prediction."
+          ]
+        },
+        {
+          "question": "Are you also questioning gravity itself?",
+          "answer": [
+            "Yes, in the sense that the platform is intended to compare general relativity with mathematically specified alternatives where appropriate. A model that explains galaxy rotation alone is insufficient if it cannot also account for lensing, cosmic background measurements or structure formation. Established physics is the reference against which an alternative must demonstrate its value, not an obstacle to be removed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "From unexplained observations to scientific evidence",
+      "questions": [
+        {
+          "question": "Why create a separate research platform when cosmologists already possess sophisticated software?",
+          "answer": [
+            "The aim is not to replace the instruments and computational methods developed by cosmologists. It is to construct a coherent environment for comparing hypotheses, tracing the origins of measurements and reproducing reference calculations. Each result must be connected to the assumptions, observations and uncertainty that produced it. That makes disagreements inspectable rather than simply numerical."
+          ]
+        },
+        {
+          "question": "How would the platform distinguish a genuine anomaly from an error in the analysis?",
+          "answer": [
+            "An unexpected result must first be tested against conventional explanations: calibration, selection effects, statistical fluctuations, correlations between measurements, model assumptions and computational errors. A discrepancy that disappears under a justified correction is informative, but it is not evidence of new physics. A persistent discrepancy becomes scientifically interesting only when its uncertainty and alternatives have been assessed."
+          ]
+        },
+        {
+          "question": "Can the same observations be used to construct and then prove a hypothesis?",
+          "answer": [
+            "They can motivate a hypothesis, but they cannot provide independent confirmation of a prediction derived from them. The research programme therefore requires a distinction between exploratory analysis and subsequent testing. A model should make a quantitative prediction under specified conditions before previously unused observations are examined. Otherwise, we risk mistaking flexibility for explanatory power."
+          ]
+        },
+        {
+          "question": "What if the standard cosmological model remains the best explanation?",
+          "answer": [
+            "Then that is the result to report. A research platform has scientific value when it can clarify where alternatives fail, not merely when it generates a dramatic conclusion. The ambition to discover something new must never become an obligation to find something new. The established model should remain the benchmark for as long as it provides the strongest account of the relevant evidence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What has been built, and what remains unresolved?",
+      "questions": [
+        {
+          "question": "How far has FDSRP progressed beyond its initial research design?",
+          "answer": [
+            "The project has moved beyond conceptual documentation. Its research programme is organised into sixteen departments, and its implemented reference engine computes cosmological expansion, distances and restricted linear growth. It also incorporates a genuine published baryon acoustic oscillation measurement product from DESI Data Release 2, comprising thirteen observations and their published covariance matrix. This is a defined observational benchmark, not a reconstruction of the entire survey."
+          ]
+        },
+        {
+          "question": "What has been demonstrated using those measurements?",
+          "answer": [
+            "The documented validation reproduced the Gaussian likelihood through direct comparisons with the official Cobaya likelihood class. Nine comparisons passed. A separate full Cobaya and CAMB model execution passed three specified BAO likelihood comparisons, with a maximum absolute log-likelihood difference of approximately 3.4 × 10⁻¹³. This supports computational agreement within that limited benchmark; it does not determine the nature of the dark sector."
+          ]
+        },
+        {
+          "question": "Has the project reproduced the published cosmological parameter estimates?",
+          "answer": [
+            "It has reanalysed four released DESI BAO-only posterior chains containing 74,162 weighted records. Five predefined marginal and correlation checks passed. Further comparisons reproduced selected printed summary statistics and rounded 95 per cent interval bounds. Those are meaningful checks of released material at its available precision. They are not an independent sampling of the full published posterior, nor do they establish equality with unpublished unrounded values."
+          ]
+        },
+        {
+          "question": "What remains unresolved at this stage?",
+          "answer": [
+            "Independent new posterior sampling, broader observational systematics and qualified external scientific review remain outstanding in the documentation. The later source-parameterised runtime work also records genuine execution failures and subsequent corrections. The repository has progressed through a substantial engineering programme, but the available documentation does not establish a completed dark-sector scientific qualification. Research into multiple independent cosmological probes remains a subsequent stage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "An independent instrument for cosmological research",
+      "questions": [
+        {
+          "question": "Where do the observations used in FDSRP originate?",
+          "answer": [
+            "The programme is designed around identifiable scientific data products rather than invented observations. Its source catalogue covers relevant research families, including galaxy surveys, gravitational lensing, the cosmic microwave background, supernovae and gravitational-wave observations. The demonstrated benchmark is narrower: released DESI BAO measurements and related published analysis products. A source listed in a catalogue is not necessarily a dataset already integrated into the platform."
+          ]
+        },
+        {
+          "question": "Could an independent researcher contribute without access to an observatory?",
+          "answer": [
+            "For computational reproduction of suitable released observations, yes. It is possible to examine published measurement products and compare models using modest computing resources for appropriately bounded tasks. That does not remove the need for astronomical instruments, calibration, specialist expertise or greater computing capacity for more demanding analyses. The platform is meant to complement the observational research ecosystem, not substitute for it."
+          ]
+        },
+        {
+          "question": "How do you handle the relationship between private intellectual property and public scientific data?",
+          "answer": [
+            "They are separate matters. The platform is privately developed intellectual property, while the underlying scientific measurements belong to their respective sources and remain subject to their own terms. Public accessibility is not unrestricted permission to redistribute material. Each product must be identified, attributed and assessed for its intended use. The research software should preserve those distinctions rather than absorb third-party work into its own ownership claims."
+          ]
+        },
+        {
+          "question": "Is FDSRP already available to researchers as an operational service?",
+          "answer": [
+            "No. The documented system is a private research-software project, not a deployed public service. The immediate priority is to establish the reliability of the scientific and computational foundations before expanding its practical availability. Any future access model would have to respect data rights, computational capacity and the limitations of what the platform has actually demonstrated."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "Towards a defensible physical explanation",
+      "questions": [
+        {
+          "question": "What is the ultimate scientific objective of FDSRP?",
+          "answer": [
+            "To investigate which physical assumptions are necessary to explain the independent phenomena attributed to dark matter and dark energy, and whether a defensible alternative can produce a new, discriminating prediction. The ultimate ambition is a physical explanation supported by reproducible evidence, rather than a model that merely accommodates the observations already known."
+          ]
+        },
+        {
+          "question": "What would a genuine breakthrough look like?",
+          "answer": [
+            "It would begin with a mathematically coherent explanation that reproduces established constraints and predicts an observable difference from competing models. That difference would then have to survive an independent test with quantified uncertainty, appropriate controls and subsequent replication. A better fit to one dataset would not, by itself, satisfy that standard."
+          ]
+        },
+        {
+          "question": "Could the research ultimately establish that the dark sector is more complex than we currently imagine?",
+          "answer": [
+            "Possibly. The evidence might favour a single mechanism, several interacting mechanisms or no compelling departure from the existing framework. The architecture must support those possibilities without deciding the outcome in advance. Even a strong constraint on a proposed mechanism can be valuable, because it reduces the space in which future explanations must be sought."
+          ]
+        },
+        {
+          "question": "How do you view the prospect of recognition for such a discovery?",
+          "answer": [
+            "Recognition is not a scientific acceptance criterion. A result would need to withstand critical examination irrespective of its author or its implications. If the work contributes an important finding, others must be able to evaluate it. The priority is to establish whether the claim is true within its stated domain, not to anticipate the honours it might attract."
+          ]
+        },
+        {
+          "question": "What question would you like the next generation of researchers to carry forward?",
+          "answer": [
+            "I would ask them to distinguish the phenomena that nature actually presents from the explanations we have inherited. Preserve what has been demonstrated, question what has merely been assumed and demand evidence for any proposed replacement. The invisible universe is not a licence for speculation. It is an invitation to improve the precision of our questions."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Researcher",
+    "Creator of the Fundamental Dark Sector Research Platform (FDSRP)"
+  ],
+  "details": {
+    "Project": "Fundamental Dark Sector Research Platform",
+    "Portfolio Reference": "TA-IP-123",
+    "Intellectual Property": "Proprietary, standalone research software asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Editorial source basis: FDSRP repository (main, consulted 11 December 2026); README, scientific programme, release ledger, acceptance specification and DESI validation dossiers. Historical validation evidence is reported as documented, not independently rerun. No unpublished implementation details are disclosed."
+}
