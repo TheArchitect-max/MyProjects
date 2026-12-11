@@ -116,3 +116,7 @@ The interview index groups published articles by the initial of the canonical pr
 ## MIPP interview withdrawal — 2026-12-11
 
 The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index and project cross-links were removed; the MIPP product display and dossier remain. The seven remaining interviews retain their alphabetical grouping.
+
+## Project disciplines — 2026-12-11
+
+[Browse the complete thematic directory](https://thearchitect-max.github.io/MyProjects/project-disciplines.html). All 146 currently registered projects have exactly one primary discipline, across 14 disciplines, with alphabetical ordering within each. The four research disciplines follow the requested editorial taxonomy; the remaining domains extend it to the full inventory. The assignment source is `assets/project-disciplines.json`; [the complete repository index](PROJECT_DISCIPLINES.md) mirrors the static page. `python tools/build_project_disciplines.py --check` checks source coverage, destination integrity and reproducible output. Future registered projects require an explicit classification. Existing commercial categories, prices, rights, maturity, the 141-asset offer, additional-asset separation and published interview collection are unchanged.

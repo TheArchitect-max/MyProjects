@@ -7,6 +7,7 @@ from collections import Counter
 import json,re,csv,sys,subprocess
 from decimal import Decimal
 from pypdf import PdfReader
+from build_project_disciplines import build_project_disciplines
 R=Path(__file__).resolve().parents[1]
 D=Path(sys.argv[1])
 def read(p):return json.loads((R/p).read_text())
@@ -69,7 +70,9 @@ for route,terms in routes.items():
  for term in terms:
   if norm(term).casefold() not in text.casefold():errors.append((route,term))
  results.append({'route':route,'checks':len(terms),'status':'PASS'})
+build_project_disciplines(R, check=True)
 static={
+'project-disciplines.html':['Project disciplines.','Registered projects','Disciplines','Existing acquisition dossiers','Additional registered assets'],
 'philosophy.html':['Self-Determination','Intellectual Independence','Architecture of Becoming','Creation Beyond Circumstance','Freedom from External Definition','Purpose Beyond Recognition','The Unfinished Architecture','Philosophy is not proof of performance.','Your past does not have to determine the architecture of your future.'],
 'brand-independence.html':['One technology. Distinct identity layers.','Historical asset identity','no domain availability','No automatic rename capability','Rebranding is not included'],
 'strategy.html':['Existing technology. Confidential know-how.','Technology and application','Evidence and maturity','Intellectual property and rights','Commercial opportunity','not an offer of securities','encrypted acquisition archive'],
