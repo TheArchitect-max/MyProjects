@@ -2,6 +2,10 @@
 
 [Open the acquisition portfolio](https://thearchitect-max.github.io/MyProjects/). The navigation sections provide access to professional services, the collection, individual project displays, portfolio thesis, qualifications, financial method, sources and acquisition process.
 
+## The Architect's Journal
+
+[The Architect's Journal](https://thearchitect-max.github.io/MyProjects/journal/) is the independent English-language editorial section. See the [public editorial foundation](journal/README.md), [style standard](journal/editorial/STYLE.md), [phased roadmap](journal/editorial/ROADMAP.md) and [issue contract](journal/editorial/ISSUE-CONTRACT.md). The inaugural issue, [The Architecture of Unasked Questions](https://thearchitect-max.github.io/MyProjects/journal/articles/2026/12/11/the-architecture-of-unasked-questions/), is approved for release; future qualifying issues are released under the owner's [standing editorial mandate](journal/editorial/MANDATE.json), subject to documented quality and confidentiality checks. Private drafts and research notes stay outside this public repository.
+
 ## Development and investment strategy
 
 [Capital-Efficient IP Development & Selective Commercialization Strategy](https://thearchitect-max.github.io/MyProjects/strategy.html) presents the independent development, evidence-led selection and project-specific capital model. Development portfolio inclusion is not investment readiness; no securities offering, market valuation or returns are asserted. The static page is maintained independently of generated catalogue shells.
