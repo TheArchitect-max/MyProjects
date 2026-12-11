@@ -13,3 +13,7 @@ TA-J-0001 R1, The Architecture of Unasked Questions. Owner full-text approval ex
 - No application runtime in article; updated documentation; journal index fragment links resolve.
 
 RSS timestamp represents release preparation, not independently measured live deployment. This record is the thirteenth changed file. Checks are connector readback and string/JSON assertions, not a full HTML/XML parser, browser, accessibility or independent editorial review. Exact draft comparison was manual; no cryptographic draft fingerprint existed at approval time. No deployment claim until public endpoint is checked. J2–J4 remain planned; no daily automation configured.
+
+## Merge and deployment verification
+
+PR #70 merged at 15fd6cc6bd10cf2f17f92305ae452e4e3cb72f12. Main matched the accepted branch: zero changed files, zero commits behind. Public landing page and article endpoint were attempted through the web retrieval tool; both returned an inaccessible-tool error. This does not establish that the site is down. Repository release PASS; live deployment and browser/accessibility verification remain unconfirmed. No subsequent issue has been approved or scheduled.
