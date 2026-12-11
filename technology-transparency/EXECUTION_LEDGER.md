@@ -5,15 +5,15 @@ Baseline: 11 December 2026. Authenticated repository enumeration: 149 total, 147
 | Phase | State | Next evidence |
 |---|---|---|
 | P0 | PASS — MERGED / MAIN VERIFIED | Integrated CI 48737894688; PR #68 merged and public intake read back |
-| P1 | IN_PROGRESS | B01 identity and anchor checks 15/15 PASS; private evidence staging and inventory drift reconciliation remain open |
-| P2 | NOT_STARTED | Inspect pilot source manifests, notices and execution boundaries |
+| P1 | IN_PROGRESS | B01 identity and source anchors accepted, merged and private main verified (15/15); remaining inventory and drift reconciliation open |
+| P2 | IN_PROGRESS | B01 pinned tree and recognized manifest checkpoint accepted; imports, vendored code, artifacts, CI, notices and service discovery open |
 | P3 | NOT_STARTED | Resolve pilot release SBOMs where supported |
 | P4 | NOT_STARTED | Version-specific upstream rights evidence |
 | P5 | NOT_STARTED | Runtime and offline qualification |
 | P6 | NOT_STARTED | Approved public summaries and website candidate |
 | P7 | NOT_STARTED | Change control and periodic requalification |
 
-B01 P1 technical checks PASS (15/15); formal acceptance awaits private evidence storage designation. B02–B11 remain NOT_STARTED. Restricted slots are HOLD_PUBLICATION, not findings of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
+B01 P1 accepted (15/15); B01 P2 tree and manifest checkpoint accepted, broader dependency discovery remains open. B02–B11 remain NOT_STARTED. Restricted slots are HOLD_PUBLICATION, not findings of absent dependencies. Preliminary prior examples are not accepted audit records. No complete source audit, SBOM, runtime verification, legal clearance, or website implementation is asserted. No project source repository has been modified by P0.
 
 ## P0 regression correction — 11 December 2026
 
@@ -40,3 +40,11 @@ P1/B01: authenticated enumeration, stable repository-to-asset mapping, identity 
 Inventory drift: the 11 December follow-up authenticated enumeration returned 151 repositories: 149 private, two public, zero archived. The original 149-entry snapshot is preserved unchanged. The two additional private entries require intake reconciliation and approval; no new public identities or asset IDs have been assigned by this programme. The public intake currently contains 146 previously published private asset identities and two public publication repositories; the arithmetic difference of three private slots is provisional pending full identity-to-source reconciliation. P1 must account for the original baseline plus all subsequent inventory changes before its global exit gate.
 
 Next: confirm permanent private evidence handling, then B01 P2 dependency discovery; retain source anchors and reconcile new inventory separately. No public page, prices, offers, interviews or Journal content changed.
+
+## P1/B01 acceptance and P2/B01 discovery checkpoint — 11 December 2026
+
+The owner's instruction to continue following the previously disclosed evidence-location HOLD is treated as authorization to retain this batch in the existing access-controlled private acquisition repository, not a standing authorization for permanent storage of all future evidence. Private source-baseline PR was merged and both evidence files read back on private main: 15 distinct asset identities and source commit/tree/blob anchors. No CI workflow directory is present in that private repository; the evidence gate is documentary integrity and exact readback, not a product test or CI PASS. The earlier HOLD is superseded for B01 only.
+
+P2/B01: all 15 pinned source trees retrieved complete and untruncated (2,441 tracked blobs). Filename-based classification identified 89 candidate evidence files, including 32 recognized manifest, build or checksum declarations. All 32 files were read at pinned commits and their blob hashes matched the tree records. Thirteen repositories had recognized files; two had none under this limited filename classifier, which does not establish zero dependencies. Manual documentary transcription retained 32 file-level records (191 component/group observations including duplicates, toolchain constraints, internal references and checksum entries; not a unique component count). All license states remain UNKNOWN and actual execution NOT_RUN. Private checkpoint merged and main verified by exact coverage/readback of three evidence JSON files. No product source changed, packages installed, external model acquired, resolved SBOM created, or license clearance inferred.
+
+Next B01: extend discovery beyond filenames; inspect imports, CI, vendored and binary files, notices, dataset/model receipts and network/service paths, with evidence gaps recorded. P2 remains IN_PROGRESS. Other batches and the inventory drift remain open. No confidential source anchors or detailed dependencies are published here; no website pages, project identities, prices or existing commercial records changed.
