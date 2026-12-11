@@ -105,14 +105,14 @@ The complete English edition of [UCIA — The Architecture of Intelligence](inte
 
 The complete English edition of [UDCP — The Boundaries of Digital Replication](interviews/universal-digital-cloning-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/universal-digital-cloning-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes accepted recorded-state software and experimental structural verification from unresolved WP3 industry qualification and unvalidated scientific prediction. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The other published interviews are retained.
 
-## MIPP creator interview — 2026-12-11
-
-The complete English edition of [MIPP — The Integrity of Authorship](interviews/manuscript-integrity-publishing-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/manuscript-integrity-publishing-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes the executable v0.1.0 repository foundation from documented unsynchronised offline development through v0.7.0 and explains the limits of automated literary judgement and publication assurance. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The other published interviews are retained.
-
 ## FDSRP creator interview — 2026-12-11
 
-The complete English edition of [FDSRP — The Invisible Universe](interviews/fundamental-dark-sector-research-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/fundamental-dark-sector-research-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes authentic DESI BAO benchmark comparisons and released-chain reanalysis from independent sampling, external scientific qualification and unproven dark-sector explanations. The seven other published interviews are retained; UEAIP remains withdrawn. No source-project changes, private implementation, new audio assets or commercial-term changes are included.
+The complete English edition of [FDSRP — The Invisible Universe](interviews/fundamental-dark-sector-research-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/fundamental-dark-sector-research-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes authentic DESI BAO benchmark comparisons and released-chain reanalysis from independent sampling, external scientific qualification and unproven dark-sector explanations. The other published interviews are retained; UEAIP remains withdrawn. No source-project changes, private implementation, new audio assets or commercial-term changes are included.
 
 ## Interview directory A–Z — 2026-12-11
 
 The interview index groups published articles by the initial of the canonical project name and sorts each group case-insensitively by that name (slug as deterministic tie-breaker). Navigation links are generated only for occupied groups; non-A–Z initials appear under Other. The existing journal layout, featured quotation, interview URLs, transcripts and article bodies remain unchanged. The generator and validator enforce the same ordering for future publications.
+
+## MIPP interview withdrawal — 2026-12-11
+
+The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index and project cross-links were removed; the MIPP product display and dossier remain. The seven remaining interviews retain their alphabetical grouping.
