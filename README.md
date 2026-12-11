@@ -140,3 +140,7 @@ The published directory and individual articles now use the approved register ti
 ## Six-interview editorial revision — 2026-12-11
 
 The six published interviews have been revised under Editorial Standard v1.0: eight editorial functions per article, a dedicated critical challenge, project-specific questions, documented evidence updates, visible written-interview disclosures and dated reading estimates. The [revision record](INTERVIEW_EDITORIAL_REVISION_20261211.md) preserves the scope, prior/revised question counts, evidence boundaries and approval limitation. Existing article routes, original publication dates, approved titles, A–Z grouping and withdrawn states remain unchanged. FusionLunar remains an extended edition. No new audio or commercial changes are included.
+
+## Technology and third-party transparency programme
+
+The [phased Technology & Third-Party Transparency Programme](technology-transparency/README.md) defines the inventory, evidence gates, licensing and operational dependency assessment, and controlled publication policy. P0 establishes scope only; repository-specific dependency auditing and website publication are subsequent gated phases.

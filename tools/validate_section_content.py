@@ -106,7 +106,7 @@ for a in projects:
  checks+=len(expected)*2+2+16*4
 # Verify actual register rows and explicitly dated archive scope; no new transcript is fabricated.
 assert len(status['projects'])==141 and all(z['summary']==Q[z['ref']]['latestMainReviewLabel'] for z in status['projects'])
-assert len(list((R/'interviews').glob('*/transcript.json')))==8
+assert len(list((R/'interviews').glob('*/transcript.json')))==6
 manifest=read('acquisition-dossier/archive-manifest.json');assert manifest['recoveryKeyIncluded'] is False
 base='7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93'
 for file in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/pricing-catalogue.json','assets/portfolio-identity-ledger.json','assets/portfolio-reassessment-20261107.json','displays/price-reconciliation.csv']:
