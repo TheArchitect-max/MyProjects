@@ -18,3 +18,7 @@ B01–B11 all NOT_STARTED; the restricted slot is HOLD_PUBLICATION, not a findin
 ## P0 regression correction — 11 December 2026
 
 CI run 48710863168 failed in the showroom and Chromium tests on stale navigation expectations (26 vs 27). The unchanged base already contains a distinct Project disciplines route. Both tests now require 27 links and exactly one Project disciplines link; no production navigation, asset data, pricing or publication content changed. Initial arithmetic, display mathematics, package offer and 24 publication checks passed. Corrected candidate requires fresh full CI; P0 is not accepted until merge and main verification.
+
+## P0 second regression correction — 11 December 2026
+
+CI run 48712875661: navigation assertions and buyer showroom passed; all 68 Chromium visits and 24 publication checks reported success, but the job failed during teardown with a pending routed asset request. The public file validation also failed against an outdated exact JSON allowlist. Corrected the allowlist to admit only the two already published editorial/discipline JSON filenames, retained all existing disclosure checks, and drain context route handlers before success and browser shutdown. A further stale section assertion expected eight interviews although six published directories and the public index specify six; aligned the exact assertion with the six published interviews. No public page, asset identity, price, confidential file or workflow changed. Full CI is mandatory; no P0 acceptance or P1 execution is asserted yet.
