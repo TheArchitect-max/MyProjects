@@ -77,7 +77,7 @@ static={
 'portfolio-register.html':['146 distinct identified assets','No provisional IDs remain','TA-IP-128 is retired'],
 'portfolio-evaluation.html':['60 labelled developed software','58 labelled prototypes','23 labelled research software','NOT RUN / NOT VERIFIED'],
 'portfolio-pricing-review.html':[formatted(ask),formatted(recreation),formatted(package),'30% of the adopted incremental recreation cost','45 full scoped budgets','59 partial scoped budgets','37 retained estimates','not their current operating status','140,859','1,690,308'],
-'interviews/index.html':['7 published interviews','additional interviews are not yet published'],
+'interviews/index.html':['8 published interviews','additional interviews are not yet published'],
 'displays/index.html':['141 individual project presentations','141 INDEPENDENT ASSETS'],
 'new-assets.html':['TA-IP-143','TA-IP-144','TA-IP-145','TA-IP-146','TA-IP-147']
 }
@@ -111,4 +111,4 @@ for file in ['assets/buyer-catalogue.json','assets/buyer-dossiers.json','assets/
 if errors:
  print(json.dumps({'status':'FAIL','errorCount':len(errors),'errors':errors[:100]},ensure_ascii=False))
  raise SystemExit(1)
-print(json.dumps({'status':'PASS','sections':results,'sectionRoutes':len(results),'canonicalAssets':141,'productProfiles':141,'productDisplays':141,'briefs':141,'factsheets':141,'contentComparisons':checks,'pricesUnchanged':True,'interviewsPublished':7,'interviewsNotPublished':134},ensure_ascii=False))
+print(json.dumps({'status':'PASS','sections':results,'sectionRoutes':len(results),'canonicalAssets':141,'productProfiles':141,'productDisplays':141,'briefs':141,'factsheets':141,'contentComparisons':checks,'pricesUnchanged':True,'interviewsPublished':8,'interviewsNotPublished':133},ensure_ascii=False))

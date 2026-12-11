@@ -108,3 +108,7 @@ The complete English edition of [UDCP — The Boundaries of Digital Replication]
 ## MIPP creator interview — 2026-12-11
 
 The complete English edition of [MIPP — The Integrity of Authorship](interviews/manuscript-integrity-publishing-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/manuscript-integrity-publishing-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes the executable v0.1.0 repository foundation from documented unsynchronised offline development through v0.7.0 and explains the limits of automated literary judgement and publication assurance. No source-project changes, private implementation, new audio assets or commercial-term changes are included. The other published interviews are retained.
+
+## FDSRP creator interview — 2026-12-11
+
+The complete English edition of [FDSRP — The Invisible Universe](interviews/fundamental-dark-sector-research-platform/index.html) is published as a creator interview. The canonical [transcript](interviews/fundamental-dark-sector-research-platform/transcript.json) contains six chapters and all 24 question-and-answer pairs. It distinguishes authentic DESI BAO benchmark comparisons and released-chain reanalysis from independent sampling, external scientific qualification and unproven dark-sector explanations. The seven other published interviews are retained; UEAIP remains withdrawn. No source-project changes, private implementation, new audio assets or commercial-term changes are included.
