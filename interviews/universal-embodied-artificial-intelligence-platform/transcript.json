@@ -1,0 +1,203 @@
+{
+  "ref": "TA-IP-141",
+  "title": "UEAIP — Giving Artificial Intelligence a Digital Presence",
+  "published": "2026-12-11",
+  "summary": "Can a digital face and voice make artificial intelligence more accessible without concealing its limitations or compromising user control?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of UEAIP (Galatea), on digital identity, human–AI interaction and the ambition of independent, user-controlled artificial intelligence."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The person behind the vision",
+      "questions": [
+        {
+          "question": "Harm, what prompted you to consider giving artificial intelligence a face and a voice?",
+          "answer": [
+            "Most of my interaction with artificial intelligence takes place through written language. That raises an interesting question: what changes when the interface acquires a recognisable presence, a voice and the ability to respond through expression? I want to investigate whether these elements can improve the way people interact with software, rather than merely make a machine look more human. UEAIP begins with that distinction."
+          ]
+        },
+        {
+          "question": "Why approach this as an independent software architect rather than simply use an existing digital-human service?",
+          "answer": [
+            "I want to understand and control the instrument itself. Using a finished service can be entirely appropriate for some purposes, but it does not answer my questions about ownership, local operation, privacy or the freedom to change the underlying design. The project is an attempt to develop those capabilities on our own terms, without making a mandatory external service the foundation of the product."
+          ]
+        },
+        {
+          "question": "Are you trying to create an artificial human being?",
+          "answer": [
+            "No. I am interested in creating a synthetic digital character with a coherent identity and defined capabilities. Appearance, speech, memory and behaviour can be engineered without establishing human understanding or subjective experience. The distinction should remain visible to the person interacting with it. I do not want the credibility of the system to depend on persuading someone that it is alive."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "From an interface to a digital presence",
+      "questions": [
+        {
+          "question": "What exactly is the Universal Embodied Artificial Intelligence Platform?",
+          "answer": [
+            "UEAIP is a proposed proprietary research and engineering platform for creating configurable digital persons. The intended system combines a visual identity, voice, expression, behaviour, memory, permitted perception and bounded cognitive functions. These elements should work together without being inseparable. The initial objective is a modest, original two-dimensional avatar with local identity and text interaction, not a fully functioning photorealistic human. No operational version exists yet."
+          ]
+        },
+        {
+          "question": "What do you mean by embodied artificial intelligence in this project?",
+          "answer": [
+            "Embodiment here refers to a digital representation through which an artificial system may receive permitted inputs and express its responses. A face, a voice and a consistent set of interactive behaviours give the system a visible and audible presence. That is not equivalent to a biological body or a robot capable of acting in the physical world. Nor does adding a visual form automatically improve the quality of its reasoning."
+          ]
+        },
+        {
+          "question": "Would each digital person be a separately trained artificial intelligence?",
+          "answer": [
+            "Not necessarily. The design treats identity as a composition of configurable capabilities rather than as an individual model. Different synthetic characters could have distinct appearances, voices, behavioural settings and memory boundaries while sharing appropriate underlying software. This is an architectural objective. The ability to configure and isolate those identities still has to be implemented and tested."
+          ]
+        },
+        {
+          "question": "How would the platform handle conversation and expression?",
+          "answer": [
+            "The intention is that a permitted input leads to a bounded response, which may then be conveyed through text, speech and coordinated facial movement. Each capability must be able to report when it is unavailable. A missing speech engine should not prevent a useful text interaction, and an unavailable reasoning component must not be concealed by a convincing facial expression. Reliability matters more than the illusion of continuity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "Presence without deception",
+      "questions": [
+        {
+          "question": "Why should a digital face matter if a text interface can already answer questions?",
+          "answer": [
+            "That is a question we need to test. Speech and visual cues may help some users follow explanations or sustain an interaction, while others may find them distracting or prefer text. An interface should earn its complexity through actual usefulness. I would compare the digital presence against simpler alternatives rather than assume that greater resemblance to a person necessarily produces a better experience."
+          ]
+        },
+        {
+          "question": "Is there a risk that a realistic avatar could make unreliable information seem more credible?",
+          "answer": [
+            "Certainly. A confident voice and expressive face may convey assurance that the evidence does not justify. The presentation must not obscure uncertainty, and the system should clearly identify itself as artificial. A pleasant interaction is not proof of factual accuracy or emotional understanding. I want the visual and vocal design to communicate without manufacturing authority or exploiting the trust of the user."
+          ]
+        },
+        {
+          "question": "Why is independence from mandatory external AI services so important?",
+          "answer": [
+            "Because the owner should be able to understand where execution occurs, what information leaves the device and what happens if a provider becomes unavailable. The project favours local operation and explicitly reviewed dependencies. That does not mean every advanced capability can be developed without external research or components. It means that a capability must not silently introduce a remote dependency, a cost or a loss of control."
+          ]
+        },
+        {
+          "question": "Could a digital person genuinely feel emotions or understand the person speaking to it?",
+          "answer": [
+            "An artificial character may display expressive cues or adapt its presentation to declared inputs. Such behaviour does not establish an inner emotional life. Understanding, consciousness and subjective experience are separate questions that the proposed platform cannot resolve. I want to distinguish the observable behaviour of the instrument from the qualities a human observer might attribute to it. That is particularly important when designing human-like interfaces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What has been designed, and what remains unbuilt?",
+      "questions": [
+        {
+          "question": "When did the project take shape, and where does development stand?",
+          "answer": [
+            "The initial foundation was prepared in December 2026. The main repository contains the bootstrap and project identity, while the detailed design remains in an open foundation review. The proposed documentation defines the architecture, development sequence, requirements and governance. That is a starting point for engineering, not an accepted application. No working digital face, speech engine, cognitive runtime or integrated digital person has been delivered."
+          ]
+        },
+        {
+          "question": "What has actually been checked at this stage?",
+          "answer": [
+            "The recorded structural audit of the original foundation candidate matched 38 file identities, resolved 64 relative links and checked the presence of the specified requirement and phase references. The scope was documentation and its internal structure. These checks do not establish that the proposed software functions or that the architecture is feasible on the intended hardware. Independent substantive review and acceptance of the foundation remain open."
+          ]
+        },
+        {
+          "question": "What will be the first meaningful functional milestone?",
+          "answer": [
+            "The first development steps are intended to establish a synthetic identity and an original procedural face, followed by controlled interaction. I would rather demonstrate a small, reliable component than present an ambitious visual prototype that depends on capabilities we do not possess. The subsequent work on speech, synchronisation, behaviour and memory must be qualified individually before it becomes part of a larger integrated system."
+          ]
+        },
+        {
+          "question": "What are the main obstacles to building the complete system?",
+          "answer": [
+            "Compute, speech quality, rendering performance and access to appropriately licensed components are substantial uncertainties. There is also an unresolved repository-governance issue affecting acceptance of the foundation. The project must not bypass that gate or assume that advanced features will fit within the available resources. If a research target cannot be achieved responsibly, it should remain open while the simpler functional design is preserved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "A digital person under the user’s control",
+      "questions": [
+        {
+          "question": "Who could ultimately benefit from such a platform?",
+          "answer": [
+            "The proposed applications include a personal research assistant working with local notes, an educational presenter using curated information, a fictional interactive character and an accessible text-first interface. These are intended use cases rather than established products. Their value will depend on whether people can complete meaningful tasks reliably and whether the additional visual and vocal features actually improve the experience."
+          ]
+        },
+        {
+          "question": "Could users create an avatar resembling a real person?",
+          "answer": [
+            "The initial scope favours original synthetic identities. The appearance and voice of a real individual raise distinct questions of authorisation, rights and consent. The platform must not facilitate deceptive impersonation or imply permission that has not been established. A recognisable likeness is not simply another visual asset. I want identity creation to be deliberate, documented and clearly distinguishable from the representation of an actual person."
+          ]
+        },
+        {
+          "question": "How would you approach memory and the use of microphones or cameras?",
+          "answer": [
+            "The design places control with the user. Memory should be scoped, inspectable, correctable, exportable and deletable. Microphones and cameras would require explicit permission, with no covert capture or automatic transmission. The system should not assume that access to an input device authorises indefinite retention. These are requirements for future implementation; privacy and security must be demonstrated through actual tests before those functions are offered."
+          ]
+        },
+        {
+          "question": "Can the intended product operate on an ordinary computer without an expensive subscription?",
+          "answer": [
+            "That is an important design objective, particularly for the initial local, text-based and two-dimensional capabilities. It is not a guarantee that natural speech, sophisticated reasoning or realistic video can run acceptably on modest hardware. The project starts with a zero-euro development budget target and a CPU-first approach. Actual resource use, component rights and eventual operating costs need separate assessment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "Towards independent digital persons",
+      "questions": [
+        {
+          "question": "What is the ultimate objective of UEAIP?",
+          "answer": [
+            "I want a self-contained digital-human creation environment in which users can define original identities, choose their capabilities and interact with them. The ambition is to combine expression, voice, memory and reasoning while retaining control over data and execution. This would be a configurable software instrument, not an artificial human with presumed consciousness."
+          ]
+        },
+        {
+          "question": "Could the platform eventually support a natural, photorealistic conversation?",
+          "answer": [
+            "Potentially, but that is a later research target. A convincing digital presence requires more than a realistic image: expression, timing, speech and predictable behaviour must work together. The computational cost may exceed current resources. Advanced rendering must remain conditional on measured feasibility, rather than undermine a simpler and more dependable product."
+          ]
+        },
+        {
+          "question": "How would you establish that the platform is genuinely useful?",
+          "answer": [
+            "Through comparisons with simpler interfaces and carefully defined task outcomes. We would need to assess the quality of responses, speech intelligibility, synchronisation, latency, accessibility, resource consumption and the ability to stop or correct an interaction. Security and privacy must also be tested independently. A striking demonstration is insufficient if the experience cannot be reproduced or if users cannot understand the limits of the system."
+          ]
+        },
+        {
+          "question": "What must happen before the project can become a standalone product?",
+          "answer": [
+            "The foundation must first be accepted, then the components implemented and tested in sequence. Local installation, data lifecycle controls, security and performance require evidence on suitable hardware. Dependencies and fallback behaviour must be qualified. Commercial deployment requires separate technical and legal assessment. There is no public product or approved operating service at present."
+          ]
+        },
+        {
+          "question": "If you had to express the purpose of UEAIP in one final thought, what would it be?",
+          "answer": [
+            "A digital person should make technology more accessible without making its nature less understandable. I want to build a system whose face and voice serve the interaction, whose capabilities are honest about their limits and whose memory and identity remain under the control of the user. If we achieve that, its value will come from what it enables people to do, not from how convincingly it resembles us."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Researcher",
+    "Creator of the Universal Embodied Artificial Intelligence Platform (UEAIP)"
+  ],
+  "details": {
+    "Project": "Universal Embodied Artificial Intelligence Platform",
+    "Portfolio Reference": "TA-IP-141",
+    "Reference name": "Galatea",
+    "Intellectual Property": "Proprietary research and architecture design asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository main and open R0 foundation PR #1 consulted on 11 December 2026. Source basis: README, BibleBook, Master Blueprint, Architecture, Project Status, Master Roadmap, Research Plan and Dependency Policy. R0 remains HOLD; structural audit results were not independently rerun. No runtime or product validation is claimed."
+}
