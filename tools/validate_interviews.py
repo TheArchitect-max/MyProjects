@@ -21,6 +21,10 @@ class Page(HTMLParser):
         self.interview_group = None
         self.interview_order = []
         self.alphabet_links = []
+        self.interview_titles = {}
+        self.current_interview_title = None
+        self.headings = []
+        self.in_h1 = False
         self.in_body = False
         self.feed(path.read_text(encoding='utf-8'))
 
@@ -28,6 +32,8 @@ class Page(HTMLParser):
         attrs = dict(attrs)
         if tag == 'body':
             self.in_body = True
+        if tag == 'h1':
+            self.in_h1 = True
         if 'id' in attrs:
             self.ids.append(attrs['id'])
         if tag == 'section' and 'data-interview-letter' in attrs:
@@ -37,6 +43,8 @@ class Page(HTMLParser):
             self.anchors.append(attrs)
             if 'data-interview-project' in attrs:
                 self.interview_order.append((self.interview_group, attrs.get('href')))
+                self.current_interview_title = attrs['href']
+                self.interview_titles[self.current_interview_title] = ''
             if 'data-interview-letter-link' in attrs:
                 self.alphabet_links.append((attrs['data-interview-letter-link'], attrs.get('href')))
         if tag == 'link' and attrs.get('rel') == 'canonical':
@@ -47,10 +55,18 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'section':
             self.interview_group = None
+        if tag == 'a':
+            self.current_interview_title = None
+        if tag == 'h1':
+            self.in_h1 = False
         if tag == 'body':
             self.in_body = False
 
     def handle_data(self, data):
+        if self.current_interview_title is not None:
+            self.interview_titles[self.current_interview_title] += data
+        if self.in_h1 and data.strip():
+            self.headings.append(data.strip())
         if self.in_body and data.strip():
             self.text.append(data.strip())
 
@@ -60,6 +76,8 @@ def validate():
     assert sources and set(sources) == {p.parent.name for p in (ROOT / 'interviews').glob('*/index.html')}
     projects = json.loads((ROOT / 'assets/buyer-catalogue.json').read_text())['projects']
     assert set(sources) <= {p['slug'] for p in projects}
+    editorial = json.loads((ROOT / 'assets/interview-editorial-register.json').read_text())
+    assert not {p['ref'] for p in projects if p['slug'] in sources} & set(editorial['withdrawnRefs'])
     sitemap = [loc.text for loc in ElementTree.parse(ROOT / 'sitemap.xml').iterfind('.//{*}loc')]
     index = Page(ROOT / 'interviews/index.html')
     assert index.canonical == SITE + 'interviews/' and sitemap.count(index.canonical) == 1
@@ -88,9 +106,12 @@ def validate():
             continue
         story = json.loads(sources[slug].read_text())
         path = '/MyProjects/interviews/' + slug + '/'
+        assert story['title'] == editorial['titles'][project['ref']], slug
+        assert index.interview_titles.get(path) == story['title'], slug
         assert marked == [path] and dossier.profile_interview == path, slug
         assert path in [a['href'] for a in index.anchors] and path + '#future-vision' in [a['href'] for a in index.anchors], slug
         article = Page(sources[slug].with_name('index.html'))
+        assert article.headings == [story['title']], slug
         assert article.canonical == SITE + 'interviews/' + slug + '/' and sitemap.count(article.canonical) == 1, slug
         assert len(article.ids) == len(set(article.ids)), slug
         links = {a['href'] for a in article.anchors}

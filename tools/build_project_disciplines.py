@@ -45,7 +45,7 @@ def build_project_disciplines(root=ROOT, check=False):
         if p['slug'] in interviews:
             transcript = read('interviews/' + p['slug'] + '/transcript.json')
             title = transcript['title']
-            if title != titles[p['ref']] and not title.endswith(' — ' + titles[p['ref']]):
+            if title != titles[p['ref']]:
                 raise ValueError('Published title does not match editorial register: ' + p['ref'])
         for key in ('displayUrl', 'profileUrl'):
             path = urlsplit(p[key]).path
