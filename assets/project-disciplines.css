@@ -31,3 +31,9 @@
 .discipline-id,.discipline-stage{font-size:.85rem;color:#c4aa85;margin:0}
 .discipline-links{font-size:.85rem;margin:.5rem 0 0}
 .discipline-page footer{border-top:1px solid #554531}
+.discipline-editorial-summary{color:#d7cfc2;margin:1.2rem 0 0}
+.discipline-editorial-summary strong{color:#e6c692}
+.discipline-interview{margin:.8rem 0 .6rem;padding:.65rem 0 .1rem;border-top:1px solid #554531;overflow-wrap:anywhere}
+.discipline-interview span{display:block;color:#c4aa85;font-size:.78rem;line-height:1.4;margin-bottom:.3rem}
+.discipline-interview strong{display:block;color:#f1e9dc;font-size:1.03rem;line-height:1.4;font-weight:600}
+.discipline-interview[data-interview-status="withdrawn"] strong{color:#c4aa85;font-weight:400}

@@ -120,3 +120,7 @@ The creator interview was withdrawn from the public directory at the owner's req
 ## UDCP interview withdrawal — 2026-12-11
 
 The creator interview was withdrawn from the public directory at the owner's request. Its article, transcript, index, project cross-links and thematic-directory interview links were removed. The UDCP product display, dossier and primary thematic classification remain. The six remaining interviews retain their alphabetical grouping.
+
+## Interview editorial register — 2026-12-11
+
+The owner-approved English titles for all 146 registered projects are stored in `assets/interview-editorial-register.json` and displayed in [Project Disciplines](https://thearchitect-max.github.io/MyProjects/project-disciplines.html) and `PROJECT_DISCIPLINES.md`. The Interviews index links to the complete register. Six existing publications retain their article titles and content (including existing acronym prefixes); the register displays the approved editorial title. The other titles are explicitly marked as 137 proposals and three withdrawn interviews, with no reading links. Future builds require one unique title per registered asset and derive publication status from actual transcripts. A withdrawn reference must be explicitly reinstated before any publication. No commercial data or project identities changed.
