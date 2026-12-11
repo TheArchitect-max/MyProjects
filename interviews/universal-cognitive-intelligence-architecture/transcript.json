@@ -4,12 +4,13 @@
   "published": "2026-12-11",
   "summary": "Can the way we organise reasoning, evidence and critical review improve the quality of artificial intelligence?",
   "introduction": [
-    "A conversation with Harm Booij, creator and architect of UCIA (Honoria), on the organisation of reasoning, the limits of artificial intelligence and the discipline of evidence-based inquiry."
+    "An impressive answer is not necessarily a justified conclusion. Harm Booij explores whether explicit methods, evidence and criticism can improve AI-assisted reasoning through the Universal Cognitive Intelligence Architecture."
   ],
   "sections": [
     {
       "id": "who",
-      "heading": "The person behind the architecture",
+      "heading": "Why persuasive answers are not enough",
+      "editorialFunction": "THE ORIGIN",
       "questions": [
         {
           "question": "Harm, what prompted you to investigate the architecture of intelligence itself?",
@@ -32,8 +33,28 @@
       ]
     },
     {
+      "id": "why",
+      "heading": "The difference between reasoning and rhetorical authority",
+      "editorialFunction": "THE FUNDAMENTAL QUESTION",
+      "questions": [
+        {
+          "question": "Why distinguish between facts, inferences, hypotheses and recommendations?",
+          "answer": [
+            "Because they make different demands on evidence. A mathematical conclusion depends on its premises and the validity of the proof. A historical claim depends on the source and its interpretation. A recommendation also involves values, priorities and trade-offs. If an artificial intelligence system treats all of these as interchangeable statements of fact, a persuasive answer can become misleading. UCIA is intended to preserve those distinctions throughout the workflow."
+          ]
+        },
+        {
+          "question": "Why does historical intellectual achievement play a role in the project?",
+          "answer": [
+            "The project includes a reference panel of one hundred historical figures across different intellectual traditions and disciplines. The purpose is to investigate documented methods of inquiry and reasoning, not to recreate their personalities or rank their intelligence. Historical achievement does not make every opinion of an individual correct. I want to examine what can legitimately be attributed to their work, and whether specific methods can inform a contemporary architecture."
+          ]
+        }
+      ]
+    },
+    {
       "id": "what",
-      "heading": "From intelligence to accountable reasoning",
+      "heading": "Organising methods rather than inventing personalities",
+      "editorialFunction": "THE ARCHITECTURE",
       "questions": [
         {
           "question": "What exactly is the Universal Cognitive Intelligence Architecture?",
@@ -62,38 +83,9 @@
       ]
     },
     {
-      "id": "why",
-      "heading": "The discipline of questioning an answer",
-      "questions": [
-        {
-          "question": "Why distinguish between facts, inferences, hypotheses and recommendations?",
-          "answer": [
-            "Because they make different demands on evidence. A mathematical conclusion depends on its premises and the validity of the proof. A historical claim depends on the source and its interpretation. A recommendation also involves values, priorities and trade-offs. If an artificial intelligence system treats all of these as interchangeable statements of fact, a persuasive answer can become misleading. UCIA is intended to preserve those distinctions throughout the workflow."
-          ]
-        },
-        {
-          "question": "Why does historical intellectual achievement play a role in the project?",
-          "answer": [
-            "The project includes a reference panel of one hundred historical figures across different intellectual traditions and disciplines. The purpose is to investigate documented methods of inquiry and reasoning, not to recreate their personalities or rank their intelligence. Historical achievement does not make every opinion of an individual correct. I want to examine what can legitimately be attributed to their work, and whether specific methods can inform a contemporary architecture."
-          ]
-        },
-        {
-          "question": "What prevents that historical component from becoming an exercise in appealing to authority?",
-          "answer": [
-            "A name must never substitute for evidence. A method attributed to a historical figure needs a defensible source, appropriate context and a clear distinction between the original text and later interpretation. Different editions or translations may change what we can responsibly conclude. Even a well-established attribution does not demonstrate that incorporating the method improves an AI system. That is a separate experimental question."
-          ]
-        },
-        {
-          "question": "Should an intelligence architecture sometimes refuse to reach a conclusion?",
-          "answer": [
-            "Yes. When credible explanations remain unresolved, sources conflict or the relevant evidence is missing, uncertainty is part of the answer. A system should be able to explain what is known, what remains disputed and what would change the assessment. I do not want a majority vote between simulated specialists to turn an unresolved question into a fact. The objective is justified confidence, not confidence at any price."
-          ]
-        }
-      ]
-    },
-    {
       "id": "when",
-      "heading": "What has been built, and what remains open?",
+      "heading": "The historical corpus and technical evidence gate",
+      "editorialFunction": "THE EVIDENCE",
       "questions": [
         {
           "question": "When did UCIA begin, and how has the project progressed?",
@@ -122,8 +114,46 @@
       ]
     },
     {
+      "id": "challenge",
+      "heading": "Can additional structure make reasoning worse?",
+      "editorialFunction": "THE CHALLENGE",
+      "questions": [
+        {
+          "question": "What prevents that historical component from becoming an exercise in appealing to authority?",
+          "answer": [
+            "A name must never substitute for evidence. A method attributed to a historical figure needs a defensible source, appropriate context and a clear distinction between the original text and later interpretation. Different editions or translations may change what we can responsibly conclude. Even a well-established attribution does not demonstrate that incorporating the method improves an AI system. That is a separate experimental question."
+          ]
+        },
+        {
+          "question": "Should an intelligence architecture sometimes refuse to reach a conclusion?",
+          "answer": [
+            "Yes. When credible explanations remain unresolved, sources conflict or the relevant evidence is missing, uncertainty is part of the answer. A system should be able to explain what is known, what remains disputed and what would change the assessment. I do not want a majority vote between simulated specialists to turn an unresolved question into a fact. The objective is justified confidence, not confidence at any price."
+          ]
+        },
+        {
+          "question": "Why might an elaborate multi-department reasoning architecture perform worse than a straightforward model response?",
+          "answer": [
+            "Additional stages can introduce errors, pass an incorrect premise between components, amplify mutually dependent judgments and consume resources without improving the conclusion. The appropriate comparison is not complexity against simplicity in the abstract. It is the same task, comparable model access and resource budgets, independent assessment, and an explicit accounting of failures and uncertainty."
+          ]
+        },
+        {
+          "question": "Could the historical reference corpus create a misleading impression of intellectual authority?",
+          "answer": [
+            "Yes, if a person's reputation were treated as evidence that a contemporary answer is correct. The corpus is intended as a source of methods to investigate. Historical attribution has its own admission standard, and a method still needs evaluation against alternatives on present tasks. Neither a famous name nor a simulated specialist should substitute for an argument."
+          ]
+        },
+        {
+          "question": "What result would force you to simplify or abandon a component of UCIA?",
+          "answer": [
+            "If controlled comparisons show that a component does not improve the intended outcome, or makes calibration, error rates or resource use worse without an offsetting benefit, it should be removed or redesigned. A workflow must earn its complexity. Until the comparative programme is executed, improved performance is an objective rather than a demonstrated property."
+          ]
+        }
+      ]
+    },
+    {
       "id": "where",
-      "heading": "An architecture for multidisciplinary work",
+      "heading": "Multidisciplinary work under human judgement",
+      "editorialFunction": "THE APPLICATION",
       "questions": [
         {
           "question": "Who could ultimately benefit from UCIA?",
@@ -153,7 +183,8 @@
     },
     {
       "id": "future-vision",
-      "heading": "From persuasive answers to justified conclusions",
+      "heading": "How improved reasoning would actually be demonstrated",
+      "editorialFunction": "THE ULTIMATE OBJECTIVE",
       "questions": [
         {
           "question": "What is the ultimate research objective of UCIA?",
@@ -178,7 +209,14 @@
           "answer": [
             "The historical research must satisfy its remaining gates, the relevant reasoning methods must be implemented, and controlled comparative evaluations must follow. Evidence retrieval, task routing, security and operational qualification also need to be established. If the approach fails to improve upon a simpler baseline, we must be willing to revise or abandon it. A public product is not yet available."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "final-question",
+      "heading": "Knowing when an answer is not justified",
+      "editorialFunction": "THE FINAL QUESTION",
+      "questions": [
         {
           "question": "If you had to express the purpose of UCIA in one final thought, what would it be?",
           "answer": [
@@ -199,5 +237,12 @@
     "Reference name": "Honoria",
     "Intellectual Property": "Proprietary, standalone research software asset"
   },
-  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation and merged PR #13 consulted on 11 December 2026. Source basis: README, Status, Architecture, Departments, Evaluation Protocol, Roadmap and Evidence Policy. PR #13 records the later WP5B acceptance; status documents still describe the earlier candidate. Validations were not independently rerun for this interview. Historical qualification and comparative AI performance remain unestablished."
+  "editorialNote": "Source review: UCIA README, Status, Evidence Policy and merged PR 13, consulted 11 December 2026. The merged WP5B R1 engineering acceptance records 262 unit tests and 39 pre-merge gates; older status text still describes the candidate. R2 historical qualification remains open; no original folio was visually inspected, and comparative AI performance is not established. Next evidence gate: Qualify actual corresponding original-page evidence and source rights before historical admission and later controlled reasoning comparisons. Source-project validation was not independently rerun for this editorial revision. The creator commissioned the revision and website publication; the text is an editorial reconstruction rather than a recorded conversation.",
+  "editorial": {
+    "standard": "1.0",
+    "type": "Technology Interview · Research methodology",
+    "edition": "Standard",
+    "revised": "2026-12-11",
+    "disclosure": "Written, AI-assisted creator interview prepared from project documentation at the creator’s request. It is not a transcript of an independently conducted interview."
+  }
 }

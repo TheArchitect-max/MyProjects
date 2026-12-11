@@ -4,12 +4,13 @@
   "published": "2026-12-11",
   "summary": "How can we investigate the fundamental nature of reality without deciding in advance what the evidence must reveal?",
   "introduction": [
-    "A conversation with Harm Booij, creator and architect of URANIA, on the limits of human knowledge, the testing of fundamental physical hypotheses and the accessibility of scientific research."
+    "Can a claim about the fundamental structure of reality be turned into a physical prediction that might prove it wrong? Harm Booij discusses URANIA as a research instrument, not as a predetermined account of the universe."
   ],
   "sections": [
     {
       "id": "who",
-      "heading": "The person behind the research",
+      "heading": "From a question about reality to a research programme",
+      "editorialFunction": "THE ORIGIN",
       "questions": [
         {
           "question": "Harm, you are developing software to investigate the fundamental nature of reality. Where does such an undertaking begin?",
@@ -32,8 +33,28 @@
       ]
     },
     {
+      "id": "why",
+      "heading": "The distinction between philosophical possibility and physical evidence",
+      "editorialFunction": "THE FUNDAMENTAL QUESTION",
+      "questions": [
+        {
+          "question": "Why develop a dedicated platform when scientists already have instruments and models at their disposal?",
+          "answer": [
+            "URANIA is not intended to replace established physics, observatories or scientific software. The ambition is to develop a coherent research environment in which questions, assumptions, competing explanations and results can be examined together. When dealing with fundamental questions, it is tempting to associate an unusual result with a sweeping narrative. I want an instrument that prevents us from drawing that connection when the evidence does not justify it."
+          ]
+        },
+        {
+          "question": "What would you consider a meaningful result?",
+          "answer": [
+            "A precisely defined hypothesis surviving a serious test would be meaningful, but so would its rejection or a finding that its domain of validity is narrower than expected. Even establishing that available measurements lack the sensitivity to distinguish two explanations can be valuable. It tells us which conclusions we cannot yet draw and what further investigation is required."
+          ]
+        }
+      ]
+    },
+    {
       "id": "what",
-      "heading": "From philosophical inquiry to testable hypotheses",
+      "heading": "How a substrate hypothesis becomes testable",
+      "editorialFunction": "THE ARCHITECTURE",
       "questions": [
         {
           "question": "What exactly is URANIA, for someone without a background in physics?",
@@ -62,38 +83,9 @@
       ]
     },
     {
-      "id": "why",
-      "heading": "Evidence above conviction",
-      "questions": [
-        {
-          "question": "Why develop a dedicated platform when scientists already have instruments and models at their disposal?",
-          "answer": [
-            "URANIA is not intended to replace established physics, observatories or scientific software. The ambition is to develop a coherent research environment in which questions, assumptions, competing explanations and results can be examined together. When dealing with fundamental questions, it is tempting to associate an unusual result with a sweeping narrative. I want an instrument that prevents us from drawing that connection when the evidence does not justify it."
-          ]
-        },
-        {
-          "question": "What would you consider a meaningful result?",
-          "answer": [
-            "A precisely defined hypothesis surviving a serious test would be meaningful, but so would its rejection or a finding that its domain of validity is narrower than expected. Even establishing that available measurements lack the sensitivity to distinguish two explanations can be valuable. It tells us which conclusions we cannot yet draw and what further investigation is required."
-          ]
-        },
-        {
-          "question": "How do you prevent a hypothesis from being repeatedly modified whenever a prediction fails?",
-          "answer": [
-            "The ambition is to specify relevant predictions and conditions in advance, then test them against independent observations. An explanation that works only because we change it after every new measurement is less compelling than one that holds beyond the data from which it was developed. A revised hypothesis may be investigated again, but it must be identifiable as a new version."
-          ]
-        },
-        {
-          "question": "What if established physical explanations ultimately account for every phenomenon investigated?",
-          "answer": [
-            "That would be a valid result. It would be unscientific to reject an established explanation simply because another sounds more exciting. Equally, the status of an established theory cannot substitute for reasoning and testing. I do not want to impose a preference for either the established or the new. The quality of the explanation should determine what we can reasonably conclude."
-          ]
-        }
-      ]
-    },
-    {
       "id": "when",
-      "heading": "What has been built, and what remains unproven?",
+      "heading": "What the computational evidence establishes today",
+      "editorialFunction": "THE EVIDENCE",
       "questions": [
         {
           "question": "How far has the development of URANIA progressed?",
@@ -108,22 +100,62 @@
           ]
         },
         {
-          "question": "The documentation reports more than a thousand successful software tests. What does that tell us about scientific reliability?",
+          "question": "What does the latest accepted numerical qualification tell us about scientific reliability?",
           "answer": [
-            "The accepted version documented on 10 December passed all 1,094 regression tests on two separate runs. That is evidence of software behaviour under defined test conditions. It does not establish that every physical assumption is correct, that every data source is authorised for every intended use, or that a theory of reality has been empirically confirmed. Those are distinct questions requiring their own assessment criteria."
+            "The W2C8-G milestone documented on 11 December 2026 passed 1,175 regression tests in each of two CPU runs. It evaluated 99,500 retained model-grid nodes, 98,802 off-grid midpoint comparisons and 108 hybrid predicted means per run. These are checks of numerical interpolation and forward integration under specified conditions, not measurements of a new physical effect.",
+            "The documented study uses a synthetic instrument response and exposes severe confounding when nuisance parameters are allowed to vary. Its profiled information retained about 3.43 per cent of the unprofiled information. Empirical power, physical accuracy and independent scientific qualification remain on hold."
           ]
         },
         {
-          "question": "What is preventing the next phase from proceeding?",
+          "question": "What is preventing the next scientific phase from proceeding?",
           "answer": [
-            "Among the outstanding issues are the provenance and permitted uses of certain external sources, full scientific qualification, and whether the proposed measurements can genuinely distinguish competing explanations. An independent test across different physical domains has not yet been completed either. Until those conditions are met, the corresponding research conclusions must remain provisional. It is important that these limitations remain visible."
+            "An authorised retained Finke 2022 model archive has been acquired and numerically evaluated within its defined scope. That resolves a bounded acquisition and computation step, not the scientific admission of every required source. Independent source-specific redshift evidence, independent constraints on nuisance parameters, model training lineage and anomalous behaviour outside the frozen design domain still require examination.",
+            "The next meaningful gate is independent source and nuisance-constraint feasibility. No observed target counts or target fitting were used in the latest numerical milestone. The proposed cross-domain physical consistency challenge has not yet been executed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "heading": "When competing explanations cannot be distinguished",
+      "editorialFunction": "THE CHALLENGE",
+      "questions": [
+        {
+          "question": "How do you prevent a hypothesis from being repeatedly modified whenever a prediction fails?",
+          "answer": [
+            "The ambition is to specify relevant predictions and conditions in advance, then test them against independent observations. An explanation that works only because we change it after every new measurement is less compelling than one that holds beyond the data from which it was developed. A revised hypothesis may be investigated again, but it must be identifiable as a new version."
+          ]
+        },
+        {
+          "question": "What if established physical explanations ultimately account for every phenomenon investigated?",
+          "answer": [
+            "That would be a valid result. It would be unscientific to reject an established explanation simply because another sounds more exciting. Equally, the status of an established theory cannot substitute for reasoning and testing. I do not want to impose a preference for either the established or the new. The quality of the explanation should determine what we can reasonably conclude."
+          ]
+        },
+        {
+          "question": "If an apparent substrate signature can also be produced by an uncertain astrophysical model, what exactly has been discovered?",
+          "answer": [
+            "No unique substrate signature has been established. The relevant comparison is between competing physical explanations under the same evidence conditions. If a change in an ordinary nuisance parameter can reproduce the apparent effect, the experiment may not identify the proposed mechanism. Improving the computation cannot remove that ambiguity by itself."
+          ]
+        },
+        {
+          "question": "Your research depends on connecting predictions across different physical domains. What is the greatest risk in that ambition?",
+          "answer": [
+            "A model could look universal because its parameters have effectively been adjusted separately for each domain. The test only has force if the relevant physical parameters and predictions are fixed before evaluating independent observations. Shared sources, overlapping measurements and correlated uncertainties also have to be accounted for. Otherwise apparent agreement could amount to repeated use of the same information."
+          ]
+        },
+        {
+          "question": "What would justify abandoning a specific substrate model rather than modifying it again?",
+          "answer": [
+            "A model that fails a prespecified discriminating prediction under qualified conditions should be rejected or restricted to the domain it actually supports. A revised model must be treated as a new candidate with a new test, not as a retrospective rescue of the original prediction. If the available experiment cannot distinguish the alternatives, the conclusion is unresolved rather than falsified."
           ]
         }
       ]
     },
     {
       "id": "where",
-      "heading": "Making scientific research accessible to more people",
+      "heading": "Opening research without lowering its evidential standard",
+      "editorialFunction": "THE APPLICATION",
       "questions": [
         {
           "question": "Who are you developing URANIA for?",
@@ -153,7 +185,8 @@
     },
     {
       "id": "future-vision",
-      "heading": "A digital laboratory for fundamental questions",
+      "heading": "The cross-domain consistency challenge",
+      "editorialFunction": "THE ULTIMATE OBJECTIVE",
       "questions": [
         {
           "question": "What is the ultimate scientific ambition?",
@@ -178,7 +211,14 @@
           "answer": [
             "When someone who currently lacks access to suitable research instruments can independently formulate a serious question, carry out a defined experiment and understand why its result does or does not justify a particular conclusion. And when the instrument helps us extend knowledge, even if the answer is not the one we hoped to find. The opportunity to investigate matters more than the promise of a spectacular answer."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "final-question",
+      "heading": "The freedom to let the evidence decide",
+      "editorialFunction": "THE FINAL QUESTION",
+      "questions": [
         {
           "question": "What would you say to future users?",
           "answer": [
@@ -198,5 +238,12 @@
     "Portfolio Reference": "TA-IP-110",
     "Intellectual Property": "Proprietary, standalone research software asset"
   },
-  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation consulted on 11 December 2026; documented acceptance status as of 10 December 2026. Scientific and software validations were not independently rerun for this interview. Public research access and scientific qualification remain pending."
+  "editorialNote": "Source review: URANIA README, Current Status and Substrate Consistency Challenge, consulted 11 December 2026; accepted W2C8-G supersedes the previous W2C8-E interview snapshot. The retained-grid numerical result is not empirical power, official physical execution or a discovery. Public beta, scientific qualification and relevant commercial/redistribution permissions remain pending. Next evidence gate: W2C8-H independent source/redshift and nuisance-constraint feasibility; no empirical promotion before scientific admission. Source-project validation was not independently rerun for this editorial revision. The creator commissioned the revision and website publication; the text is an editorial reconstruction rather than a recorded conversation.",
+  "editorial": {
+    "standard": "1.0",
+    "type": "Scientific Research Interview · Philosophical inquiry",
+    "edition": "Standard",
+    "revised": "2026-12-11",
+    "disclosure": "Written, AI-assisted creator interview prepared from project documentation at the creator’s request. It is not a transcript of an independently conducted interview."
+  }
 }

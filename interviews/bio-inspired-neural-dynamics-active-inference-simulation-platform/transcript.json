@@ -4,12 +4,13 @@
   "published": "2026-12-11",
   "summary": "What can biological neural systems teach us about intelligence, and how can computational experiments distinguish evidence from assumptions?",
   "introduction": [
-    "A conversation with Harm Booij, creator and architect of BIND-AI (Iona), on the relationship between biological neural systems, computational models and the future of intelligent behaviour."
+    "What can neural measurements actually tell us about intelligence? Harm Booij examines the distance between biological observations, computational models and explanations of adaptive behaviour in BIND-AI."
   ],
   "sections": [
     {
       "id": "who",
-      "heading": "The person behind the research",
+      "heading": "Why biology remains an intellectual challenge",
+      "editorialFunction": "THE ORIGIN",
       "questions": [
         {
           "question": "Harm, what draws an independent software architect towards the biological foundations of intelligence?",
@@ -32,8 +33,28 @@
       ]
     },
     {
+      "id": "why",
+      "heading": "What makes intelligence difficult to explain?",
+      "editorialFunction": "THE FUNDAMENTAL QUESTION",
+      "questions": [
+        {
+          "question": "Why look to biology when contemporary artificial intelligence already achieves remarkable results?",
+          "answer": [
+            "Modern AI demonstrates that engineered systems can perform tasks previously associated with human intelligence. That does not settle how biological systems achieve flexible adaptation, learning and effective behaviour under changing conditions. Studying those processes may reveal principles worth testing in artificial architectures. I am interested in demonstrable engineering benefits, not in assuming that an architecture becomes superior merely because it resembles a brain."
+          ]
+        },
+        {
+          "question": "Is intelligence possible without consciousness?",
+          "answer": [
+            "That depends on what we mean by intelligence and consciousness. A system can exhibit measurable problem-solving or adaptive behaviour without those measurements establishing subjective experience. I want to keep those questions separate. BIND-AI can investigate specified computational behaviour, but it does not provide a test for consciousness. We should not infer an inner experience from a successful simulation, nor pretend that the philosophical question has been resolved."
+          ]
+        }
+      ]
+    },
+    {
       "id": "what",
-      "heading": "From neural activity to adaptive behaviour",
+      "heading": "Modelling neural dynamics without claiming a brain replica",
+      "editorialFunction": "THE ARCHITECTURE",
       "questions": [
         {
           "question": "What exactly is BIND-AI?",
@@ -62,38 +83,9 @@
       ]
     },
     {
-      "id": "why",
-      "heading": "Intelligence as a question, not an assumption",
-      "questions": [
-        {
-          "question": "Why look to biology when contemporary artificial intelligence already achieves remarkable results?",
-          "answer": [
-            "Modern AI demonstrates that engineered systems can perform tasks previously associated with human intelligence. That does not settle how biological systems achieve flexible adaptation, learning and effective behaviour under changing conditions. Studying those processes may reveal principles worth testing in artificial architectures. I am interested in demonstrable engineering benefits, not in assuming that an architecture becomes superior merely because it resembles a brain."
-          ]
-        },
-        {
-          "question": "Is intelligence possible without consciousness?",
-          "answer": [
-            "That depends on what we mean by intelligence and consciousness. A system can exhibit measurable problem-solving or adaptive behaviour without those measurements establishing subjective experience. I want to keep those questions separate. BIND-AI can investigate specified computational behaviour, but it does not provide a test for consciousness. We should not infer an inner experience from a successful simulation, nor pretend that the philosophical question has been resolved."
-          ]
-        },
-        {
-          "question": "Why is it important to preserve uncertainty instead of selecting the most convincing explanation?",
-          "answer": [
-            "Two different models can produce similar observations. If the available evidence cannot distinguish them, presenting one as the established mechanism would misrepresent what we know. A useful research instrument should identify that ambiguity and help determine which additional measurements could resolve it. Sometimes the most valuable outcome is discovering that the experiment cannot answer the question it was designed to address."
-          ]
-        },
-        {
-          "question": "What happens if an apparently promising biological hypothesis fails?",
-          "answer": [
-            "It should be revised or rejected within the scope of the evidence. A failed prediction is informative when the experiment was capable of distinguishing the alternatives. If the result is inconclusive, we must say so. I would rather abandon an attractive hypothesis than build an increasingly elaborate explanation around a failure. The objective is to learn something reliable, not to defend the identity of the project."
-          ]
-        }
-      ]
-    },
-    {
       "id": "when",
-      "heading": "What the research software has established",
+      "heading": "From averaged voltage to bounded numerical evidence",
+      "editorialFunction": "THE EVIDENCE",
       "questions": [
         {
           "question": "When did the project begin, and how has it evolved?",
@@ -122,8 +114,46 @@
       ]
     },
     {
+      "id": "challenge",
+      "heading": "The danger of mistaking a model for a mechanism",
+      "editorialFunction": "THE CHALLENGE",
+      "questions": [
+        {
+          "question": "Why is it important to preserve uncertainty instead of selecting the most convincing explanation?",
+          "answer": [
+            "Two different models can produce similar observations. If the available evidence cannot distinguish them, presenting one as the established mechanism would misrepresent what we know. A useful research instrument should identify that ambiguity and help determine which additional measurements could resolve it. Sometimes the most valuable outcome is discovering that the experiment cannot answer the question it was designed to address."
+          ]
+        },
+        {
+          "question": "What happens if an apparently promising biological hypothesis fails?",
+          "answer": [
+            "It should be revised or rejected within the scope of the evidence. A failed prediction is informative when the experiment was capable of distinguishing the alternatives. If the result is inconclusive, we must say so. I would rather abandon an attractive hypothesis than build an increasingly elaborate explanation around a failure. The objective is to learn something reliable, not to defend the identity of the project."
+          ]
+        },
+        {
+          "question": "If two very different neural models reproduce the same observations, why should either be regarded as a biological explanation?",
+          "answer": [
+            "Neither should be preferred merely because it fits the observations. A useful comparison must identify a measurement on which the models make different predictions, then evaluate that prediction independently. If the recording resolution destroys the relevant distinction, the appropriate conclusion is non-identifiability, not a more confident interpretation of the fit."
+          ]
+        },
+        {
+          "question": "What is the strongest objection to drawing conclusions from the current voltage-window experiments?",
+          "answer": [
+            "Their inputs and bounds are deliberately constructed. Real recordings can have noise, filtering, unknown acquisition characteristics and biological variability that violate the simplifying assumptions. The current result tells us what follows from a declared measurement model; it does not establish that the model applies to a particular neuron. That is precisely why external recording qualification is a separate gate."
+          ]
+        },
+        {
+          "question": "When would you reject a brain-inspired mechanism as a candidate for artificial intelligence?",
+          "answer": [
+            "If a fair comparison against simpler alternatives found no reproducible improvement in the intended task, robustness or efficiency, its resemblance to biology would not rescue it. If empirical predictions repeatedly fail under appropriate controls, the biological interpretation must also be rejected or narrowed. Engineering usefulness and biological explanatory validity require separate evidence."
+          ]
+        }
+      ]
+    },
+    {
       "id": "where",
-      "heading": "A research instrument with defined boundaries",
+      "heading": "Where computational neuroscience can contribute",
+      "editorialFunction": "THE APPLICATION",
       "questions": [
         {
           "question": "Who could ultimately benefit from BIND-AI?",
@@ -153,7 +183,8 @@
     },
     {
       "id": "future-vision",
-      "heading": "From simulation to empirical understanding",
+      "heading": "From simulation to independent empirical tests",
+      "editorialFunction": "THE ULTIMATE OBJECTIVE",
       "questions": [
         {
           "question": "What is the ultimate scientific objective of BIND-AI?",
@@ -178,7 +209,14 @@
           "answer": [
             "Suitable physiological data must be qualified for lawful use, measurement definitions must align with the models, and predictions must be assessed against independent observations. Learning and active-inference candidates require their own experiments, followed by replication and appropriate engineering qualification. The documented later phases are a development programme, not an implemented scientific capability. Operational readiness and commercial value also require separate assessment."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "final-question",
+      "heading": "What would count as understanding intelligence?",
+      "editorialFunction": "THE FINAL QUESTION",
+      "questions": [
         {
           "question": "If you had to express the purpose of BIND-AI in one final thought, what would it be?",
           "answer": [
@@ -199,5 +237,12 @@
     "Reference name": "Iona",
     "Intellectual Property": "Proprietary, standalone research software asset"
   },
-  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation consulted on 11 December 2026; latest documented P3t R7 acceptance dated 6 December 2026. Source basis: README, Ultimate Objectives, Master Development Plan, Post-P10 Research Programme, Claims and Computational Psychiatry Research Direction. Software and scientific validations were not independently rerun for this interview. Biological prediction, clinical use and production readiness remain unestablished."
+  "editorialNote": "Source review: BIND-AI README and Ultimate Objectives, consulted 11 December 2026; P3t R7 acceptance dated 6 December 2026. The current documented window bounds are conditional synthetic results; independent biological prediction, clinical use and production readiness remain unestablished. Next evidence gate: Qualify an authentic electrophysiology recording source and its measurement model before making biological predictive claims. Source-project validation was not independently rerun for this editorial revision. The creator commissioned the revision and website publication; the text is an editorial reconstruction rather than a recorded conversation.",
+  "editorial": {
+    "standard": "1.0",
+    "type": "Scientific Research Interview",
+    "edition": "Standard",
+    "revised": "2026-12-11",
+    "disclosure": "Written, AI-assisted creator interview prepared from project documentation at the creator’s request. It is not a transcript of an independently conducted interview."
+  }
 }
