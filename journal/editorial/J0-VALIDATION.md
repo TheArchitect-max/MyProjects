@@ -15,3 +15,7 @@ Connector readback: 14 static checks passed after correcting the test expectatio
 The validation record adds one documentation file; journal README updated to link to it. No actual browser rendering, full-site regression, XML parser, automated accessibility test or deployed-site check was executed in this static review. Do not claim such tests passed. First issue, owner approval, original issue illustration, recurring publication and full archive remain HOLD/planned. No private source material committed.
 
 Acceptance status: static foundation PASS; browser and deployment verification pending. No new article published.
+
+## Merge and main verification
+
+PR #69 merged at 724091ef7240ff2f92c7d0609a222793b3b72a4a. GitHub comparison of the accepted branch against main returned zero changed files and zero commits behind. The accepted content is therefore present on main. Browser and deployment remain unverified.
