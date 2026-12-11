@@ -1,4 +1,4 @@
-# The Architect's Journal — public editorial foundation v1.0
+# The Architect's Journal — public editorial foundation v1.1
 
 Independent Research. Unconventional Thinking. Technology in the Making.
 
@@ -6,6 +6,6 @@ This is the public editorial section of THEARCHITECT_MAX, not a SaaS or a source
 
 Public-facing copy is English. Target cadence: one approved article per calendar day (Europe/Amsterdam); quality overrides frequency. No publication is implied by a proposed date. No private drafts, original conversations, credentials, protected source, confidential evidence, unpublished artwork or personal data belong in this public Git history, including branches.
 
-Only approved public material enters this tree. The owner is the editorial authority; AI assistance is disclosed. Do not invent personal experiences, quotations or endorsements. Projects explain what is built, Interviews why, Journal how questions are approached.
+Only quality-cleared public material enters this tree. The owner is the editorial authority; AI assistance is disclosed. The [standing editorial mandate](editorial/MANDATE.json) authorizes future qualifying releases without individual confirmation. See the [release procedure](editorial/RELEASE-PROCEDURE.md). Do not invent personal experiences, quotations or endorsements. Projects explain what is built, Interviews why, Journal how questions are approached.
 
 Release state: J0 foundation implemented; static acceptance recorded in [the validation record](editorial/J0-VALIDATION.md); first issue TA-J-0001 approved for release on 11 December 2026. See [the issue](articles/2026/12/11/the-architecture-of-unasked-questions/) and [approval register](editorial/APPROVALS.json). Deployment verification is recorded separately. No automation, external runtime, database, accounts, payment processing or analytics added.
