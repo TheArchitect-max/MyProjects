@@ -1,0 +1,203 @@
+{
+  "ref": "TA-IP-077",
+  "title": "BIND-AI — The Biological Foundations of Intelligence",
+  "published": "2026-12-11",
+  "summary": "What can biological neural systems teach us about intelligence, and how can computational experiments distinguish evidence from assumptions?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of BIND-AI (Iona), on the relationship between biological neural systems, computational models and the future of intelligent behaviour."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The person behind the research",
+      "questions": [
+        {
+          "question": "Harm, what draws an independent software architect towards the biological foundations of intelligence?",
+          "answer": [
+            "What interests me is the relationship between the behaviour of a system and the processes from which that behaviour arises. An artificial system may produce an impressive answer without revealing much about how living systems learn, adapt or respond to their surroundings. I want to investigate that distinction rather than assume that successful computation is already an explanation of intelligence. BIND-AI is my attempt to make parts of that question amenable to controlled research."
+          ]
+        },
+        {
+          "question": "You are approaching neuroscience through software rather than through a biological laboratory. What does that allow you to do?",
+          "answer": [
+            "It allows me to formulate explicit models and investigate their consequences under controlled conditions. I can examine what changes when an assumption changes, repeat an experiment and identify circumstances in which an explanation stops working. But computation cannot manufacture biological evidence. The software must eventually confront observations from living systems, and that requires appropriate data, scientific expertise and independent scrutiny."
+          ]
+        },
+        {
+          "question": "Do you regard yourself as someone building a brain, or someone investigating how a brain might work?",
+          "answer": [
+            "The latter. A brain is a living system, not simply a collection of equations. I am developing a research instrument in which selected aspects of neural organisation and behaviour can be represented and examined. The distinction matters because a representation can be useful without being complete, and a plausible model can still be wrong. I want the platform to expose that possibility."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "From neural activity to adaptive behaviour",
+      "questions": [
+        {
+          "question": "What exactly is BIND-AI?",
+          "answer": [
+            "BIND-AI is a proprietary computational neuroscience research platform. Its purpose is to construct and compare models of neural dynamics, investigate how their behaviour changes under different conditions, and establish what the resulting evidence can support. It combines controlled simulation with structured research evidence. The long-term ambition is to study adaptive information processing in ways that may eventually inform artificial intelligence, rather than to reproduce the entire human brain."
+          ]
+        },
+        {
+          "question": "What do you mean by neural dynamics? Are you simulating individual nerve cells?",
+          "answer": [
+            "Neural dynamics concerns how activity evolves over time. That can mean the electrical response of a single cell, the interaction between populations of cells or the changing activity of a larger network. BIND-AI investigates selected mathematical representations at different levels. Some experiments use simplified neural models; others examine the suitability of measurements from individual cells. None should be confused with recreating living neural tissue."
+          ]
+        },
+        {
+          "question": "The name refers to active inference. What is the significance of that idea?",
+          "answer": [
+            "Active inference is a theoretical framework concerned with how systems may use internal models to make sense of observations and guide action under uncertainty. It offers an interesting perspective on the relationship between perception, prediction and behaviour. For BIND-AI, it is a research direction, not a doctrine that must be confirmed. Whether particular active-inference models outperform simpler alternatives is a question for future controlled evaluation."
+          ]
+        },
+        {
+          "question": "Does knowing how neurons are connected tell us how a nervous system behaves?",
+          "answer": [
+            "Only partially. A map of connections describes aspects of neural structure, but it does not by itself establish the strength, timing or functional consequences of those connections. The same structural information may be compatible with different patterns of activity. We must distinguish what a biological source actually describes from the additional assumptions required to simulate behaviour. That distinction is fundamental to the project."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "Intelligence as a question, not an assumption",
+      "questions": [
+        {
+          "question": "Why look to biology when contemporary artificial intelligence already achieves remarkable results?",
+          "answer": [
+            "Modern AI demonstrates that engineered systems can perform tasks previously associated with human intelligence. That does not settle how biological systems achieve flexible adaptation, learning and effective behaviour under changing conditions. Studying those processes may reveal principles worth testing in artificial architectures. I am interested in demonstrable engineering benefits, not in assuming that an architecture becomes superior merely because it resembles a brain."
+          ]
+        },
+        {
+          "question": "Is intelligence possible without consciousness?",
+          "answer": [
+            "That depends on what we mean by intelligence and consciousness. A system can exhibit measurable problem-solving or adaptive behaviour without those measurements establishing subjective experience. I want to keep those questions separate. BIND-AI can investigate specified computational behaviour, but it does not provide a test for consciousness. We should not infer an inner experience from a successful simulation, nor pretend that the philosophical question has been resolved."
+          ]
+        },
+        {
+          "question": "Why is it important to preserve uncertainty instead of selecting the most convincing explanation?",
+          "answer": [
+            "Two different models can produce similar observations. If the available evidence cannot distinguish them, presenting one as the established mechanism would misrepresent what we know. A useful research instrument should identify that ambiguity and help determine which additional measurements could resolve it. Sometimes the most valuable outcome is discovering that the experiment cannot answer the question it was designed to address."
+          ]
+        },
+        {
+          "question": "What happens if an apparently promising biological hypothesis fails?",
+          "answer": [
+            "It should be revised or rejected within the scope of the evidence. A failed prediction is informative when the experiment was capable of distinguishing the alternatives. If the result is inconclusive, we must say so. I would rather abandon an attractive hypothesis than build an increasingly elaborate explanation around a failure. The objective is to learn something reliable, not to defend the identity of the project."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What the research software has established",
+      "questions": [
+        {
+          "question": "When did the project begin, and how has it evolved?",
+          "answer": [
+            "The repository was created in September 2026. The early work established a simulation and software-validation foundation. Subsequent development introduced larger model compositions, research comparisons, structural-data handling and systematic examination of uncertainty. More recent work has moved towards the question of whether external neurophysiological observations can support meaningful model evaluation. That transition is still under way."
+          ]
+        },
+        {
+          "question": "Has BIND-AI worked with actual biological research data?",
+          "answer": [
+            "Yes, within a defined structural scope. Earlier accepted software releases processed published connectome datasets, which describe connections between neurons, and compared the information available from different sources. That is different from reproducing the physiological activity of those cells. The current electrophysiology research direction has examined published recording metadata and measurement compatibility. Individual recordings have not yet been assessed in the latest experimental sequence."
+          ]
+        },
+        {
+          "question": "Can you describe one result that illustrates why this work matters?",
+          "answer": [
+            "Recent synthetic experiments show that the same averaged voltage information can be consistent with different finer-scale signals. A measurement that appears unambiguous at one resolution may therefore leave genuine uncertainty about what happened at another. The software can quantify that uncertainty within the declared experimental conditions. This is a technical result about the limits of information, not a discovery about the behaviour of a living neuron."
+          ]
+        },
+        {
+          "question": "How do we know the software results are reproducible?",
+          "answer": [
+            "The documented milestone of 6 December 2026 records 1,086 successful local project tests and 29 notebook tests. Two separate hosted CPU runs each passed 78 focused tests and examined 150 measurement-window pairs. Separate calculations and local replay corroborated the results. Those findings support the tested computational behaviour. They do not establish that the models predict real neural recordings or explain biological intelligence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "A research instrument with defined boundaries",
+      "questions": [
+        {
+          "question": "Who could ultimately benefit from BIND-AI?",
+          "answer": [
+            "Computational neuroscientists, neural modelling researchers and engineers investigating adaptive artificial systems are natural potential users. The platform could also support research education by making model assumptions, comparisons and limitations explicit. Its usefulness must be demonstrated through actual research workflows. I do not want to claim that institutions or researchers need the instrument before we have established what it contributes beyond their existing tools."
+          ]
+        },
+        {
+          "question": "Could this work eventually contribute to psychiatric research?",
+          "answer": [
+            "There is a documented non-clinical research direction in computational psychiatry. The idea is to examine competing hypotheses about altered neural dynamics in controlled models. A simulated change in a model is not evidence that a corresponding intervention will benefit a patient. BIND-AI has no validated psychiatric disease model, diagnostic capability or treatment function. Any medical application would require a separate scientific, ethical and regulatory programme."
+          ]
+        },
+        {
+          "question": "Where is the boundary between scientific research and engineering a new AI system?",
+          "answer": [
+            "The two can inform each other, but they have different criteria for success. A model may help explain a limited observation without being useful as an engineering architecture. An artificial system may perform well without accurately representing biology. I want to evaluate those claims separately. If a biological principle inspires an algorithm, that algorithm must earn its place through measurable performance against appropriate alternatives."
+          ]
+        },
+        {
+          "question": "How do you reconcile reproducible research with proprietary intellectual property?",
+          "answer": [
+            "The software is a privately developed asset, but the scientific claims made with it must be open to appropriate examination. Researchers need to know the assumptions, evidence and limitations behind a result. That does not require unrestricted publication of proprietary implementation details. Third-party datasets and scientific publications retain their own rights; their use must be governed separately. Any eventual commercial arrangement must respect those boundaries."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "From simulation to empirical understanding",
+      "questions": [
+        {
+          "question": "What is the ultimate scientific objective of BIND-AI?",
+          "answer": [
+            "I want to develop a virtual research laboratory capable of comparing explicit models of neural behaviour and establishing which predictions survive independent empirical tests. The ambition extends towards learning, plasticity, predictive processing and adaptive behaviour. The long-term goal is not a digital replica of a person, but a better understanding of which modelled processes can explain particular observations and where those explanations fail."
+          ]
+        },
+        {
+          "question": "What would constitute a genuine breakthrough for the project?",
+          "answer": [
+            "A model making a precise prediction about an independent biological observation, with credible alternative models failing to explain that result as well, would be a meaningful advance. It would have to survive scrutiny, appropriate uncertainty analysis and independent replication. Even then, the finding would concern a defined phenomenon, not all forms of intelligence. The strength of a scientific result lies in its evidence, not the breadth of its headline."
+          ]
+        },
+        {
+          "question": "Could BIND-AI lead to a fundamentally different artificial intelligence architecture?",
+          "answer": [
+            "Potentially. I want to investigate whether qualified insights into neural adaptation can inform more robust, efficient or flexible artificial systems. That requires genuine learning experiments, fresh tasks and comparison with conventional alternatives, including simpler non-neural methods. We have not demonstrated general intelligence or superiority over existing AI systems. Those possibilities remain research objectives, not accomplishments."
+          ]
+        },
+        {
+          "question": "What still has to happen before that ambition can be realised?",
+          "answer": [
+            "Suitable physiological data must be qualified for lawful use, measurement definitions must align with the models, and predictions must be assessed against independent observations. Learning and active-inference candidates require their own experiments, followed by replication and appropriate engineering qualification. The documented later phases are a development programme, not an implemented scientific capability. Operational readiness and commercial value also require separate assessment."
+          ]
+        },
+        {
+          "question": "If you had to express the purpose of BIND-AI in one final thought, what would it be?",
+          "answer": [
+            "We can build systems that behave intelligently without necessarily understanding intelligence itself. I want BIND-AI to help us examine that gap. If we can make our explanations more precise, test them against reality and recognise the limits of what they establish, we will have created something useful regardless of whether our original expectations prove correct."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Researcher",
+    "Creator of the Bio-Inspired Neural Dynamics & Active Inference Simulation Platform (BIND-AI)"
+  ],
+  "details": {
+    "Project": "Bio-Inspired Neural Dynamics & Active Inference Simulation Platform",
+    "Portfolio Reference": "TA-IP-077",
+    "Reference name": "Iona",
+    "Intellectual Property": "Proprietary, standalone research software asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation consulted on 11 December 2026; latest documented P3t R7 acceptance dated 6 December 2026. Source basis: README, Ultimate Objectives, Master Development Plan, Post-P10 Research Programme, Claims and Computational Psychiatry Research Direction. Software and scientific validations were not independently rerun for this interview. Biological prediction, clinical use and production readiness remain unestablished."
+}
