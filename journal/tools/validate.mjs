@@ -16,6 +16,7 @@ function validateJournal(data){
  check(mandate.status==="active"&&mandate.individual_confirmation_required===false,"active standing authorization");
  check(count(index,`<p>${issues.length} published issue${issues.length===1?"":"s"}.</p>`)===1,"archive count");
  check(count(rss,"<item>")===issues.length,"RSS count");
+ check(count(index,'<script src="/MyProjects/assets/audio-player.js?v=music4" defer></script>')===1,"landing shared audio player");
  check(count(index,"id=\"latest\"")===1&&count(index,"id=\"archive\"")===1,"landing sections");
  const guids=[...rss.matchAll(/<guid[^>]*>([^<]+)<\/guid>/g)].map(x=>x[1]);
  check(guids.length===issues.length&&new Set(guids).size===issues.length,"unique RSS GUIDs");
@@ -30,7 +31,8 @@ function validateJournal(data){
   const p=i.url.slice(root.length)+"index.html",h=files[p]||"";
   check(count(h,`rel="canonical" href="${i.url}"`)===1&&count(h,"<h1>")===1&&count(h,"<main ")===1,tag("page and canonical"));
   check(h.includes(i.id)&&h.includes(i.title)&&h.includes(i.author)&&h.includes(i.disclosure)&&h.includes(`datetime="${i.published}"`),tag("article metadata"));
-  check(!/<(?:script|form|iframe)\b/i.test(h),tag("static article"));
+  const audioLoader='<script src="/MyProjects/assets/audio-player.js?v=music4" defer></script>';
+  check(count(h,audioLoader)===1&&!/<(?:script|form|iframe)\b/i.test(h.replace(audioLoader,'')),tag("static article with shared audio player only"));
   check(count(index,`href="${link(i.url)}"`)>=2,tag("category/archive links"));
   const cat=index.split(`id="${i.category}"`)[1]?.split("</section>")[0]||"";
   check(cat.includes(`href="${link(i.url)}"`),tag("category placement"));
