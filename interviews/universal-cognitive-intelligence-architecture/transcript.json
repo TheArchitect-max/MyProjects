@@ -1,0 +1,203 @@
+{
+  "ref": "TA-IP-125",
+  "title": "UCIA — The Architecture of Intelligence",
+  "published": "2026-12-11",
+  "summary": "Can the way we organise reasoning, evidence and critical review improve the quality of artificial intelligence?",
+  "introduction": [
+    "A conversation with Harm Booij, creator and architect of UCIA (Honoria), on the organisation of reasoning, the limits of artificial intelligence and the discipline of evidence-based inquiry."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "heading": "The person behind the architecture",
+      "questions": [
+        {
+          "question": "Harm, what prompted you to investigate the architecture of intelligence itself?",
+          "answer": [
+            "What interests me is not simply whether an artificial intelligence system can produce an impressive answer, but whether it can establish why that answer deserves to be trusted. A fluent response can conceal an incorrect assumption, a missing source or a fundamentally unsuitable method. I want to examine whether the way we organise reasoning can improve the quality of the work, independently of the size or reputation of the underlying model. That is the question from which UCIA develops."
+          ]
+        },
+        {
+          "question": "How does your position as an independent software architect influence that approach?",
+          "answer": [
+            "I approach a problem by examining its premises before accepting its proposed solution. If a question contains a mistaken assumption, answering it more efficiently may simply reinforce the mistake. I am interested in developing a structure that can challenge the original formulation, consider alternatives and identify what evidence would justify a decision. Independence gives me room to pursue that approach; it does not exempt the resulting architecture from evaluation."
+          ]
+        },
+        {
+          "question": "Are you trying to create a more intelligent personality, or a more reliable method of inquiry?",
+          "answer": [
+            "The latter. Giving a system an authoritative voice, a prestigious identity or an elaborate description of its abilities does not establish that it reasons better. I want to make the reasoning process more accountable. The ambition is to organise methods, evidence and criticism so that the quality of a conclusion can be examined, rather than accepted on the strength of the personality presenting it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "heading": "From intelligence to accountable reasoning",
+      "questions": [
+        {
+          "question": "What exactly is the Universal Cognitive Intelligence Architecture?",
+          "answer": [
+            "UCIA is a proprietary research and software architecture for investigating evidence-aware, multidisciplinary cognitive workflows. It is designed around the idea that different questions require different methods. A mathematical proof, a historical attribution and a strategic forecast cannot all be assessed by the same standard. The intended architecture selects appropriate methods, records assumptions and evidence, examines disagreements and communicates the limitations of its conclusions. It is not yet a deployed intelligence engine."
+          ]
+        },
+        {
+          "question": "What does the word universal mean in this context?",
+          "answer": [
+            "It refers to the intended breadth of the architecture, not to an ability to solve every problem. I want a common structure for handling questions across disciplines, while preserving the differences between their methods and standards of evidence. A system that ignores those differences in pursuit of a universal answer would undermine its own reliability. The architecture must recognise when a task exceeds its knowledge, resources or authority."
+          ]
+        },
+        {
+          "question": "Why is the architecture organised into cognitive departments?",
+          "answer": [
+            "The eighteen defined departments represent distinct intellectual responsibilities, such as formal reasoning, statistics, historical interpretation and critical review. A future system would invoke only the methods appropriate to the task. This is a division of responsibilities, not a collection of eighteen autonomous minds. The departments are currently specifications, and their operational implementation and contribution to performance still require testing."
+          ]
+        },
+        {
+          "question": "Does UCIA require a new foundation model or multiple AI models working together?",
+          "answer": [
+            "Not necessarily. The proposed architecture could begin with one underlying model and a set of appropriately defined methods. Additional models or parallel specialists should be introduced only if controlled comparisons demonstrate that they improve the outcome at an acceptable cost. Complexity is not evidence of intelligence. Nor does a system instruction confer new training, tools or memory on a model that does not possess them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "The discipline of questioning an answer",
+      "questions": [
+        {
+          "question": "Why distinguish between facts, inferences, hypotheses and recommendations?",
+          "answer": [
+            "Because they make different demands on evidence. A mathematical conclusion depends on its premises and the validity of the proof. A historical claim depends on the source and its interpretation. A recommendation also involves values, priorities and trade-offs. If an artificial intelligence system treats all of these as interchangeable statements of fact, a persuasive answer can become misleading. UCIA is intended to preserve those distinctions throughout the workflow."
+          ]
+        },
+        {
+          "question": "Why does historical intellectual achievement play a role in the project?",
+          "answer": [
+            "The project includes a reference panel of one hundred historical figures across different intellectual traditions and disciplines. The purpose is to investigate documented methods of inquiry and reasoning, not to recreate their personalities or rank their intelligence. Historical achievement does not make every opinion of an individual correct. I want to examine what can legitimately be attributed to their work, and whether specific methods can inform a contemporary architecture."
+          ]
+        },
+        {
+          "question": "What prevents that historical component from becoming an exercise in appealing to authority?",
+          "answer": [
+            "A name must never substitute for evidence. A method attributed to a historical figure needs a defensible source, appropriate context and a clear distinction between the original text and later interpretation. Different editions or translations may change what we can responsibly conclude. Even a well-established attribution does not demonstrate that incorporating the method improves an AI system. That is a separate experimental question."
+          ]
+        },
+        {
+          "question": "Should an intelligence architecture sometimes refuse to reach a conclusion?",
+          "answer": [
+            "Yes. When credible explanations remain unresolved, sources conflict or the relevant evidence is missing, uncertainty is part of the answer. A system should be able to explain what is known, what remains disputed and what would change the assessment. I do not want a majority vote between simulated specialists to turn an unresolved question into a fact. The objective is justified confidence, not confidence at any price."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "heading": "What has been built, and what remains open?",
+      "questions": [
+        {
+          "question": "When did UCIA begin, and how has the project progressed?",
+          "answer": [
+            "The repository was created in November 2026. The early work preserved successive versions of the original concept and established a structured reference corpus. Development then introduced six initial evidence-record specifications, deterministic validation and more detailed historical source controls. The current research phase concerns the qualification of that historical foundation. The operational reasoning architecture remains a subsequent objective, rather than a capability already demonstrated."
+          ]
+        },
+        {
+          "question": "What has the historical research actually established?",
+          "answer": [
+            "The reference panel contains one hundred candidates. Ten have source anchors from two different publishers, and four have received limited primary-text passage examination. Later work records additional edition and access information. None of those candidates has yet been formally admitted under the full historical research criteria. A catalogue entry is not an authenticated original text, and locating a source is not equivalent to examining it."
+          ]
+        },
+        {
+          "question": "How far has the technical validation progressed?",
+          "answer": [
+            "The documented WP5B acceptance in November records 262 successful unit tests, including 52 focused tests, and all 39 independent pre-merge CPU acceptance checks. Earlier unsuccessful attempts were retained, and the repaired candidate passed before the merge. This establishes the tested behaviour of the evidence-intake and alignment software. It does not establish historical truth, source rights or the quality of AI reasoning."
+          ]
+        },
+        {
+          "question": "Why is the historical phase still open after those tests passed?",
+          "answer": [
+            "Because technical validation and historical research answer different questions. A synthetic text-alignment experiment can establish that a computational procedure behaves as specified. It cannot establish that a transcription faithfully represents a particular historical page. No original folio has yet been qualified through that process. The historical phase therefore remains open, and the later model-comparison programme has not yet been executed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "heading": "An architecture for multidisciplinary work",
+      "questions": [
+        {
+          "question": "Who could ultimately benefit from UCIA?",
+          "answer": [
+            "Researchers, engineers, software developers, analysts and people working on complex problems that cross disciplinary boundaries are potential users. For example, an engineering proposal may involve physical feasibility, numerical uncertainty, security and economics. I want a future architecture to recognise those different demands without turning every task into an unnecessarily elaborate exercise. Its practical value must be demonstrated through actual workflows."
+          ]
+        },
+        {
+          "question": "The documentation describes 234 possible applications. Are these functions already available?",
+          "answer": [
+            "No. The catalogue identifies potential applications across eighteen logical departments and provides illustrative design scenarios. It is a structured research agenda, not a list of working products. The proposed uses include research, engineering, software, strategic analysis, creativity and knowledge verification. Each would need its own evidence of utility, reliability and operational feasibility before it could be offered as a capability."
+          ]
+        },
+        {
+          "question": "Could such an architecture replace the judgement of human specialists?",
+          "answer": [
+            "That is not the objective. A system may help formulate questions, expose assumptions, compare sources or examine a calculation. It cannot acquire professional authority merely by assigning a specialist label to a model response. Decisions with serious consequences require appropriate evidence, expertise and accountability. I want to investigate how the architecture can support human judgement without disguising the limits of its competence."
+          ]
+        },
+        {
+          "question": "How do you reconcile an evidence-oriented architecture with private intellectual property?",
+          "answer": [
+            "The implementation is a proprietary research asset. That does not remove the need to make the basis of its claims inspectable. Appropriate evaluation must explain which methods were used, what was tested and where the evidence is insufficient. Historical editions, external sources and underlying model services retain their own rights and conditions. Commercial use, deployment and transfer would require separate assessment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-vision",
+      "heading": "From persuasive answers to justified conclusions",
+      "questions": [
+        {
+          "question": "What is the ultimate research objective of UCIA?",
+          "answer": [
+            "I want to establish whether a disciplined arrangement of reasoning methods, evidence and critical review can produce measurably better cognitive workflows. The goal is not to imitate the minds of exceptional historical individuals, but to investigate whether defensible intellectual methods can be applied systematically to new problems. That ambition needs evidence across different tasks, including situations in which the architecture ought to acknowledge that it does not know."
+          ]
+        },
+        {
+          "question": "How would you establish that UCIA actually improves artificial intelligence?",
+          "answer": [
+            "By comparing it with an unchanged baseline under equivalent conditions. The evaluation must control model versions, access to tools, time and computational budgets. We must measure factual correctness, logical validity, appropriate uncertainty, task completion and safety, rather than relying on how impressive a response sounds. The proposed comparative study has not yet been run; no superiority claim is justified."
+          ]
+        },
+        {
+          "question": "Would better reasoning necessarily constitute artificial general intelligence?",
+          "answer": [
+            "No. Improvement on a set of defined tasks establishes only the improvement demonstrated under those conditions. General intelligence, consciousness and autonomous understanding are different claims, with different evidential requirements. UCIA is a research architecture, not a demonstrated new form of mind. I am more interested in defensible progress than in applying a label that extends beyond the available evidence."
+          ]
+        },
+        {
+          "question": "What needs to happen before UCIA can become a practical research instrument?",
+          "answer": [
+            "The historical research must satisfy its remaining gates, the relevant reasoning methods must be implemented, and controlled comparative evaluations must follow. Evidence retrieval, task routing, security and operational qualification also need to be established. If the approach fails to improve upon a simpler baseline, we must be willing to revise or abandon it. A public product is not yet available."
+          ]
+        },
+        {
+          "question": "If you had to express the purpose of UCIA in one final thought, what would it be?",
+          "answer": [
+            "Intelligence should not be judged solely by its ability to produce an answer, but by its ability to recognise what makes that answer defensible. I want UCIA to investigate the difference between appearing to know and having sufficient reason to conclude. A system that can recognise its own evidential limits may be more useful than one that always sounds certain."
+          ]
+        }
+      ]
+    }
+  ],
+  "credit": [
+    "Harm Booij | TheArchitect max",
+    "Independent Software Developer & Researcher",
+    "Creator of the Universal Cognitive Intelligence Architecture (UCIA)"
+  ],
+  "details": {
+    "Project": "Universal Cognitive Intelligence Architecture",
+    "Portfolio Reference": "TA-IP-125",
+    "Reference name": "Honoria",
+    "Intellectual Property": "Proprietary, standalone research software asset"
+  },
+  "editorialNote": "This written creator interview was prepared from project documentation and approved for publication; it is not a transcript of a conducted interview. Repository documentation and merged PR #13 consulted on 11 December 2026. Source basis: README, Status, Architecture, Departments, Evaluation Protocol, Roadmap and Evidence Policy. PR #13 records the later WP5B acceptance; status documents still describe the earlier candidate. Validations were not independently rerun for this interview. Historical qualification and comparative AI performance remain unestablished."
+}
