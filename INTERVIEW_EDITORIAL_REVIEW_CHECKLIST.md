@@ -1,6 +1,6 @@
 # Interview Editorial Review Checklist
 
-Companion to [Interview Editorial Standard v1.0](INTERVIEW_EDITORIAL_STANDARD.md).
+Companion to [Interview Editorial Standard v1.1](INTERVIEW_EDITORIAL_STANDARD.md).
 
 Use one copy per new interview or substantive revision. This is a review template, not completed acceptance evidence. Record PASS, FAIL, HOLD or N/A and the evidence or rationale for every gate. N/A requires justification. FAIL or HOLD on any mandatory gate prevents publication.
 
@@ -14,6 +14,8 @@ Use one copy per new interview or substantive revision. This is a review templat
 | Source repository revision and consultation date | |
 | Intended audience and central question | |
 | Edition (standard / compact / extended) and reason | |
+| Governing reference comparison (Standard §7.1; FusionLunar final 12 December 2026) | |
+| Q&A word count / estimated reading time / length rationale | |
 | Publication / revision date | |
 | Creator approval reference and date | |
 | Editorial reviewer / review date | |
@@ -32,7 +34,9 @@ Use one copy per new interview or substantive revision. This is a review templat
 | A07 | THE APPLICATION: intended use, audience, constraints and conditional benefits. | |
 | A08 | THE ULTIMATE OBJECTIVE: clear objective and defensible success criteria. | |
 | A09 | THE FINAL QUESTION: distinctive and meaningful, not a slogan. | |
-| A10 | Editorial type, format, length and chapter mapping suit this project. | |
+| A10 | Editorial type, format, length and chapter mapping suit this project; 10–15 minutes preferred, longer or shorter if justified by content. | |
+| A11 | Three distinct project-specific Executive Takeaway points before the first chapter; omission only for an explicitly justified unusually short format. | |
+| A12 | Narrative progression follows the reference: orientation, architecture, evidence and challenge, application and objectives, distinctive final question. | |
 
 ## B. Research integrity and editorial quality
 
@@ -50,6 +54,9 @@ Use one copy per new interview or substantive revision. This is a review templat
 | B10 | No fabricated personal statements, interviews, external endorsements or quotations. | |
 | B11 | Private IP, third-party rights, credentials and confidential material protected. | |
 | B12 | Explicit creator approval of full text and publication scope recorded. | |
+| B13 | Compact, coherent paragraphs; no unnecessary one-sentence blocks, manifesto cadence or repeated rhetorical claims. Exceptions serve clarity. | |
+| B14 | Redundancy removed without losing material facts, technical nuance, conditions, uncertainties, negative results, rights boundaries or acceptance gates. | |
+| B15 | Reference quality achieved without copying FusionLunar's wording, subject-specific conclusions, question count or intellectual character. | |
 
 ## C. Publication and technical integrity
 
@@ -67,6 +74,7 @@ Use one copy per new interview or substantive revision. This is a review templat
 | C10 | No unauthorised audio, commercial changes or runtime changes. | |
 | C11 | Diff scope reviewed, merge recorded and main read-back verified. | |
 | C12 | README/editorial records updated; live publication verification result recorded separately. | |
+| C13 | Executive Takeaway matches canonical transcript and rendered article; reading estimate and index metadata agree with Q&A count. | |
 
 ## D. Acceptance decision
 
