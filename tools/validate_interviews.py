@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
-from build_interviews import EDITORIAL_IDS, EDITORIAL_FUNCTIONS, reading_minutes
+from build_interviews import EDITORIAL_IDS, EDITORIAL_FUNCTIONS, reading_minutes, editorial_only_projects
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,7 +76,11 @@ def validate():
     sources = {p.parent.name: p for p in (ROOT / 'interviews').glob('*/transcript.json')}
     assert sources and set(sources) == {p.parent.name for p in (ROOT / 'interviews').glob('*/index.html')}
     projects = json.loads((ROOT / 'assets/buyer-catalogue.json').read_text())['projects']
-    assert set(sources) <= {p['slug'] for p in projects}
+    standalone_projects = editorial_only_projects(ROOT)
+    assert not {p['slug'] for p in standalone_projects} & {p['slug'] for p in projects}
+    all_projects = projects + standalone_projects
+    assert set(sources) <= {p['slug'] for p in all_projects}
+    assert {p['slug'] for p in standalone_projects} <= set(sources)
     editorial = json.loads((ROOT / 'assets/interview-editorial-register.json').read_text())
     assert not {p['ref'] for p in projects if p['slug'] in sources} & set(editorial['withdrawnRefs'])
     sitemap = [loc.text for loc in ElementTree.parse(ROOT / 'sitemap.xml').iterfind('.//{*}loc')]
@@ -84,7 +88,7 @@ def validate():
     assert index.canonical == SITE + 'interviews/' and sitemap.count(index.canonical) == 1
     # The catalogue title, not the article title or publication date, controls A–Z order.
     expected_groups = {}
-    for project in sorted((p for p in projects if p['slug'] in sources),
+    for project in sorted((p for p in all_projects if p['slug'] in sources),
                           key=lambda p: (p['title'].casefold(), p['slug'])):
         initial = project['title'].strip()[:1].upper()
         letter = initial if 'A' <= initial <= 'Z' else 'Other'
@@ -97,19 +101,24 @@ def validate():
     assert all(href[1:] in index.ids for _, href in index.alphabet_links)
     total_questions = 0
     total_chapters = 0
-    for project in projects:
+    for project in all_projects:
         slug = project['slug']
-        display = Page(ROOT / 'displays/products' / slug / 'index.html')
-        dossier = Page(ROOT / 'projects' / slug / 'index.html')
-        marked = [a['href'] for a in display.anchors if 'data-creator-interview' in a]
-        if slug not in sources:
-            assert not marked and dossier.profile_interview is None, slug
-            continue
+        standalone = project.get('editorialOnly', False)
+        if not standalone:
+            display = Page(ROOT / 'displays/products' / slug / 'index.html')
+            dossier = Page(ROOT / 'projects' / slug / 'index.html')
+            marked = [a['href'] for a in display.anchors if 'data-creator-interview' in a]
+            if slug not in sources:
+                assert not marked and dossier.profile_interview is None, slug
+                continue
         story = json.loads(sources[slug].read_text())
         path = '/MyProjects/interviews/' + slug + '/'
-        assert story['title'] == editorial['titles'][project['ref']], slug
+        assert story['ref'] == project['ref'] and story['details']['Project'] == project['title'], slug
+        expected_title = project['interviewTitle'] if standalone else editorial['titles'][project['ref']]
+        assert story['title'] == expected_title, slug
         assert index.interview_titles.get(path) == story['title'], slug
-        assert marked == [path] and dossier.profile_interview == path, slug
+        if not standalone:
+            assert marked == [path] and dossier.profile_interview == path, slug
         assert path in [a['href'] for a in index.anchors] and path + '#future-vision' in [a['href'] for a in index.anchors], slug
         article = Page(sources[slug].with_name('index.html'))
         info = story.get('editorial')
@@ -123,12 +132,20 @@ def validate():
         assert info['revised'] >= story['published'], slug
         assert any(f'{reading_minutes(story)} min read' in t for t in article.text), slug
         assert all(alias in article.ids for s in story['sections'] for alias in s.get('aliases', [])), slug
-        assert {urlsplit(project['profileUrl']).path, '/MyProjects/project-disciplines.html'} <= {a['href'] for a in article.anchors}, slug
+        article_links = {a['href'] for a in article.anchors}
+        assert '/MyProjects/project-disciplines.html' in article_links, slug
+        if standalone:
+            assert '/MyProjects/project-disciplines.html#' + project['discipline'] in article_links, slug
+            assert not any(h.startswith(('/MyProjects/displays/products/' + slug, '/MyProjects/projects/' + slug)) for h in article_links), slug
+        else:
+            assert urlsplit(project['profileUrl']).path in article_links, slug
         assert article.headings == [story['title']], slug
         assert article.canonical == SITE + 'interviews/' + slug + '/' and sitemap.count(article.canonical) == 1, slug
         assert len(article.ids) == len(set(article.ids)), slug
         links = {a['href'] for a in article.anchors}
-        assert {'/MyProjects/interviews/', urlsplit(project['displayUrl']).path} <= links, slug
+        assert '/MyProjects/interviews/' in links, slug
+        if not standalone:
+            assert urlsplit(project['displayUrl']).path in links, slug
         assert all(href[1:] in article.ids for href in links if href.startswith('#')), slug
         assert {'who','what','when','where','why','future-vision'} <= set(article.ids), slug
         assert not any('#' in t or '*' in t for t in index.text + article.text), slug
@@ -146,7 +163,7 @@ def validate():
                     cursor = article.text.index(paragraph, cursor) + 1
                 total_questions += 1
         assert story['editorialNote'] in article.text[cursor:], slug
-    return dict(interviews=len(sources), questions=total_questions, chapters=total_chapters, projectPairsChecked=len(projects))
+    return dict(interviews=len(sources), questions=total_questions, chapters=total_chapters, projectPairsChecked=len(projects), editorialOnlyInterviews=len(standalone_projects))
 
 
 if __name__ == '__main__':
