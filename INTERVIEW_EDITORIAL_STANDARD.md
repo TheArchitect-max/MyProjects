@@ -1,7 +1,7 @@
 # THE ARCHITECT — Interview Editorial Standard
 
-**Version:** 1.0  
-**Effective date:** 11 December 2026  
+**Version:** 1.1  
+**Effective date:** 12 December 2026  
 **Status:** Owner-approved editorial framework for future interview production and substantive revisions  
 **Scope:** MyProjects creator interviews, across all registered project disciplines  
 **Collection identity:** Conversations on Science, Intelligence, Technology and Creation
@@ -12,7 +12,9 @@ The collection is an independent intellectual publication series, not a series o
 
 The universal editorial quality standard is mandatory; the intellectual character of each interview is unique. The five-W tradition (Who, What, Why, When, Where) remains the conceptual foundation, extended by How, critical examination and the future vision. Do not reduce the conversation to a mechanical questionnaire or force every discipline into identical chapter wording.
 
-The primary reference publications are **Reality as a Question of Scientific Inquiry** (TA-IP-110, URANIA) and **The Invisible Universe** (TA-IP-123, FDSRP). Their evidence-aware approach, accessible questions and distinction between ambition and achievement are reference qualities, not language templates to imitate. FusionLunar illustrates the value of extended technical treatment; OME illustrates concrete organisational applications.
+The governing editorial reference for future interviews is **Engineering Energy Systems Beyond Earth** (TA-IP-057, FusionLunar), in its final 12 December 2026 edition. Its compact prose, evidence discipline, three-point Executive Takeaway and eight-function narrative progression define the primary quality benchmark. Apply these qualities across disciplines without copying its wording, technical subject matter or question count.
+
+**Reality as a Question of Scientific Inquiry** (TA-IP-110, URANIA) and **The Invisible Universe** (TA-IP-123, FDSRP) remain complementary scientific references; OME illustrates concrete organisational applications. Where a reference differs in editorial presentation, this standard and the FusionLunar reference take precedence for prose, information density and reader progression.
 
 ## 2. Editorial responsibilities and disclosure
 
@@ -93,7 +95,31 @@ Use serious professional English, preferably British English for new editorial w
 
 Each interview should have its own opening question, central tension, domain-specific examples, critical exchange and closing thought. Common principles may recur where necessary, but do not copy paragraphs between interviews or merely substitute project names. Review for repeated wording and redundant questions. Explain difficult terms at their first meaningful appearance.
 
-Default format: a substantive, readable standard edition, normally around 20–28 questions and 1,600–2,500 words of question-and-answer text. These are editorial planning ranges, not hard limits. Shorter or extended formats require a reason. Long-form technical editions may exceed them when the material warrants it; for an exceptionally long interview, consider a concise main edition and a separately labelled extended edition without discarding existing material or creating duplicate canonical articles. Do not pad an interview to meet a target.
+Default format: a substantive, readable edition with an estimated Q&A reading time preferably between 10 and 15 minutes. Around 20–28 questions and 1,600–2,500 Q&A words remain useful starting ranges for standard editions, not mandatory targets or limits. Calculate the published reading estimate using the existing 220-words-per-minute Q&A method, rounded up; introductory and source material add reading time. Extended editions may retain more questions and exceed the suggested length when justified by the subject. Neither shorten a necessary argument nor pad the interview to meet a numerical target.
+
+### 7.1 Governing editorial reference and writing rules
+
+The fixed reference snapshot is the [FusionLunar canonical transcript](https://github.com/TheArchitect-max/MyProjects/blob/81ad974ccaca59db2503c6822fcf848c428e84f4/interviews/fusionlunar-energy-systems-engineering-platform/transcript.json) and [matching rendered article](https://github.com/TheArchitect-max/MyProjects/blob/81ad974ccaca59db2503c6822fcf848c428e84f4/interviews/fusionlunar-energy-systems-engineering-platform/index.html) at merge commit `81ad974ccaca59db2503c6822fcf848c428e84f4` (PR #77). The [public article](https://thearchitect-max.github.io/MyProjects/interviews/fusionlunar-energy-systems-engineering-platform/) is the reading reference. Use the pinned snapshot for normative comparison even if the public article later changes.
+
+| Reference characteristic | Recorded result |
+|---|---|
+| Editorial designation | Extended edition; 12 December 2026 revision |
+| Narrative structure | Eight editorial functions, 50 Q&A exchanges |
+| Q&A editing history | 4,644 → 3,965 → 2,816 words |
+| Q&A reading estimate | 22 → 19 → 13 minutes |
+| Executive Takeaway | Three concise, project-specific insights |
+| Evidence boundary | Software and numerical qualification distinguished from physical, hardware and operational evidence; release-state discrepancy and next evidence gate retained |
+
+Apply the following mandatory editorial principles to future interviews and authorised substantive revisions:
+
+1. **Three-point Executive Takeaway.** Place three distinct, concise, project-specific insights before the first chapter of a substantive standard or extended interview. Explain the core problem or distinguishing approach, the strongest documented evidence and its boundary, and the principal decision implication or unresolved challenge. Adapt the emphasis to the discipline; do not imply achievements that have not occurred. For an unusually short format, omission requires an explicit editorial rationale.
+2. **Narrative funnel.** Orient readers through the takeaway and introduction; establish origins, question and architecture (01–03); concentrate documented evidence and serious counterarguments (04–05); then connect applications and objectives to a distinctive closing question (06–08).
+3. **Compact, coherent prose.** Prefer paragraphs of two or three connected sentences where natural. Avoid isolated sentence-per-paragraph sequences, manifesto-like cadence, rhetorical repetition and unnecessary throat-clearing. A short answer, equation, quotation or technically justified list may use a different form. Paragraph rhythm must serve comprehension, not become a mechanical sentence-count rule.
+4. **Information density without loss of meaning.** Remove repeated propositions and filler; consolidate related statements. Preserve every material fact, qualification, condition, uncertainty, negative result, rights boundary and next acceptance gate. Never turn conditional capability into achieved capability or substitute concise phrasing for necessary technical explanation.
+5. **Evidence-led authority.** Use precise technical language and concrete documented results where available; distinguish measured facts, simulation, software tests, empirical evidence and deployment status. Retain the strongest relevant objections and a credible rejection condition. Do not assert external validation or endorsement that has not occurred.
+6. **Project-specific editorial voice.** Use distinct questions, examples, critical reasoning and closing thoughts. The FusionLunar model determines editorial quality, not an identical voice, question inventory, set of conclusions or compulsory length for every subject. Standardise editorial quality, not the intellectual character of the interviews.
+
+The reference is an owner-adopted editorial benchmark, not external journal acceptance, peer review or certification of the underlying science. Its recorded repository verification does not imply full Python regression or independent live-browser verification; those checks were not run for the final refinement.
 
 ## 8. Intellectual property and publication boundaries
 
@@ -142,7 +168,7 @@ Use the companion [editorial review checklist](INTERVIEW_EDITORIAL_REVIEW_CHECKL
 
 ## 12. Baseline and controlled adoption
 
-At adoption, the registered inventory contains 146 projects in 14 primary disciplines: six published interviews, 137 proposed titles and three withdrawn interviews. The six published articles contain 160 Q&A pairs. These counts describe the adoption snapshot, not permanent caps.
+At the original v1.0 adoption on 11 December 2026, the registered inventory contained 146 projects in 14 primary disciplines: six published interviews, 137 proposed titles and three withdrawn interviews. The six published articles contain 160 Q&A pairs. These counts describe the adoption snapshot, not permanent caps.
 
 | Existing publication | Chapters | Questions | Editorial reference |
 |---|---:|---:|---|
@@ -153,7 +179,7 @@ At adoption, the registered inventory contains 146 projects in 14 primary discip
 | Engineering Intelligence That Remembers | 7 | 17 | Engineering and organisational applications |
 | Engineering Energy Systems Beyond Earth | 13 | 47 | Extended engineering edition |
 
-The existing articles remain published in their present approved form. Their legacy structure is not an automatic failure under this prospective standard. The two older interviews (OME and FusionLunar) should receive the explicit documentation-based disclosure and consistent editorial metadata at their next separately authorised substantive review. Consider a compact FusionLunar edition only after editorial approval. Do not remove any of the current text through adoption of this policy.
+The table above records the historical v1.0 adoption snapshot, not current article counts. All six published articles subsequently received the eight-function revision, including OME and FusionLunar. The final FusionLunar refinement of 12 December 2026 is now the governing reference described in section 7.1. Existing articles remain unchanged through adoption of v1.1. Apply the updated rules prospectively and at the next authorised substantive review; do not silently rewrite the other five articles or retrospectively certify them.
 
 The three withdrawn interviews remain withdrawn. The approval of this policy does not authorise their republication, revision of the six published texts, creation of 137 interview bodies, a website redesign or new audio assets. Such work requires its own editorial scope.
 
@@ -166,3 +192,4 @@ This document is the normative editorial standard. The [checklist](INTERVIEW_EDI
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-11 | Formal adoption of the eight-function structure, six editorial modes, critical questioning, evidence boundaries, publication workflow and prospective quality review. |
+| 1.1 | 2026-12-12 | Adopt the pinned final FusionLunar edition as governing editorial reference; establish three-point takeaway, coherent prose, information density, narrative funnel and flexible 10–15 minute reading preference. |
