@@ -23,3 +23,9 @@ The project identity and current source main `ff90a1c25f30be87246dcf7e97b562eb17
 - Final editorial/publication approval for this exact revision and pre-merge gates remain to be closed. This is a draft PR, not published on main. Verify or adjust candidate publication date at release.
 - After validation: merge with expected head SHA, verify main and check live publication separately. Do not mark the checklist fully passed until these actions have actually succeeded.
 - Scope: new article and canonical transcript, index A–Z, project display and dossier links, discipline directory and sitemap, this note and README. No private implementation, audio assets, commercial changes or changes to the existing six articles.
+
+## Final editorial polish — 12 December 2026
+
+- Verified consistent `pull request 71` notation in the canonical transcript and rendered article, including the editorial source note; this was already correct in the repository candidate.
+- Split the section 04 Zenodo passage into separate paragraphs for the successful publisher-record metadata audit and the unexecuted individual-file metadata and original-byte retrieval checks. Wording, Q&A count, evidence scope and reading estimate unchanged.
+- Targeted transcript/HTML parity and exact-change checks PASS. Full validation and publication HOLD remain unchanged.
