@@ -29,3 +29,9 @@ The project identity and current source main `ff90a1c25f30be87246dcf7e97b562eb17
 - Verified consistent `pull request 71` notation in the canonical transcript and rendered article, including the editorial source note; this was already correct in the repository candidate.
 - Split the section 04 Zenodo passage into separate paragraphs for the successful publisher-record metadata audit and the unexecuted individual-file metadata and original-byte retrieval checks. Wording, Q&A count, evidence scope and reading estimate unchanged.
 - Targeted transcript/HTML parity and exact-change checks PASS. Full validation and publication HOLD remain unchanged.
+
+## Publication decision — 12 December 2026
+
+The creator explicitly instructed publication of the final edited interview on the public Interviews page on 12 December 2026. Editorial approval for this version is recorded. Targeted candidate checks passed: ordered canonical transcript/rendered text parity, 24 Q&A pairs, eight chapters, three Executive Takeaways, unique IDs and valid chapter anchors, seven alphabetically grouped entries, project and discipline cross-links, unique sitemap entry, exact ten-file scope and unchanged blob identities for all twelve existing article/transcript files. The approval disclosure is updated accordingly.
+
+The full repository Python validator and browser/accessibility/responsive suite remain NOT RUN (the local execution environment cannot resolve GitHub). The explicit publication instruction is implemented as a scoped static editorial release with these residual verification limitations disclosed; it is not represented as a full technical PASS or a precedent for bypassing software release gates. Live verification is separate and must not be inferred from a merge.
