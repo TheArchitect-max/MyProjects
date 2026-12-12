@@ -274,108 +274,56 @@
         {
           "question": "Does successful software qualification mean the physical energy technologies are validated?",
           "answer": [
-            "Absolutely not.",
-            "This is one of the most important distinctions in the project.",
-            "Software qualification can establish properties of the software.",
-            "Numerical qualification can establish properties of numerical behaviour under defined conditions.",
-            "Neither automatically establishes that a physical technology works.",
-            "FusionLunar does not currently claim demonstrated D–He3 net power, commercial lunar helium-3 extraction, flight-qualified hardware, experimentally validated complete energy systems, certified mission reliability, or a demonstrated commercial Earth-Moon energy economy.",
-            "Those would require different forms of evidence.",
-            "I want the project to make those boundaries explicit rather than allowing one type of success to imply another."
+            "No. Software qualification establishes tested software behaviour; numerical qualification establishes behaviour under defined computational conditions. Neither demonstrates physical feasibility.",
+            "FusionLunar does not currently claim demonstrated D–He3 net power, commercial lunar helium-3 extraction, flight-qualified hardware, experimentally validated complete energy systems, certified mission reliability or a demonstrated commercial Earth-Moon energy economy. Each requires its own evidence."
           ]
         },
         {
           "question": "How do you prevent ambitious research from turning into speculation?",
           "answer": [
-            "By classifying what is actually known.",
-            "A hypothesis can be useful.",
-            "A theoretical result can be useful.",
-            "A simulation can be useful.",
-            "But they should remain what they are.",
-            "One of the project's underlying principles is that an attractive hypothesis does not gain maturity merely because it has been implemented in sophisticated software.",
-            "The software can help investigate the hypothesis.",
-            "It cannot manufacture evidence that does not exist."
+            "Keep hypotheses, theoretical estimates, simulations and observations in their appropriate evidence categories. A sophisticated implementation does not make an attractive hypothesis more mature, and software cannot substitute for missing evidence."
           ]
         },
         {
           "question": "What role does reproducibility play?",
           "answer": [
-            "A central one.",
-            "If an important engineering conclusion cannot be reproduced from its defined inputs and assumptions, confidence in the result is limited.",
-            "Reproducibility also supports review.",
-            "Someone should be able to understand what was evaluated, under which assumptions, using which evidence state, and with which qualification status.",
-            "That does not mean every internal implementation detail must become public.",
-            "A proprietary platform can protect its intellectual property while still producing rigorous, auditable engineering outputs.",
-            "Those two objectives are compatible."
+            "An important engineering conclusion should be reproducible from its defined inputs, assumptions, evidence state and qualification status. A reviewer needs to understand what was evaluated without necessarily receiving the proprietary implementation. Auditable outputs and IP protection are compatible."
           ]
         },
         {
           "question": "How do you think about provenance?",
           "answer": [
-            "Provenance is the history of a result.",
-            "Where did the relevant information come from?",
-            "Which version was used?",
-            "Which assumptions were applied?",
-            "What transformation occurred?",
-            "What qualification state did the result have?",
-            "That history becomes increasingly important when a platform combines scientific data, system assumptions, simulation, uncertainty, and engineering decisions.",
-            "Without provenance, a sophisticated output can become difficult to interrogate.",
-            "With provenance, the decision becomes inspectable."
+            "Provenance records the origin and version of information, the assumptions and transformations applied, and the qualification state of a result. It makes the chain from scientific inputs to engineering decisions inspectable."
           ]
         },
         {
           "question": "Does a cryptographically traceable artifact prove that the engineering is correct?",
           "answer": [
-            "No.",
-            "It can prove important things about identity and integrity.",
-            "It can help establish that an artifact has not changed or that a particular result belongs to a particular evidence state.",
-            "But integrity is not the same as truth.",
-            "A perfectly authenticated incorrect assumption remains an incorrect assumption.",
-            "This is another distinction I want the platform to preserve.",
-            "Engineering confidence requires both integrity and validity."
+            "No. Traceability establishes identity and integrity within the declared evidence chain, not physical truth. An authenticated incorrect assumption remains incorrect; engineering confidence requires both integrity and validity."
           ]
         },
         {
           "question": "How do you handle missing evidence?",
           "answer": [
-            "Explicitly.",
-            "Missing evidence should not disappear into the model.",
-            "If an important parameter is unknown, that uncertainty should remain visible.",
-            "If a value requires extrapolation beyond available measurements, that should matter to the result.",
-            "If an architecture depends critically on a resource whose distribution is uncertain, that dependency should affect the decision.",
-            "The platform should prefer a defensible statement of uncertainty over a false appearance of completeness."
+            "Keep unknown parameters, extrapolation beyond available measurements and uncertain resource distributions explicit. Their influence must carry through to the decision rather than disappear behind a superficially complete numerical result."
           ]
         },
         {
           "question": "What does validation mean within this project?",
           "answer": [
-            "It depends on what is being validated.",
-            "Software validation is different from numerical qualification.",
-            "Numerical qualification is different from comparison with experimental measurements.",
-            "Experimental validation is different from hardware qualification.",
-            "Hardware qualification is different from operational certification.",
-            "Those terms should not be used interchangeably.",
-            "The repository deliberately separates different evidence classes because a successful software test does not establish that an external physical technology is ready for deployment."
+            "Validation is layered: software behaviour, numerical credibility, comparison with experimental measurements, hardware qualification and operational certification. Each layer answers a different question; passing one is not evidence that the next has been satisfied."
           ]
         },
         {
           "question": "Why emphasize that distinction so strongly?",
           "answer": [
-            "Because advanced technology attracts exaggerated language very easily.",
-            "Words such as “validated,” “verified,” “qualified,” and “proven” can sound definitive even when they refer to a narrow test.",
-            "That can create false confidence.",
-            "I would rather state exactly what has been demonstrated and exactly what remains unresolved.",
-            "Credibility comes partly from refusing to claim more than the evidence supports."
+            "Terms such as “validated,” “verified,” “qualified” and “proven” can create false confidence when detached from the scope of a test. Every claim should state what was demonstrated and what remains unresolved."
           ]
         },
         {
           "question": "Is FusionLunar already commercially ready?",
           "answer": [
-            "No.",
-            "It is a developed proprietary engineering platform with substantial software and qualification work behind it, but the broader product roadmap extends significantly beyond the current release.",
-            "Scientific data qualification, technology-specific evidence, integrated architecture comparison, higher-fidelity system coupling, uncertainty and model-risk development, commercial runtime, security, deployment, and eventual whole-product qualification remain part of the planned development path.",
-            "The current software foundation is meaningful.",
-            "It should not be confused with completion of the entire commercial product."
+            "No. The software foundation is developed, but scientific data qualification, technology-specific evidence, integrated architecture comparison, higher-fidelity coupling, uncertainty and model-risk work remain on the roadmap. Commercial runtime, security, deployment and whole-product qualification also remain distinct future gates."
           ]
         }
       ]
@@ -470,114 +418,58 @@
         {
           "question": "Who is FusionLunar ultimately intended to serve?",
           "answer": [
-            "The long-term audience is broader than one scientific discipline.",
-            "Potential users include energy-system engineers, mission designers, researchers, advanced-technology teams, aerospace organizations, infrastructure planners, system architects, technical decision-makers, and organizations evaluating future lunar or cislunar capabilities.",
-            "Different users may approach the same problem from very different directions.",
-            "A physicist may be concerned with the credibility of an energy model.",
-            "A mission architect may care about continuous power and landed mass.",
-            "A logistics specialist may care about replacement burden and resupply.",
-            "A systems engineer may be concerned with interfaces, failure modes, redundancy, and availability.",
-            "A decision-maker may need to understand why one architecture was preferred over another.",
-            "FusionLunar is intended to connect those perspectives without pretending that they are identical."
+            "Potential users include energy-system engineers, mission designers, researchers, aerospace and advanced-technology teams, infrastructure planners, system architects, logistics specialists and technical decision-makers.",
+            "Their priorities differ: physical-model credibility, continuous power, landed mass, resupply, interfaces, failure modes, redundancy and availability. FusionLunar is intended to connect these perspectives without obscuring their differences."
           ]
         },
         {
           "question": "Where do you see FusionLunar being most useful?",
           "answer": [
-            "Its strongest application is where multiple energy architectures must be considered for a defined lunar or cislunar mission.",
-            "That could involve a surface installation, a science outpost, industrial infrastructure, resource-processing activities, logistics nodes, or more complex future infrastructure.",
-            "The exact mission can vary.",
-            "What matters is that energy is not evaluated as an isolated generator.",
-            "It is evaluated as part of the mission architecture."
+            "The strongest intended application is comparison of alternatives for a defined lunar or cislunar mission: a surface installation, science outpost, industrial or resource-processing facility, logistics node or larger infrastructure system. Energy is assessed as part of the mission, not as an isolated generator."
           ]
         },
         {
           "question": "Why include cislunar systems rather than focusing only on the lunar surface?",
           "answer": [
-            "Because future lunar infrastructure is unlikely to exist as an isolated surface problem.",
-            "Transportation, orbital infrastructure, communication, logistics, resource movement, power transfer, servicing, and operational dependencies can extend beyond the surface.",
-            "An energy architecture may therefore have consequences across a larger Earth-Moon operational environment.",
-            "I want the platform to be capable of reasoning at that systems level.",
-            "That does not mean every possible cislunar scenario is already implemented or qualified.",
-            "It means the product direction recognizes that surface energy and surrounding infrastructure are interconnected problems."
+            "Transportation, orbital infrastructure, communication, resource movement, logistics, power transfer and servicing can create dependencies across the Earth-Moon environment. The platform is intended to examine those interconnections; this does not imply that every cislunar scenario is already implemented or qualified."
           ]
         },
         {
           "question": "Could the platform eventually compare geographically different lunar sites?",
           "answer": [
-            "That is a natural long-term application.",
-            "Location changes the engineering problem.",
-            "Illumination conditions, thermal environment, communication geometry, terrain, logistics, resource assumptions, and operational constraints may differ substantially between candidate sites.",
-            "An architecture that performs well under one environment should not automatically be assumed to perform equally well elsewhere.",
-            "The platform should ultimately make those dependencies explicit."
+            "Yes, as a long-term application. Illumination, thermal conditions, communication geometry, terrain, logistics, resource assumptions and operational constraints vary by site. The same architecture may perform differently at another location, so those dependencies must be explicit."
           ]
         },
         {
           "question": "What is the eventual commercial product supposed to become?",
           "answer": [
-            "The long-term direction is a professional engineering and decision platform.",
-            "A user should eventually be able to define a mission, configure candidate architectures, associate evidence and assumptions with those architectures, execute engineering studies, examine uncertainty and sensitivities, compare alternatives, and produce reproducible engineering decision packages.",
-            "The product should support individual technical analysis as well as more structured organizational workflows.",
-            "Future delivery models may include professional hosted access, APIs, enterprise environments, and private deployments where required.",
-            "The proprietary engineering core remains distinct from any public research or educational material."
+            "The intended product is a professional decision environment: define a mission, configure alternatives, attach evidence and assumptions, run studies, examine uncertainty and sensitivities, and produce reproducible decision packages for individual or organisational review.",
+            "Professional hosted access, APIs, enterprise environments and private deployments remain potential delivery models. The proprietary engineering core stays distinct from public research and educational material."
           ]
         },
         {
           "question": "Why not simply make the entire platform open source?",
           "answer": [
-            "Transparency and open source are not the same thing.",
-            "A proprietary engineering platform can be transparent about its assumptions, evidence categories, model domains, validation status, and limitations without publishing its complete implementation.",
-            "Public science should remain public.",
-            "Physical laws do not become proprietary because they are implemented in software.",
-            "Public datasets remain subject to their own rights.",
-            "Published algorithms and standards remain external knowledge.",
-            "The proprietary value lies in how the complete engineering system is constructed, governed, qualified, operated, and turned into a usable decision environment.",
-            "I think that boundary can be maintained responsibly."
+            "Transparency does not require publishing the entire implementation. Assumptions, evidence categories, model domains, qualification status and limitations can be disclosed while the proprietary system remains protected.",
+            "Physical laws, published algorithms and standards remain external knowledge; public datasets retain their own rights. The proprietary value lies in the integration, governance, qualification and operation of the engineering decision environment."
           ]
         },
         {
           "question": "What would you like organizations using FusionLunar to trust?",
           "answer": [
-            "Not that the software is always right.",
-            "That would be an irresponsible promise.",
-            "I would want them to trust the discipline of the process.",
-            "That the platform distinguishes evidence from assumptions.",
-            "That uncertainty is not silently removed.",
-            "That alternative architectures are not intentionally disadvantaged.",
-            "That the qualification state of a result is visible.",
-            "That important limitations remain visible.",
-            "And that a result can be revisited when better evidence becomes available.",
-            "That is a much more useful form of trust."
+            "Users should trust an inspectable process, not a promise of infallibility: evidence and assumptions are distinguished, uncertainty and limitations remain visible, alternatives receive fair treatment, qualification status is explicit, and decisions can be revisited when evidence improves."
           ]
         },
         {
           "question": "Do you see the project contributing to actual lunar infrastructure one day?",
           "answer": [
-            "That is certainly an ambition.",
-            "But there is a large distance between developing engineering software and demonstrating that the software has influenced a successful operational system.",
-            "I do not want to compress those stages rhetorically.",
-            "The appropriate path is incremental.",
-            "Build the software foundation.",
-            "Qualify the numerical behaviour.",
-            "Strengthen the scientific evidence architecture.",
-            "Benchmark models.",
-            "Improve system coupling.",
-            "Evaluate technologies under common constraints.",
-            "Validate where real evidence becomes available.",
-            "Then, if the platform proves valuable in serious engineering environments, operational relevance can follow.",
-            "That sequence matters."
+            "That is an ambition, not an established operational achievement. Software and numerical qualification must be followed by stronger scientific evidence, model benchmarks, improved system coupling and comparable technology studies. Real-world validation and demonstrated usefulness in engineering environments are prerequisites for claiming operational relevance."
           ]
         },
         {
           "question": "What is the broader significance of the project beyond lunar energy?",
           "answer": [
-            "The broader idea is that ambitious engineering needs disciplined uncertainty.",
-            "Many future technologies are evaluated through combinations of theory, simulations, limited experiments, historical data, and assumptions about systems that do not yet exist.",
-            "That creates a strong temptation to collapse possibility into feasibility.",
-            "FusionLunar is an attempt to do the opposite.",
-            "It treats possibility as the beginning of an investigation.",
-            "Feasibility has to be earned through evidence.",
-            "That principle extends well beyond lunar energy."
+            "The broader lesson applies to emerging technologies generally: when theory, simulation, limited experiments and assumptions are combined, possibility must not be confused with feasibility. Disciplined uncertainty allows research to proceed without treating prospective systems as demonstrated ones."
           ]
         }
       ]
@@ -693,7 +585,21 @@
     "standard": "1.0",
     "type": "Engineering Interview",
     "edition": "Extended",
-    "revised": "2026-12-11",
+    "revised": "2026-12-12",
     "disclosure": "Written, AI-assisted creator interview prepared from project documentation at the creator’s request. It is not a transcript of an independently conducted interview."
-  }
+  },
+  "executiveTakeaways": [
+    {
+      "title": "Mission first, technology second.",
+      "text": "Solar, fission, hybrid, beamed-power and future fusion architectures must compete under the same mission requirements, system boundaries and uncertainty assumptions. The preferred option depends on the mission, not the name of the platform."
+    },
+    {
+      "title": "Software qualification is not physical validation.",
+      "text": "Documented regression and numerical evidence support defined software capabilities. They do not establish fusion net power, qualified hardware, certified mission reliability or an operational lunar energy system."
+    },
+    {
+      "title": "Helium-3 is a research pathway, not a proven resource business.",
+      "text": "Its presence in lunar regolith does not demonstrate viable extraction or D–He3 power generation. Resource concentration, recovery, processing energy, logistics and the full power balance still require credible evidence."
+    }
+  ]
 }

@@ -119,3 +119,12 @@
 .article-disclosure{border-left:2px solid var(--accent);padding-left:.8rem;margin:.75rem 0 1.15rem}
 .story-description .story-meta{color:var(--quiet);font-size:.81rem;margin:.35rem 0 .55rem}
 .chapter-anchor{display:block;position:relative;scroll-margin-top:1rem}
+
+/* Optional article-level executive summary; no effect on other interviews. */
+.interview-takeaways { margin: 0 0 2.3rem; padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--rule); border-left: 2px solid var(--accent); background: rgba(210, 182, 137, .035); }
+.interview-takeaways .journal-label { margin-bottom: .85rem; }
+.interview-takeaways ol { margin: 0; padding-left: 1.3rem; color: var(--accent); }
+.interview-takeaways li { padding-left: .35rem; }
+.interview-takeaways li + li { margin-top: .85rem; }
+.interview-takeaways p { margin: 0; font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+.interview-takeaways strong { color: var(--ink); }

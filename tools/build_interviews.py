@@ -207,6 +207,25 @@ def render_section(section):
       </section>'''
 
 
+def render_takeaways(story):
+    items = story.get('executiveTakeaways')
+    if items is None:
+        return ''
+    if (not isinstance(items, list) or len(items) != 3
+            or any(not isinstance(item, dict) or set(item) != {'title', 'text'}
+                   or any(not isinstance(value, str) or not value.strip() for value in item.values())
+                   for item in items)):
+        raise ValueError('Executive Takeaway requires exactly three titled points')
+    rows = '\n'.join(f'              <li><p><strong>{escape(item["title"])}</strong> {escape(item["text"])}</p></li>' for item in items)
+    return f'''          <aside class="interview-takeaways" aria-label="Executive Takeaway">
+            <h2 class="journal-label">Executive Takeaway</h2>
+            <ol>
+{rows}
+            </ol>
+          </aside>
+'''
+
+
 def render_article(project, story, base):
     prefix = urlsplit(base).path
     sections = story['sections']
@@ -236,6 +255,7 @@ def render_article(project, story, base):
     details = '\n'.join(f'<div><dt>{escape(k)}</dt><dd>{escape(v)}</dd></div>' for k, v in story['details'].items())
     credits = '<br>'.join(escape(line) for line in story['credit'])
     chapters = '\n'.join(render_section(s) for s in sections)
+    takeaways = render_takeaways(story)
     content = f'''    <article>
       <header class="article-masthead">
         <nav class="journal-breadcrumb" aria-label="Breadcrumb"><a href="{prefix}interviews/">Interviews</a><span aria-hidden="true">/</span><a href="{display_url}">{project_name}</a></nav>
@@ -250,7 +270,7 @@ def render_article(project, story, base):
         </nav></aside>
         <div class="interview-copy">
           <div class="interview-intro">{paragraphs(story['introduction'])}</div>
-{chapters}
+{takeaways}{chapters}
           <footer class="interview-end">
             <p class="journal-label">About this interview</p>
             <p class="credit">{credits}</p>
