@@ -152,3 +152,7 @@ The owner withdrew the URIIP creator interview from the public interview collect
 ## FusionLunar editorial refinement — 2026-12-12
 
 The existing Extended edition now opens with a three-point Executive Takeaway on mission-first technology comparison, evidence boundaries and helium-3. Eighteen answers in parts 04 and 06 were consolidated without removing any of the 50 questions or eight editorial sections. Q&A word count: 4644 → 3965; reading estimate: 22 → 19 minutes (220 words/minute, rounded up). The optional summary is stored in the canonical transcript and rendered by the website generator. Existing qualification evidence and source note, project identity, publication date, route, legacy anchors and other interviews remain unchanged. No new scientific qualification or independent executable source-project validation is claimed. Targeted in-memory checks passed; full Python and browser regression not run.
+
+### FusionLunar paragraph-level refinement — 2026-12-12
+
+At the owner's request, 26 answers in parts 01, 02, 03, 05 and 07 were consolidated into compact prose paragraphs. The three detailed counterexamples in part 05, parts 04 and 06, the final answer, all 50 questions, eight chapters, Executive Takeaway and source note are unchanged. Q&A length: 3965 → 2816 words; estimated reading time: 19 → 13 minutes at 220 words/minute (rounded up). No new evidence claims or changes to the underlying project. Twelve targeted content and structure checks passed; full Python and live browser tests not run.
