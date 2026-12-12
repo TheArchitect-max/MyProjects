@@ -19,16 +19,16 @@ J0 static foundation accepted. J1 first issue approved and prepared for release;
 6. Assign the next unused immutable issue identifier at publication; use actual publication date. Update article page, index/archive, registry, RSS and sitemap together. No backdating or synthetic approvals.
 7. BUILD → TEST → FIX → VALIDATE → MERGE → VERIFY MAIN → UPDATE DOCUMENTS → NEXT BUILD. Confirm deployed page separately from Git state. Record corrections and release outcome.
 
-## Weekly rhythm
-- Monday: Beyond Assumptions — Question inherited premises and definitions.
-- Tuesday: Engineering Intelligence — Software architecture, engineering and technological reasoning.
-- Wednesday: The Scientific Frontier — Research questions, evidence and falsifiable hypotheses.
-- Thursday: The Human Condition — Human behaviour, institutions and philosophy.
-- Friday: Inside the Architecture — Public-safe reflections on engineering and development.
-- Saturday: Unexplored Possibilities — Alternative concepts and disciplined speculation.
-- Sunday: The Architect's Reflection — Independent intellectual reflection.
+## Editorial disciplines
+- Beyond Assumptions — Question inherited premises and definitions.
+- Engineering Intelligence — Software architecture, engineering and technological reasoning.
+- The Scientific Frontier — Research questions, evidence and falsifiable hypotheses.
+- The Human Condition — Human behaviour, institutions and philosophy.
+- Inside the Architecture — Public-safe reflections on engineering and development.
+- Unexplored Possibilities — Alternative concepts and disciplined speculation.
+- The Architect's Reflection — Independent intellectual reflection.
 
-The rhythm is guidance, not a mandatory topic schedule. Inaugural issue TA-J-0001: The Architecture of Unasked Questions; full-text R1 approval recorded. Future issue numbers are assigned only after mandate and quality clearance. Do not publish a second issue on an already occupied local date; resume on the next calendar date. Keep the calendar and drafts private; do not use a public branch as a private workspace.
+Disciplines are independent of weekdays. Select the most appropriate discipline for the article; never label a discipline with a fixed weekday. Display the actual weekday derived from the recorded publication date, using Europe/Amsterdam, on the latest issue and archive. Inaugural issue TA-J-0001: The Architecture of Unasked Questions; full-text R1 approval recorded. Future issue numbers are assigned only after mandate and quality clearance. Do not publish a second issue on an already occupied local date; resume on the next calendar date. Keep the calendar and drafts private; do not use a public branch as a private workspace.
 
 ## Technical boundaries
 Static public HTML, local CSS and JSON/RSS; no application server, GitHub Actions runtime, database, users, sessions, payment handling or external API. Existing public catalogue hosting is retained for static publishing only. No hosted GitHub workflow or application runtime. An external ChatGPT editorial task may initiate a daily editorial session; it does not serve the website. Its execution and permissions are verified separately. Archive/category sections start on the landing page and can split into stable year/category routes when volume warrants.
