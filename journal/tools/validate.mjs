@@ -12,6 +12,10 @@ function validateJournal(data){
  const link=(url)=>url.slice((root+"journal/").length);
  check(registry.timezone==="Europe/Amsterdam","timezone");
  check(Array.isArray(cats)&&cats.length===7&&new Set(cats.map(c=>c.id)).size===7,"seven unique disciplines");
+ check(cats.every(c=>!Object.hasOwn(c,"day")),"categories independent of weekday");
+ check(!/(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) · Editorial rhythm/.test(index),"no fixed weekday category labels");
+ const weekday=date=>new Intl.DateTimeFormat("en-GB",{weekday:"long",timeZone:"Europe/Amsterdam"}).format(new Date(date+"T12:00:00Z"));
+ for(const match of index.matchAll(/<time datetime="(\d{4}-\d{2}-\d{2})">([^<]+)<\/time>/g)){const [,date,label]=match;check(!Number.isNaN(Date.parse(date))&&label.startsWith(weekday(date)+", "),"landing weekday matches "+date);}
  check(approval.standing_mandate_ref===mandate.mandate_id,"mandate reference");
  check(mandate.status==="active"&&mandate.individual_confirmation_required===false,"active standing authorization");
  check(count(index,`<p>${issues.length} published issue${issues.length===1?"":"s"}.</p>`)===1,"archive count");
