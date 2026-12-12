@@ -4,7 +4,7 @@
 
 ## THE ARCHITECT — Commercial Enterprise Edition
 
-[Enterprise framework](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) presents V1.1 CE2 as a separate commercial licence (22 chapters, 19 assurance controls, 25 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE2-L1 pre-purchase licence](https://drive.google.com/drive/folders/1eOO7Bc_XZ5ohdLsmQjg9Jj0-7jLubWEK?usp=sharing) is available separately. Seller asking price USD 10,000; final checkout price and terms apply. No private master or protected operational material is published here. The Version 1.0 reference e-book remains a distinct reading edition and is due for editorial revision. The current enterprise overview replaces the obsolete ZIP preview in public presentation.
+[Enterprise framework](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) presents V1.1 CE2 as a separate commercial licence (22 chapters, 19 assurance controls, 25 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE2-L1 pre-purchase licence](https://drive.google.com/drive/folders/1eOO7Bc_XZ5ohdLsmQjg9Jj0-7jLubWEK?usp=sharing) is available separately. Seller asking price USD 10,000; final checkout price and terms apply. No private master or protected operational material is published here. This is the sole current commercial framework offering.
 
 ## The Architect's Journal
 
@@ -77,13 +77,9 @@ The 10 December source observation is separate from the 9 December priced offer.
 
 The content gate distinguishes dated source observations, priced scope, hypothetical financial models, actual published interviews and independently unverified claims. See `audits/SECTION_CONTENT_AUDIT_20261210.md` and `tools/validate_section_content.py`. No new asking prices, project maturities, professional rates, owner statements or product capabilities are invented. The site remains a static catalogue; no live deployment acceptance is required.
 
-## THE ARCHITECT · Governance framework and publications
+## THE ARCHITECT · Governance framework
 
-[Governance framework & publications](https://thearchitect-max.github.io/MyProjects/governance-framework.html) adds the creator's professional foundation to the existing public portfolio. The current Commercial Enterprise Edition V1.1 CE2 is separately licensed via Payhip. The Version 1.0 reference e-book at Draft2Digital remains a standalone reading edition, not the current normative framework; editorial revision is recommended. Both sales links are external; the portfolio does not process payments or distribute paid materials. The current enterprise overview and pre-purchase licence replace the obsolete commercial ZIP preview and cover in website presentation. The creator's five professional perspectives are self-reflections, not independent reviews. The December 2026 e-book campaign remains date-gated; final retailer prices govern. No Private Master, paid files or confidential methods are published.
-
-### Publication presentation refinement — 10 December 2026
-
-Historical implementation record (superseded by the current enterprise presentation): the framework page and homepage previously provided a public PDF preview and edition-specific covers. The historical assets remain in the repository but are no longer linked from the current product presentation. The owner-supplied e-book promotion remains date-gated. No paid or private material is distributed. See [refinement record](audits/FRAMEWORK_PUBLICATION_REFINEMENT_20261210.md).
+[Governance framework](https://thearchitect-max.github.io/MyProjects/governance-framework.html) presents the creator's professional foundation. Commercial Enterprise Edition V1.1 CE2 is the sole current framework offering, licensed via Payhip. The current enterprise overview and pre-purchase licence are publicly accessible. The creator's five professional perspectives are self-reflections, not independent reviews. No Private Master, paid files or confidential methods are published. The portfolio does not process orders, payments or purchased-file delivery.
 
 ## Commercial brand independence
 
