@@ -15,30 +15,15 @@
         {
           "question": "Who is Harm Booij, and what led you to develop FusionLunar?",
           "answer": [
-            "I am an independent software developer and researcher working under the identity TheArchitect max.",
-            "My interest in this project began with a broader engineering problem.",
-            "When people discuss future lunar infrastructure, advanced propulsion, fusion energy, helium-3, surface power, or cislunar industry, individual technologies are often discussed in isolation.",
-            "That can be useful for scientific study, but an actual infrastructure decision cannot be made in isolation.",
-            "An energy technology must ultimately function within a system.",
-            "It has to satisfy a mission. It has to survive an environment. It has to interact with storage, power distribution, logistics, deployment, maintenance, redundancy, available resources, operational requirements, and uncertainty.",
-            "I became interested in whether those questions could be brought together within one disciplined engineering environment.",
-            "That became FusionLunar."
+            "I am an independent software developer and researcher working under the identity TheArchitect max. FusionLunar grew out of a broader engineering problem: lunar infrastructure, advanced propulsion, fusion, helium-3 and surface power are often discussed as isolated technologies rather than components of an operational system.",
+            "A viable energy architecture must satisfy mission and environmental requirements while accounting for storage, distribution, logistics, deployment, maintenance, redundancy, resources and uncertainty. I wanted to bring these questions together in one disciplined engineering environment."
           ]
         },
         {
           "question": "Are you primarily approaching the project as a fusion researcher?",
           "answer": [
-            "No.",
-            "Fusion is an important research domain within the project, but FusionLunar should not be understood as software whose purpose is to demonstrate that fusion is preferable.",
-            "That would compromise the decision process before the analysis had even begun.",
-            "My objective is technology-neutral engineering.",
-            "If a solar-and-storage architecture is the strongest solution for a particular mission, the platform should be capable of saying so.",
-            "If fission performs better under another set of constraints, that should be visible.",
-            "If a hybrid architecture offers the most resilient trade-off, the system should be capable of identifying that.",
-            "And if a proposed fusion architecture does not have sufficient evidence, energy balance, resource support, or engineering maturity, then the appropriate result may simply be:",
-            "insufficient evidence.",
-            "That is not a disappointing output.",
-            "It is often a more valuable engineering conclusion than an unjustifiably precise answer."
+            "No. Fusion is an important research domain, but demonstrating its superiority is not the purpose of FusionLunar. Solar with storage, fission or a hybrid may offer the strongest solution under particular mission constraints.",
+            "If a fusion proposal lacks adequate evidence, energy balance, resource support or engineering maturity, the appropriate conclusion may be insufficient evidence. That is more useful than an unjustifiably precise answer."
           ]
         }
       ]
@@ -51,55 +36,27 @@
         {
           "question": "Why does FusionLunar need to exist?",
           "answer": [
-            "Because future off-world energy decisions are systems problems, but discussions about them are often technology problems.",
-            "Those are not the same thing.",
-            "A reactor may have attractive power density, but the complete architecture may introduce deployment, shielding, thermal, maintenance, logistics, or qualification consequences.",
-            "A solar architecture may appear straightforward until energy storage, location, operating continuity, degradation, redundancy, and lunar-night requirements are included.",
-            "A fusion concept may appear attractive at the level of reaction physics while remaining unresolved at the level of complete power balance, fuel supply, conversion systems, maintainability, mass, or experimental evidence.",
-            "A system-level platform forces those interactions into the same conversation.",
-            "That is the reason for FusionLunar."
+            "Off-world energy decisions are systems problems, not merely technology choices. Attractive reactor power density may be offset by shielding, thermal management, deployment, maintenance, logistics or qualification requirements.",
+            "Solar must account for storage, location, operating continuity, degradation, redundancy and lunar night. Fusion must address full power balance, fuel supply, conversion, maintainability, mass and experimental evidence. FusionLunar brings these interactions into a common engineering context."
           ]
         },
         {
           "question": "Why not simply use separate specialist tools for each technology?",
           "answer": [
-            "Specialist tools are important and in many cases indispensable.",
-            "FusionLunar is not intended to replace specialist scientific software.",
-            "The problem arises when the output of several specialist domains must become one architecture decision.",
-            "Different tools may use different assumptions, maturity standards, uncertainty conventions, and system boundaries.",
-            "One model may optimize a physical subsystem while another assumes an ideal interface around it.",
-            "Those local optimizations do not automatically produce a globally viable system.",
-            "FusionLunar is intended to provide the systems-engineering layer in which those contributions can be interpreted under a common decision framework."
+            "Specialist scientific tools are indispensable; FusionLunar is not intended to replace them. Their outputs may rely on different assumptions, uncertainty conventions, maturity standards and system boundaries, including idealised interfaces. Local subsystem optimisation does not guarantee a viable complete system.",
+            "The proposed systems-engineering layer interprets those contributions within a common decision framework."
           ]
         },
         {
           "question": "Why is technology neutrality so important?",
           "answer": [
-            "Because otherwise the software becomes an argument disguised as an engineering tool.",
-            "If the purpose of the system is to prove that a particular technology wins, then assumptions can gradually be selected in ways that support that result.",
-            "That may happen deliberately or unconsciously.",
-            "I want the platform to resist that tendency.",
-            "A credible engineering environment should be capable of disproving the hypothesis that motivated the investigation.",
-            "Fusion should be allowed to lose.",
-            "Solar should be allowed to lose.",
-            "Fission should be allowed to lose.",
-            "A hybrid should be allowed to lose.",
-            "And sometimes every current option may remain inadequately supported.",
-            "That intellectual independence is fundamental to the project."
+            "A platform designed to prove that one technology wins risks selecting assumptions to support that conclusion, deliberately or otherwise. A credible investigation must be capable of disproving its motivating hypothesis: fusion, solar, fission and hybrids must all be allowed to lose. Sometimes no option is adequately supported."
           ]
         },
         {
           "question": "Why place so much emphasis on uncertainty?",
           "answer": [
-            "Because a deterministic number can create an illusion of certainty.",
-            "Future lunar infrastructure inevitably involves uncertain parameters.",
-            "Some uncertainty arises from physical measurements.",
-            "Some comes from environmental variability.",
-            "Some comes from incomplete engineering definition.",
-            "Some comes from resource estimates, lifetime assumptions, maintenance models, logistics, failure rates, technology maturity, or extrapolation beyond validated conditions.",
-            "If the architecture ranking changes significantly when a plausible parameter changes, that matters.",
-            "The decision-maker should know that.",
-            "A platform that only reports nominal performance can hide the most important characteristic of the decision: its fragility."
+            "Nominal performance can conceal a fragile decision. Uncertainty arises from measurements, environmental variability, incomplete engineering definitions, resource estimates, lifetime, maintenance, logistics, failure rates, maturity and extrapolation beyond validated conditions. If a plausible parameter change reverses the architecture ranking, the decision-maker must know."
           ]
         }
       ]
@@ -116,134 +73,62 @@
         {
           "question": "What exactly is the FusionLunar Energy Systems Engineering Platform?",
           "answer": [
-            "FusionLunar is a proprietary engineering and research platform for the design, simulation, qualification, comparison, and audit of lunar and cislunar energy-system architectures.",
-            "The fundamental idea is that competing energy technologies should be examined under a common mission and engineering context.",
-            "That may include architectures based on solar generation and storage, fission, hybrid systems, orbital or beamed power, future fusion concepts, and other technologies that can satisfy a common engineering interface.",
-            "The objective is not merely to calculate how much power something produces.",
-            "The objective is to understand the consequences of choosing that architecture.",
-            "How much mass must be delivered?",
-            "Can continuous power be maintained?",
-            "How much storage is required?",
-            "What happens during extended low-generation periods?",
-            "What are the logistics implications?",
-            "How dependent is the architecture on local resources?",
-            "How much redundancy is required?",
-            "How sensitive is the result to uncertain assumptions?",
-            "How mature is the evidence supporting the conclusion?",
-            "Those questions are much closer to real engineering decisions."
+            "FusionLunar is a proprietary engineering and research platform for designing, simulating, qualifying, comparing and auditing lunar and cislunar energy architectures under common mission constraints. Its purpose extends beyond power output to the consequences of selecting an architecture.",
+            "Relevant questions include delivered mass, continuous power, storage and extended low-generation periods, logistics, local-resource dependence, redundancy, sensitivity and evidence maturity."
           ]
         },
         {
           "question": "So it is more than a simulation tool?",
           "answer": [
-            "That is the intention.",
-            "Simulation is necessary, but simulation alone is not sufficient.",
-            "A simulation can produce a highly precise numerical result based on weak assumptions.",
-            "It can produce a detailed answer using uncertain inputs.",
-            "It can even be internally consistent while remaining inappropriate for the real system being studied.",
-            "That is why FusionLunar is being developed around a broader chain of reasoning.",
-            "At a high level, I think of that chain as:",
-            "mission requirements → candidate architectures → evidence → models → simulation → uncertainty → qualification → comparison → engineering decision",
-            "Every stage matters.",
-            "The final number is not the entire result.",
-            "The reasoning that produced it is part of the result."
+            "That is the intention. A precise, internally consistent simulation can still depend on weak assumptions or an inappropriate model. FusionLunar is being developed to connect mission requirements, candidate architectures, evidence, models, simulation, uncertainty, qualification, comparison and the engineering decision. The reasoning behind the result matters as much as the result itself."
           ]
         },
         {
           "question": "What types of energy architectures should eventually be comparable within the platform?",
           "answer": [
-            "The system is intended to remain technology-neutral.",
-            "Examples include lunar surface solar with energy storage, regenerative storage systems, nuclear fission, solar-fission hybrids, orbital or beamed-power concepts, and future fusion architectures.",
-            "D–He3 fusion is relevant because of its historical association with lunar resource concepts, but it does not receive privileged status.",
-            "Other technologies can also be introduced where their engineering assumptions and evidence can be represented appropriately.",
-            "The important principle is that different architectures should be compared under consistent mission constraints rather than under selectively favorable assumptions."
+            "Candidate architectures include lunar solar with storage, regenerative storage, nuclear fission, solar-fission hybrids, orbital or beamed power and future fusion concepts. D–He3 is relevant to lunar resource research, but receives no privileged status. Other technologies may be introduced where their assumptions and evidence can be represented under consistent mission constraints."
           ]
         },
         {
           "question": "What does “evidence-governed” mean in this context?",
           "answer": [
-            "It means that important engineering claims should not float independently from their basis.",
-            "A result should be traceable to the assumptions, data, model domain, uncertainty, and qualification status that support it.",
-            "For example, there is an important difference between a measured quantity, a value reproduced from a published source, a simulated result, a theoretical estimate, and a hypothesis.",
-            "Those categories should not silently collapse into one another.",
-            "The same applies to missing information.",
-            "Unknown should remain unknown.",
-            "It should not quietly become zero merely because zero is computationally convenient.",
-            "I consider that distinction essential when dealing with ambitious technologies."
+            "Engineering claims must remain traceable to their data, assumptions, model domain, uncertainty and qualification status. Measurements, published-source values, simulations, theoretical estimates and hypotheses are distinct evidence categories. An unknown parameter must not quietly become zero for computational convenience."
           ]
         },
         {
           "question": "The name FusionLunar naturally raises the question of lunar helium-3. How important is D–He3 to the project?",
           "answer": [
-            "It is an important research pathway, but it is not the project's predetermined conclusion.",
-            "D–He3 fusion is interesting because it connects nuclear physics, plasma engineering, resource questions, lunar extraction, processing, logistics, power conversion, and infrastructure.",
-            "That makes it a particularly demanding systems problem.",
-            "But its conceptual appeal does not establish feasibility.",
-            "The relevant nuclear data, plasma conditions, complete power balance, lunar resource evidence, extraction requirements, system mass, conversion losses, recirculating power, logistics, and uncertainty all have to be examined.",
-            "The platform must remain capable of concluding that the evidence is insufficient or that another architecture is preferable."
+            "D–He3 is a research pathway linking nuclear and plasma physics with lunar extraction, processing, logistics, power conversion and infrastructure. Its feasibility depends on nuclear data, plasma conditions, complete power balance, resource evidence, extraction requirements, system mass, conversion losses, recirculating power and uncertainty. The outcome may favour another architecture or remain inconclusive."
           ]
         },
         {
           "question": "Do you expect the Moon to become an important source of helium-3?",
           "answer": [
-            "That is a question requiring evidence, not a premise I want to embed in the platform.",
-            "The existence of helium-3 in lunar regolith and the practical engineering case for industrial extraction are very different claims.",
-            "Resource concentration, geographic variation, excavation requirements, processing energy, throughput, equipment lifetime, logistics, and downstream fusion requirements all matter.",
-            "A resource can exist without being economically or energetically useful.",
-            "FusionLunar should help make that distinction explicit."
+            "That requires evidence. The presence of helium-3 in lunar regolith does not establish practical industrial extraction. Concentration, geographic variability, excavation, processing energy, throughput, equipment lifetime, logistics and downstream fusion requirements determine whether a resource is energetically or economically useful."
           ]
         },
         {
           "question": "What would a credible fusion evaluation eventually require?",
           "answer": [
-            "A complete chain.",
-            "Credible nuclear data.",
-            "Well-defined reaction and plasma models.",
-            "A realistic power balance.",
-            "Explicit auxiliary and recirculating power.",
-            "Conversion efficiency.",
-            "Thermal management.",
-            "Fuel and resource requirements.",
-            "System mass.",
-            "Reliability.",
-            "Maintenance.",
-            "Deployment.",
-            "Operational conditions.",
-            "Uncertainty.",
-            "And appropriate experimental evidence.",
-            "If one part of that chain is speculative, the final claim should retain that limitation."
+            "A credible evaluation needs nuclear data, defined reaction and plasma models, full power balance including auxiliary and recirculating power, conversion efficiency and thermal management. It also needs fuel and resource requirements, system mass, reliability, maintenance, deployment, operating conditions, uncertainty and appropriate experimental evidence. Speculation in any link must remain visible in the final claim."
           ]
         },
         {
           "question": "What makes architecture comparison difficult?",
           "answer": [
-            "Technologies are often optimized around different strengths.",
-            "Solar may perform extremely well in one environment but require substantial storage or geographic adaptation in another.",
-            "Fission can provide continuous power but introduces its own engineering and deployment considerations.",
-            "Beamed power changes where generation and consumption occur but introduces transmission, pointing, infrastructure, and efficiency questions.",
-            "Fusion could offer significant long-term advantages if the necessary physics and engineering become supportable, but its current evidence maturity is fundamentally different from mature technologies.",
-            "A fair comparison cannot simply place one headline metric beside another.",
-            "The system boundary has to be consistent."
+            "Technologies have different strengths and constraints: solar may require storage or geographic adaptation; fission offers continuous power but poses deployment and engineering challenges; beamed power introduces transmission, pointing, infrastructure and efficiency considerations. Fusion's potential depends on unresolved physics and engineering, with a different evidence maturity from established options. Comparisons require consistent system boundaries, not isolated headline metrics."
           ]
         },
         {
           "question": "Which comparison dimensions matter most?",
           "answer": [
-            "That depends on the mission, but important dimensions include continuous-power capability, landed mass, storage requirements, deployment burden, logistics, maintenance, redundancy, reliability, failure sensitivity, resource dependence, uncertainty, evidence maturity, and qualification status.",
-            "Cost may also become important, but economic outputs must have explicit boundaries and credible assumptions.",
-            "There is no universal single metric that determines the best architecture.",
-            "The preferred solution depends on the mission."
+            "Relevant dimensions include continuous power, landed mass, storage, deployment, logistics, maintenance, redundancy, reliability, failure sensitivity, resource dependence, uncertainty and evidence maturity or qualification. Economic outputs require explicit boundaries and credible assumptions; the relative importance of each dimension depends on the mission."
           ]
         },
         {
           "question": "Does that mean FusionLunar will simply generate one score for every technology?",
           "answer": [
-            "That would be too simplistic.",
-            "Reducing a complex engineering trade space to one opaque score can hide more than it reveals.",
-            "Different stakeholders may legitimately assign different importance to mass, resilience, cost, maintenance, technology maturity, or resource dependence.",
-            "I am more interested in transparent trade spaces.",
-            "A decision should be understandable.",
-            "The user should be able to see why an architecture performs well, where it performs poorly, and which assumptions dominate the result."
+            "A single opaque score can hide trade-offs. Stakeholders may assign different weights to mass, resilience, cost, maintenance, maturity and resource dependence. Transparent comparisons should explain strengths, weaknesses and the assumptions that dominate a result."
           ]
         }
       ]
@@ -339,52 +224,25 @@
         {
           "question": "How important are negative results?",
           "answer": [
-            "Extremely important.",
-            "A serious engineering platform should be capable of telling the user that an architecture does not satisfy its requirements.",
-            "It should also be able to identify cases where the evidence is too weak to justify a conclusion.",
-            "That can be more useful than producing another optimized answer.",
-            "If a fusion concept fails a complete power balance, that matters.",
-            "If a resource assumption dominates the outcome but is poorly supported, that matters.",
-            "If a conventional architecture remains superior under the stated mission, that matters.",
-            "Engineering should expose those outcomes rather than protect the original idea."
+            "Negative results expose architectures that fail mission requirements or lack sufficient evidence. A failed full power balance, poorly supported dominant resource assumption or superior conventional option is useful engineering information. The platform should reveal those outcomes rather than protect the original concept."
           ]
         },
         {
           "question": "How important is intellectual independence in FusionLunar?",
           "answer": [
-            "It is fundamental.",
-            "An engineering project should be allowed to challenge the assumptions on which it was founded.",
-            "That includes my own assumptions.",
-            "If a study shows that a more conventional architecture is better than a sophisticated one, I do not consider that a failure of the research.",
-            "I consider it useful information.",
-            "Likewise, if an apparently attractive concept depends on uncertain resource assumptions or unrealistic operating conditions, the software should expose that weakness.",
-            "The goal is not to defend an idea.",
-            "The goal is to improve the decision."
+            "The platform must challenge its founding assumptions, including mine. If a conventional architecture performs better, or an ambitious concept relies on uncertain resources or unrealistic operating conditions, that is useful information. The goal is to improve the decision, not defend the idea."
           ]
         },
         {
           "question": "How do you avoid confusing complexity with quality?",
           "answer": [
-            "By requiring complexity to justify itself.",
-            "A more detailed model is not automatically a better model.",
-            "A larger simulation is not automatically a more credible simulation.",
-            "More parameters can create more uncertainty rather than less.",
-            "The appropriate level of complexity depends on the question being asked and the evidence available to support the model.",
-            "I want FusionLunar to become sophisticated where sophistication adds engineering value, not merely because additional complexity is technically possible."
+            "Complexity must justify itself. Additional detail, simulation scale and parameters can increase uncertainty without improving credibility. Model complexity should match the question and supporting evidence, adding sophistication only where it contributes engineering value."
           ]
         },
         {
           "question": "If future evidence proves that some of your original assumptions were wrong, would that undermine the project?",
           "answer": [
-            "No.",
-            "If the platform is working properly, it should be designed to accommodate that.",
-            "Scientific and engineering knowledge changes.",
-            "Measurements improve.",
-            "Technology matures.",
-            "Some concepts fail.",
-            "New architectures appear.",
-            "A useful decision platform must be capable of incorporating new evidence and revisiting previous conclusions.",
-            "A system that can only preserve its original conclusions is not an evidence-governed system."
+            "No. Measurements improve, technologies mature, concepts fail and new architectures emerge. An evidence-governed decision platform must incorporate new information and revisit previous conclusions rather than preserve its initial assumptions."
           ]
         },
         {
@@ -485,72 +343,37 @@
         {
           "question": "When would you consider FusionLunar genuinely mature?",
           "answer": [
-            "When its most important decisions can be supported by evidence appropriate to those decisions.",
-            "That requires several maturity layers.",
-            "The software itself must be reliable.",
-            "The numerical methods must be credible.",
-            "Scientific datasets must be traceable and appropriate to their domains.",
-            "Physical models must be compared with evidence.",
-            "Uncertainty must be represented rather than hidden.",
-            "Architecture comparisons must remain consistent.",
-            "The commercial product must also satisfy security, reproducibility, deployment, and operational requirements.",
-            "Eventually, where physical or hardware claims are made, those claims require experimental or hardware evidence.",
-            "Maturity is not one checkbox.",
-            "It is a chain."
+            "Maturity means supporting each decision with appropriate evidence: reliable software, credible numerical methods, traceable domain-appropriate datasets, physical-model comparisons, explicit uncertainty and consistent architecture comparisons. A commercial product also requires security, reproducibility, deployment and operational readiness. Physical and hardware claims need corresponding experimental or hardware evidence."
           ]
         },
         {
           "question": "What is the project's North Star?",
           "answer": [
-            "The North Star is straightforward to state, even though it is difficult to achieve:",
-            "Build an evidence-governed, technology-neutral engineering and decision platform that can determine which lunar or cislunar energy architecture is technically supportable for a given mission, under explicit constraints, uncertainty, logistics, reliability, and evidence—and explain exactly why.",
-            "That is the direction against which I evaluate the project.",
-            "Not whether the software becomes larger.",
-            "Not whether it produces impressive visualizations.",
-            "Not whether a particular technology wins.",
-            "The question is whether it improves the quality and defensibility of the engineering decision."
+            "Build an evidence-governed, technology-neutral engineering and decision platform that determines which lunar or cislunar energy architecture is technically supportable for a given mission under explicit constraints, uncertainty, logistics, reliability and evidence—and explains why. The measure of progress is decision quality and defensibility, not software size, visualisation or a winning technology."
           ]
         },
         {
           "question": "Why is that the North Star rather than “make fusion viable”?",
           "answer": [
-            "Because software cannot make a physical technology viable by declaration.",
-            "If fusion becomes a superior architecture under a credible set of future conditions, the platform should identify that.",
-            "But if the evidence says otherwise, the platform should identify that too.",
-            "The scientific and commercial value comes from trustworthy discrimination between alternatives.",
-            "If FusionLunar were designed to produce one preferred answer, it would lose much of its purpose."
+            "Software cannot make fusion physically viable by declaration. If credible conditions favour fusion, the platform should identify that; if they do not, it should say so. Scientific and commercial value lies in trustworthy discrimination between alternatives, not a predetermined outcome."
           ]
         },
         {
           "question": "What single question should the mature platform ultimately answer?",
           "answer": [
-            "Something close to this:",
-            "Given this mission, this location, this power demand, this operational lifetime, these logistics constraints, this uncertainty, and the evidence currently available—which energy architecture is defensible, which is not, and what new evidence could change that decision?",
-            "That question contains much of the project's purpose."
+            "Given this mission, location, power demand, operating lifetime, logistics constraints, uncertainty and available evidence, which energy architecture is defensible, which is not, and what new evidence could change the decision?"
           ]
         },
         {
           "question": "What is your ultimate ambition for FusionLunar?",
           "answer": [
-            "My ultimate ambition is to create a serious engineering environment for reasoning about energy infrastructure beyond Earth.",
-            "I want a system in which advanced ideas can be investigated without receiving special treatment simply because they are ambitious.",
-            "I want established technologies to be challenged under the same conditions.",
-            "I want uncertainty to remain visible.",
-            "I want assumptions to remain traceable.",
-            "I want evidence quality to influence confidence.",
-            "I want negative results to remain acceptable.",
-            "And I want the final engineering decision to be reproducible and explainable.",
-            "If the platform eventually helps an engineer distinguish between an attractive concept and a defensible architecture, then it will be doing something valuable."
+            "My ambition is an engineering environment where advanced and established technologies face the same scrutiny. Assumptions remain traceable, uncertainty visible, evidence quality determines confidence, negative results are acceptable and decisions are reproducible and explainable. The value lies in distinguishing an attractive concept from a defensible architecture."
           ]
         },
         {
           "question": "What would distinguish success from simply having a very sophisticated simulation platform?",
           "answer": [
-            "Decision quality.",
-            "A sophisticated simulator may produce enormous quantities of data.",
-            "That does not automatically make the engineering decision better.",
-            "Success would mean that FusionLunar helps users understand the architecture trade space, identify dominant uncertainties, challenge weak assumptions, compare alternatives consistently, and determine what evidence is still required.",
-            "The platform should reduce unjustified confidence rather than manufacture it."
+            "Decision quality, not data volume. Success would mean users can understand trade-offs, identify dominant uncertainties, challenge assumptions, compare alternatives consistently and determine what evidence is still required. The platform should reduce unjustified confidence rather than manufacture it."
           ]
         }
       ]
