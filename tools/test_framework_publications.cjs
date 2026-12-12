@@ -13,7 +13,7 @@ function check(name,condition){assert.ok(condition,name);count++;console.log('PA
 const {active,start,end}=require('../assets/framework-publications.js');
 for(const [name,time,want] of [['before',start-1,false],['start',start,true],['during',Date.parse('2026-12-20T12:00:00+01:00'),true],['last ms',end-1,true],['expiry',end,false],['after',end+1,false],['invalid',NaN,false]])check('date '+name,active(time)===want);
 new vm.Script(main);new vm.Script(js);check('script syntax',true);
-check('both links and editions',page.includes('https://draft2digital.com/book/4546957')&&page.includes('https://payhip.com/b/S8cYg')&&page.includes('Professional Reference Edition')&&page.includes('Complete Professional Edition'));
+check('both links and editions',page.includes('https://draft2digital.com/book/4546957')&&page.includes('https://payhip.com/b/S8cYg')&&page.includes('Professional Reference Edition')&&page.includes('Commercial Enterprise Edition V1.1 CE2'));
 check('public boundary',page.includes('not independent reviews')&&page.includes('Private Master Edition is not offered')&&!page.includes('.zip"'));
 check('campaign hidden by default',page.includes('data-framework-sale hidden')&&main.includes('data-framework-sale hidden'));
 check('no duplicated date rules',!main.includes('2027-01-01T00:00:00+01:00'));
@@ -34,5 +34,9 @@ check('five-page PDF structure',pdf.subarray(0,5).toString()==='%PDF-'&&(pdf.toS
 check('direct public preview access',page.includes('/MyProjects/'+pdfPath+'" download')&&main.includes(pdfPath+'" download'));
 check('edition-specific cover files',['professional-cover.svg','reference-cover.svg'].every(name=>{const x=read('assets/publications/'+name);return x.includes('<svg')&&x.includes('VERSION 1.0')&&page.includes(name)&&!/<script|<foreignObject|https?:\/\/(?!www\.w3\.org\/2000\/svg)/i.test(x)}));
 check('complete package and standalone edition comparison',page.includes('id="compare-title"')&&page.includes('The complete package does not require a separate e-book purchase.'));
+const enterprise=read('enterprise-framework.html');
+check('enterprise commercial route',enterprise.includes('https://payhip.com/b/S8cYg')&&enterprise.includes('CE2-L1')&&enterprise.includes('$10,000')&&enterprise.includes('19 assurance controls')&&enterprise.includes('25 governance templates'));
+check('enterprise homepage and sitemap',main.includes('enterpriseFrameworkIntroduction()')&&home.includes('enterprise-framework.html')&&gen.includes("BASE+'enterprise-framework.html'")&&map.split('<loc>https://thearchitect-max.github.io/MyProjects/enterprise-framework.html</loc>').length===2);
+check('no obsolete Payhip asking price',!page.includes('$99.00')&&!enterprise.includes('$99.00'));
 check('sale banners hidden until authorized date',(page.match(/data-framework-sale hidden/g)||[]).length===2);
 console.log(count+' publication checks passed');

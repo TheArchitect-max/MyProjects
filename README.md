@@ -2,6 +2,10 @@
 
 [Open the acquisition portfolio](https://thearchitect-max.github.io/MyProjects/). The navigation sections provide access to professional services, the collection, individual project displays, portfolio thesis, qualifications, financial method, sources and acquisition process.
 
+## THE ARCHITECT — Commercial Enterprise Edition
+
+[Enterprise framework](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) presents V1.1 CE2 as a separate commercial licence (22 chapters, 19 assurance controls, 25 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE2-L1 pre-purchase licence](https://drive.google.com/drive/folders/1eOO7Bc_XZ5ohdLsmQjg9Jj0-7jLubWEK?usp=sharing) is available separately. Seller asking price USD 10,000; final checkout price and terms apply. No private master or protected operational material is published here. The Version 1.0 reference e-book and its public preview remain distinct.
+
 ## The Architect's Journal
 
 [The Architect's Journal](https://thearchitect-max.github.io/MyProjects/journal/) is the independent English-language editorial section. See the [public editorial foundation](journal/README.md), [style standard](journal/editorial/STYLE.md), [phased roadmap](journal/editorial/ROADMAP.md) and [issue contract](journal/editorial/ISSUE-CONTRACT.md). The inaugural issue, [The Architecture of Unasked Questions](https://thearchitect-max.github.io/MyProjects/journal/articles/2026/12/11/the-architecture-of-unasked-questions/), is approved for release; future qualifying issues are released under the owner's [standing editorial mandate](journal/editorial/MANDATE.json), subject to documented quality and confidentiality checks. Private drafts and research notes stay outside this public repository.
