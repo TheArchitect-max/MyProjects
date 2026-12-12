@@ -47,6 +47,45 @@
   ],
   "issues": [
     {
+      "id": "TA-J-0002",
+      "slug": "the-engineering-of-independence",
+      "title": "The Engineering of Independence",
+      "deck": "Why technological independence is not merely a question of ownership, but a fundamental architectural decision.",
+      "published": "2026-12-12",
+      "revised": null,
+      "category": "engineering-intelligence",
+      "author": "Harm Booij",
+      "url": "https://thearchitect-max.github.io/MyProjects/journal/articles/2026/12/12/the-engineering-of-independence/",
+      "disclosure": "AI-assisted editorial essay, published under the author's standing editorial mandate.",
+      "approval_ref": "TA-J-MANDATE-20261211-V1",
+      "revision": "R1",
+      "release_record": "journal/editorial/releases/TA-J-0002-R1.json",
+      "sources": [
+        {
+          "title": "Architectural Principles of the Internet (RFC 1958), June 1996",
+          "url": "https://datatracker.ietf.org/doc/html/rfc1958",
+          "accessed": "2026-12-12"
+        },
+        {
+          "title": "Reproducible Builds — Definitions",
+          "url": "https://reproducible-builds.org/docs/definition/",
+          "accessed": "2026-12-12"
+        },
+        {
+          "title": "NIST SP 800-218, Secure Software Development Framework (SSDF) Version 1.1, February 2022",
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "accessed": "2026-12-12"
+        }
+      ],
+      "artwork": {
+        "path": "journal/assets/art/ta-j-0002.svg",
+        "alt": "Three separate architectural supports carry an illuminated span; one support is visibly detached, suggesting replaceability.",
+        "credit": "THEARCHITECT_MAX / AI-assisted original vector illustration",
+        "rights": "Original vector illustration created for this issue; no external assets used.",
+        "illustrative": true
+      }
+    },
+    {
       "id": "TA-J-0001",
       "slug": "the-architecture-of-unasked-questions",
       "title": "The Architecture of Unasked Questions",

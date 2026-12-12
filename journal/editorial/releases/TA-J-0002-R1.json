@@ -1,0 +1,36 @@
+{
+  "issue_id": "TA-J-0002",
+  "revision": "R1",
+  "date": "2026-12-12",
+  "mandate_ref": "TA-J-MANDATE-20261211-V1",
+  "decision": "PASS",
+  "gates": {
+    "style": true,
+    "evidence": true,
+    "counterargument": true,
+    "confidentiality": true,
+    "rights": true,
+    "disclosure": true
+  },
+  "word_count_including_headings": 1041,
+  "source_basis": [
+    {
+      "source": "https://datatracker.ietf.org/doc/html/rfc1958",
+      "claim": "Informational RFC §2.2, §3: hardware-independent protocol, heterogeneous environments, simplicity and modularity; verified against retrieved text."
+    },
+    {
+      "source": "https://reproducible-builds.org/docs/definition/",
+      "claim": "Definition and scope of byte-identical build artefacts under specified inputs; verified against retrieved definition."
+    },
+    {
+      "source": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "claim": "SSDF 1.1 is guidance integrated with development processes and supports supplier/purchaser communication; verified against NIST publication abstract."
+    }
+  ],
+  "limitations": [
+    "Internal AI-assisted editorial review under standing mandate, not personal author review or independent certification.",
+    "All examples and suggested experiments are hypothetical. No proprietary project claims.",
+    "Original SVG created without external assets. No legal certification of rights.",
+    "Technical checks and main/deployment outcome recorded separately. RSS time is release preparation, not independently observed deployment."
+  ]
+}
