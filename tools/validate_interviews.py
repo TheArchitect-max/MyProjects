@@ -152,6 +152,13 @@ def validate():
         cursor = 0
         for line in story['introduction']:
             cursor = article.text.index(line, cursor) + 1
+        if 'executiveTakeaways' in story:
+            points = story['executiveTakeaways']
+            assert len(points) == 3, slug
+            cursor = article.text.index('Executive Takeaway', cursor) + 1
+            for point in points:
+                cursor = article.text.index(point['title'], cursor) + 1
+                cursor = article.text.index(point['text'], cursor) + 1
         for section in story['sections']:
             assert '#' + section['id'] in links, (slug, section['id'])
             assert section['questions'], slug

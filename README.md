@@ -148,3 +148,7 @@ The [phased Technology & Third-Party Transparency Programme](technology-transpar
 ## Editorial publication withdrawal — 2026-12-12
 
 The owner withdrew the URIIP creator interview from the public interview collection. The article, transcript, editorial-only entry, directory references and sitemap route were removed. The six other interviews, registered project catalogue and private source project remain unchanged. Historical Git revisions are retained.
+
+## FusionLunar editorial refinement — 2026-12-12
+
+The existing Extended edition now opens with a three-point Executive Takeaway on mission-first technology comparison, evidence boundaries and helium-3. Eighteen answers in parts 04 and 06 were consolidated without removing any of the 50 questions or eight editorial sections. Q&A word count: 4644 → 3965; reading estimate: 22 → 19 minutes (220 words/minute, rounded up). The optional summary is stored in the canonical transcript and rendered by the website generator. Existing qualification evidence and source note, project identity, publication date, route, legacy anchors and other interviews remain unchanged. No new scientific qualification or independent executable source-project validation is claimed. Targeted in-memory checks passed; full Python and browser regression not run.
