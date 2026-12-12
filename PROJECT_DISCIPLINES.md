@@ -60,6 +60,8 @@ Computational discovery, formal reasoning, reproducible research, mathematical m
 - **TA-IP-129 — Universal Engineering & Governance Engine** (Althea) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/) · [Asset dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-engineering-and-governance-engine/) · **Proposed interview title — not published:** The Governance of Technological Creation
 - **TA-IP-118 — Universal Independent Reasoning Framework** (Diotima) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-independent-reasoning-framework/) · [Asset dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-independent-reasoning-framework/) · **Proposed interview title — not published:** The Necessity of Independent Thought
 
+Additional editorial publication (outside the registered portfolio): [The Architecture of Discovery](https://thearchitect-max.github.io/MyProjects/interviews/universal-research-innovation-intellectual-property-intelligence-platform/) — URIIP.
+
 ## V. Life Sciences, Environment and Materials (8)
 
 Biological observations, physiology, medical-signal research, plants and materials evidence.

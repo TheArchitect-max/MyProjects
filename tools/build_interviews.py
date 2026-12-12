@@ -35,8 +35,31 @@ def story_meta(story):
     info = story.get('editorial')
     if not info:
         return ''
-    label = f"{info['edition']} edition · {reading_minutes(story)} min read · Revised {date_text(info['revised'])}"
+    stamp = 'Published' if info.get('firstPublication') else 'Revised'
+    label = f"{info['edition']} edition · {reading_minutes(story)} min read · {stamp} {date_text(info['revised'])}"
     return f'<p class="story-meta">{escape(label)}</p>'
+
+
+def editorial_only_projects(root):
+    """Editorial publications are not registered acquisition assets."""
+    register = json.loads((root / 'assets/interview-editorial-register.json').read_text(encoding='utf-8'))
+    entries = register.get('editorialOnly', [])
+    refs = [p['ref'] for p in entries]
+    slugs = [p['slug'] for p in entries]
+    titles = [p['interviewTitle'] for p in entries]
+    if (len(set(refs)) != len(refs) or len(set(slugs)) != len(slugs)
+            or len(set(titles)) != len(titles)
+            or set(refs) & set(register['titles'])
+            or set(titles) & set(register['titles'].values())):
+        raise ValueError('Editorial-only identity or title collision')
+    for p in entries:
+        if (p.get('editorialOnly') is not True or p['ref'].startswith('TA-IP-')
+                or not re.fullmatch(r'[a-z][a-z0-9-]*', p['slug'])
+                or not re.fullmatch(r'[a-z][a-z0-9-]*', p['discipline'])
+                or not p['title'].strip() or not p['interviewTitle'].strip()
+                or 'displayUrl' in p or 'profileUrl' in p):
+            raise ValueError('Invalid editorial-only record')
+    return entries
 
 
 def story_path(slug):
@@ -59,6 +82,7 @@ def display_with_interview(markup, url):
 def page(title, summary, route, base, content, article=False):
     prefix = urlsplit(base).path
     current = '' if article else ' aria-current="page"'
+    journal_nav = '' if article else f'\n        <a href="{prefix}journal/">Journal</a>'
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -85,7 +109,7 @@ def page(title, summary, route, base, content, article=False):
       <nav class="journal-links" aria-label="Portfolio navigation">
         <a href="{prefix}">Overview</a>
         <a href="{prefix}displays/">Project displays</a>
-        <a href="{prefix}interviews/"{current}>Interviews</a>
+        <a href="{prefix}interviews/"{current}>Interviews</a>{journal_nav}
       </nav>
     </div>
   </header>
@@ -118,8 +142,9 @@ def render_index(stories, base):
           <blockquote>“{escape(excerpt['text'])}”</blockquote>
           <figcaption>From the written interview with Harm Booij on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
         </figure>'''
+        identity = project['ref'] + (' · Editorial only' if project.get('editorialOnly') else '')
         rows.append((project['title'], project['slug'], f'''      <li class="story-row">
-        <div class="story-identity"><span class="journal-label">{escape(project['ref'])}</span><p>{escape(project['title'])}</p></div>
+        <div class="story-identity"><span class="journal-label">{escape(identity)}</span><p>{escape(project['title'])}</p></div>
         <div class="story-description"><h3><a data-interview-project href="{url}">{escape(story['title'])}</a></h3>{story_meta(story)}<p>{escape(story['summary'])}</p></div>
         <div class="story-actions"><a class="journal-button" href="{url}" aria-label="Read the interview about {escape(project['title'])}">Read interview</a>
           <a class="text-link" href="{url}#future-vision" aria-label="Future vision for {escape(project['title'])}">Future vision</a></div>
@@ -143,8 +168,15 @@ def render_index(stories, base):
       </ul>
     </section>''')
     listing = '\n'.join(grouped_sections)
+    editorial_count = sum(bool(p.get('editorialOnly')) for p, _ in stories)
+    editorial_notice = (
+        ' The collection includes one editorial-only publication outside the registered portfolio.'
+        if editorial_count == 1 else
+        f' The collection includes {editorial_count} editorial-only publications outside the registered portfolio.'
+        if editorial_count else ' The remaining projects have public product dossiers.'
+    )
     content = f'''    <header class="journal-masthead">
-      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p class="article-disclosure">Written, AI-assisted creator interviews based on project documentation, not transcripts of independently conducted conversations.</p><p>{len(stories)} published interviews. The remaining projects have public product dossiers; additional interviews are not yet published.</p><p><a class="journal-button" href="{prefix}project-disciplines.html">Browse all interview titles by discipline</a></p></div>
+      <div><p class="journal-label">Conversations with the creator</p><h1>Interviews</h1><p class="journal-deck">{summary}</p><p class="article-disclosure">Written, AI-assisted creator interviews based on project documentation, not transcripts of independently conducted conversations.</p><p>{len(stories)} published interviews.{editorial_notice} Additional interviews are not yet published.</p><p><a class="journal-button" href="{prefix}project-disciplines.html">Browse all interview titles by discipline</a></p></div>
       {feature}
     </header>
     <nav class="interview-alphabet" aria-label="Jump to project initial"><span>Browse A–Z</span>{navigation}</nav>
@@ -191,13 +223,16 @@ def render_article(project, story, base):
     topics = '\n'.join(f'<li><a href="#{s["id"]}">{escape(chapter_label(s))}</a></li>' for s in sections)
     published = date.fromisoformat(story['published'])
     title = escape(story['title'])
-    display_url = urlsplit(project['displayUrl']).path
+    standalone = project.get('editorialOnly', False)
+    display_url = prefix + 'project-disciplines.html#' + project['discipline'] if standalone else urlsplit(project['displayUrl']).path
     project_name = escape(project['title'])
-    profile_url = urlsplit(project['profileUrl']).path
+    return_label = 'Explore related research' if standalone else 'View project display'
+    dossier_link = '' if standalone else f'<a class="text-link" href="{urlsplit(project["profileUrl"]).path}">Asset dossier</a>'
     metadata = ''
     if editorial:
         revision = date.fromisoformat(editorial['revised'])
-        metadata = f'''\n        <p class="article-editorial-meta">{escape(editorial['type'])} · {escape(editorial['edition'])} edition · {reading_minutes(story)} min read (estimated at 220 words/minute) · Revised <time datetime="{revision.isoformat()}">{date_text(editorial['revised'])}</time></p>\n        <p class="article-disclosure">{escape(editorial['disclosure'])}</p>'''
+        stamp = 'Published' if editorial.get('firstPublication') else 'Revised'
+        metadata = f'''\n        <p class="article-editorial-meta">{escape(editorial['type'])} · {escape(editorial['edition'])} edition · {reading_minutes(story)} min read (estimated at 220 words/minute) · {stamp} <time datetime="{revision.isoformat()}">{date_text(editorial['revised'])}</time></p>\n        <p class="article-disclosure">{escape(editorial['disclosure'])}</p>'''
     details = '\n'.join(f'<div><dt>{escape(k)}</dt><dd>{escape(v)}</dd></div>' for k, v in story['details'].items())
     credits = '<br>'.join(escape(line) for line in story['credit'])
     chapters = '\n'.join(render_section(s) for s in sections)
@@ -211,7 +246,7 @@ def render_article(project, story, base):
       <div class="interview-layout">
         <aside class="interview-side"><nav aria-label="Interview chapters">
           <details class="chapter-menu" open><summary>In this interview</summary><ul>{topics}</ul></details>
-          <a class="project-return" href="{display_url}">View project display</a>
+          <a class="project-return" href="{display_url}">{return_label}</a>
         </nav></aside>
         <div class="interview-copy">
           <div class="interview-intro">{paragraphs(story['introduction'])}</div>
@@ -221,7 +256,7 @@ def render_article(project, story, base):
             <p class="credit">{credits}</p>
             <dl class="interview-facts">{details}</dl>
             <p class="editorial-note">{escape(story['editorialNote'])}</p>
-            <div class="article-start"><a class="journal-button" href="{display_url}">View project display</a><a class="text-link" href="{profile_url}">Asset dossier</a><a class="text-link" href="{prefix}project-disciplines.html">Project disciplines</a><a class="text-link" href="{prefix}interviews/">All interviews</a></div>
+            <div class="article-start"><a class="journal-button" href="{display_url}">{return_label}</a>{dossier_link}<a class="text-link" href="{prefix}project-disciplines.html">Project disciplines</a><a class="text-link" href="{prefix}interviews/">All interviews</a></div>
           </footer>
         </div>
       </div>
@@ -249,7 +284,20 @@ def build_interviews(root: Path, projects, base):
                 raise ValueError(f'Interview and catalogue identity mismatch for {slug}')
             source.with_name('index.html').write_text(render_article(project, story, base), encoding='utf-8')
             stories.append((project, story))
+    for project in editorial_only_projects(root):
+        slug = project['slug']
+        if slug in {p['slug'] for p in projects}:
+            raise ValueError(f'Editorial-only project collides with catalogue: {slug}')
+        source = sources.pop(slug, None)
+        if source is None:
+            raise ValueError(f'Missing editorial-only transcript: {slug}')
+        story = json.loads(source.read_text(encoding='utf-8'))
+        if (story['ref'] != project['ref'] or story['details']['Project'] != project['title']
+                or story['title'] != project['interviewTitle']):
+            raise ValueError(f'Editorial-only identity mismatch: {slug}')
+        source.with_name('index.html').write_text(render_article(project, story, base), encoding='utf-8')
+        stories.append((project, story))
     if sources:
-        raise ValueError(f'Interviews without matching catalogue projects: {sorted(sources)}')
+        raise ValueError(f'Interviews without matching catalogue or editorial-only projects: {sorted(sources)}')
     (folder / 'index.html').write_text(render_index(stories, base), encoding='utf-8')
     return {project['slug']: story_path(project['slug']) for project, _ in stories}
