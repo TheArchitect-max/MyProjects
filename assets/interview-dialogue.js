@@ -12,7 +12,7 @@ function available(voices,lang){
 }
 function pair(voices,lang,choices={}){
   const list=available(voices,lang),find=k=>list.find(v=>key(v)===k),different=(a,b)=>a&&b&&key(a)!==key(b);
-  let q=find(choices.Interviewer),a=find(choices.Harm);
+  let q=find(choices.Interviewer),a=find(choices.Answer);
   if(q&&a&&!different(q,a))a=undefined;
   if(!q&&!a){
     const f=list.find(v=>hint(v)==='female'),m=list.find(v=>hint(v)==='male');
@@ -21,7 +21,7 @@ function pair(voices,lang,choices={}){
   q=q||list.find(v=>hint(v)==='female'&&different(v,a))||list.find(v=>!a||different(v,a))||a;
   a=a||list.find(v=>hint(v)==='male'&&different(q,v))||list.find(v=>different(q,v))||q;
   const distinct=Boolean(different(q,a));
-  return {list,Interviewer:q||null,Harm:a||null,distinct,preferred:distinct&&hint(q)==='female'&&hint(a)==='male'};
+  return {list,Interviewer:q||null,Answer:a||null,distinct,preferred:distinct&&hint(q)==='female'&&hint(a)==='male'};
 }
 // Journal consumes the original interview answer selection; it never changes it.
 const ANSWER_STORE='ta_portfolio_original_answer_voice_v2';
@@ -29,9 +29,9 @@ function captureAnswer(v){try{if(v&&hint(v)!=='female')localStorage.setItem(ANSW
 function journalNarrator(voices,lang){
   const list=available(voices,lang);
   let recorded='';try{recorded=localStorage.getItem(ANSWER_STORE)||''}catch{}
-  const answer=recorded?list.find(v=>key(v)===recorded):pair(voices,lang).Harm;
+  const answer=recorded?list.find(v=>key(v)===recorded):pair(voices,lang).Answer;
   const narrator=answer&&hint(answer)!=='female'?answer:null;
-  return {list:narrator?[narrator]:[],Harm:narrator};
+  return {list:narrator?[narrator]:[],Answer:narrator};
 }
 function collectJournal(main,lang){
   // Read only the essay body, never masthead, landing page or editorial metadata.
@@ -41,7 +41,7 @@ function collectJournal(main,lang){
   for(const el of article.querySelectorAll('h2,h3,h4,p,li,dt,dd')){
     if(el.closest('[aria-hidden="true"],[data-no-narration],nav,.article-disclosure,.issue-signature,aside,section[aria-labelledby="sources-heading"]')||el.matches('li')&&el.querySelector('ul,ol')||el.querySelector('a[href="/MyProjects/journal/"]'))continue;
     const parts=split(el.textContent,lang);if(!parts.length)continue;turn++;
-    for(const text of parts)items.push({el,text,role:'Harm',turn});
+    for(const text of parts)items.push({el,text,role:'Answer',turn});
   }
   if(!items.length)throw Error('Empty journal narration');
   return {items};
@@ -58,7 +58,7 @@ function collect(main,lang){
   for(const chapter of chapters){const rows=[...chapter.querySelectorAll('.exchange')];if(!rows.length)throw new Error('Empty interview chapter');
     for(const row of rows){const children=[...row.children],q=children[0],a=children[1];
       if(children.length!==2||!q.matches('h3')||!a.matches('.answer')||!a.children.length||[...a.children].some(p=>!p.matches('p'))||[...a.childNodes].some(n=>n.nodeType===3&&normalize(n.textContent)))throw new Error('Unsupported interview exchange');
-      exchanges++;turn++;add(q,'Interviewer',turn);turn++;for(const p of a.children)add(p,'Harm',turn);
+      exchanges++;turn++;add(q,'Interviewer',turn);turn++;for(const p of a.children)add(p,'Answer',turn);
     }
   }
   if(!exchanges||exchanges!==main.querySelectorAll('.exchange').length)throw new Error('Incomplete interview coverage');return {items:out,exchanges,turns:turn};
@@ -68,8 +68,8 @@ function install({main,box,synth,narration,readToggle,readStatus,readStop,readRa
   const journal=mode==='journal',journalLanding=journal&&!main?.querySelector('article > .issue-prose'),lang=document.documentElement.lang||'en',choices={};let voices=journal?journalNarrator([],lang):pair([],lang),utterance=null,error='',timer=0;
   const details=document.createElement('details');details.className='ta-dialogue-voices';details.innerHTML=journal?'<summary>Voice</summary><div class="ta-dialogue-panel"><label>Interview answer voice <select aria-label="Journal narrator voice"></select></label><small>Same synthetic answer voice as the interviews, selected automatically. Voice availability depends on the browser.</small></div>':'<summary>Voices</summary><div class="ta-dialogue-panel"><label>Interviewer <select aria-label="Interviewer voice"></select></label><label>THE ARCHITECT <select aria-label="THE ARCHITECT voice"></select></label><small>Browser-generated synthetic dialogue; not an original interview recording. Voice names are provider hints, not verified gender.</small></div>';
   const style=document.createElement('style');style.textContent='.ta-dialogue-voices{position:relative;text-transform:none;letter-spacing:0}.ta-dialogue-voices summary{cursor:pointer;padding:5px}.ta-dialogue-panel{position:absolute;right:0;bottom:calc(100% + 12px);width:min(300px,80vw);padding:10px;display:grid;gap:8px;background:#15110b;color:#ead9b5;border:1px solid #8b744b;border-radius:10px}.ta-dialogue-panel label{display:grid;gap:4px}.ta-dialogue-panel select{width:100%;max-width:100%}.ta-dialogue-panel small,.ta-dialogue-status{font:500 11px/1.35 system-ui,sans-serif;letter-spacing:0;text-transform:none}.ta-dialogue-status{max-width:200px;overflow-wrap:anywhere}@media(max-width:760px){.ta-dialogue-status{flex-basis:100%;max-width:none;text-align:center}.ta-dialogue-panel{right:auto;left:50%;transform:translateX(-50%)}}';document.head.appendChild(style);
-  const selects=[...details.querySelectorAll('select')],roles=journal?['Harm']:['Interviewer','Harm'];const status=document.createElement('span');status.className='ta-dialogue-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');box.append(details,status);
-  function describe(){if(error)return error;if(journalLanding)return 'Open an individual journal article to listen.';if(journal)return voices.Harm?'Journal · synthetic · '+voices.Harm.name:'Interview answer voice unavailable in this browser.';if(!voices.distinct)return voices.list.length?'Single voice available; both roles use it.':'No matching voices listed; browser default (single voice).';return voices.preferred?'Two-voice interview · synthetic':'Two distinct voices · gender not verified';}
+  const selects=[...details.querySelectorAll('select')],roles=journal?['Answer']:['Interviewer','Answer'];const status=document.createElement('span');status.className='ta-dialogue-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');box.append(details,status);
+  function describe(){if(error)return error;if(journalLanding)return 'Open an individual journal article to listen.';if(journal)return voices.Answer?'Journal · synthetic · '+voices.Answer.name:'Interview answer voice unavailable in this browser.';if(!voices.distinct)return voices.list.length?'Single voice available; both roles use it.':'No matching voices listed; browser default (single voice).';return voices.preferred?'Two-voice interview · synthetic':'Two distinct voices · gender not verified';}
   function refresh(){voices=journal?journalNarrator(synth.getVoices(),lang):pair(synth.getVoices(),lang,choices);for(let i=0;i<roles.length;i++){const s=selects[i],role=roles[i];s.replaceChildren();if(!voices.list.length){const o=document.createElement('option');o.textContent=journal?'Answer voice unavailable':'Browser default';s.append(o)}for(const v of voices.list){const o=document.createElement('option');o.value=key(v);o.textContent=`${v.name} (${v.lang})`;s.append(o)}if(voices[role])s.value=key(voices[role]);s.disabled=narration.speaking||voices.list.length<2}ui()}
   for(let i=0;i<roles.length;i++)selects[i].addEventListener('change',()=>{if(journal||narration.speaking)return;const role=roles[i],other=roles[1-i];choices[role]=selects[i].value;if(choices[other]===choices[role]||key(voices[other]||{})===choices[role])delete choices[other];error='';refresh()});
   function ui(){const running=narration.speaking&&!narration.paused,label=narration.speaking?(narration.paused?(journal?'Resume journal':'Resume interview'):(journal?'Pause journal':'Pause interview')):(journal?'Listen to journal':'Listen to interview');readToggle.setAttribute('aria-pressed',String(running));readToggle.setAttribute('aria-label',label);readToggle.title=label;if(journalLanding){readToggle.disabled=true;readToggle.setAttribute('aria-label','Open a journal article to listen');readToggle.title='Open a journal article to listen';readStop.disabled=true;readRate.disabled=true;}readToggle.querySelector('.ta-audio-icon').textContent=running?'Ⅱ':'▶';readStatus.textContent=narration.speaking?(narration.paused?'Resume':'Pause'):(journal?'Listen to journal':'Listen to interview');if(journalLanding)readStatus.textContent='Open article to listen';status.textContent=describe();for(const s of selects)s.disabled=narration.speaking||voices.list.length<2}
@@ -77,11 +77,11 @@ function install({main,box,synth,narration,readToggle,readStatus,readStop,readRa
   function finish(){clear();utterance=null;narration.speaking=false;narration.paused=false;narration.items=[];narration.index=0;unduck();ui()}
   function stop(){narration.token++;utterance=null;synth.cancel();if(synth.paused)synth.resume();error='';finish()}
   function fail(message){error=message;utterance=null;narration.paused=true;unduck();ui()}
-  function next(token){if(token!==narration.token||!narration.speaking||narration.paused||utterance)return;if(narration.index>=narration.items.length){finish();return}const item=narration.items[narration.index];if(journal&&!synth.getVoices().some(v=>key(v)===key(voices.Harm||{}))){fail('Interview answer voice unavailable. Restore the voice and resume.');return}clear();narration.active=item.el;item.el.classList.add('ta-narrating');const u=new SpeechSynthesisUtterance(item.text);utterance=u;u.lang=voices[item.role]?.lang||lang;u.rate=getRate();u.pitch=1;u.volume=1;if(voices[item.role])u.voice=voices[item.role];const current=()=>token===narration.token&&utterance===u;
-    u.onstart=()=>{if(current()&&!narration.paused){if(!journal&&item.role==='Harm')captureAnswer(u.voice);duck()}};u.onend=()=>{if(!current())return;utterance=null;narration.index++;if(narration.index===narration.items.length){finish();return}if(!narration.paused)timer=setTimeout(()=>{timer=0;next(token)},narration.items[narration.index].turn===item.turn?180:350)};
+  function next(token){if(token!==narration.token||!narration.speaking||narration.paused||utterance)return;if(narration.index>=narration.items.length){finish();return}const item=narration.items[narration.index];if(journal&&!synth.getVoices().some(v=>key(v)===key(voices.Answer||{}))){fail('Interview answer voice unavailable. Restore the voice and resume.');return}clear();narration.active=item.el;item.el.classList.add('ta-narrating');const u=new SpeechSynthesisUtterance(item.text);utterance=u;u.lang=voices[item.role]?.lang||lang;u.rate=getRate();u.pitch=1;u.volume=1;if(voices[item.role])u.voice=voices[item.role];const current=()=>token===narration.token&&utterance===u;
+    u.onstart=()=>{if(current()&&!narration.paused){if(!journal&&item.role==='Answer')captureAnswer(u.voice);duck()}};u.onend=()=>{if(!current())return;utterance=null;narration.index++;if(narration.index===narration.items.length){finish();return}if(!narration.paused)timer=setTimeout(()=>{timer=0;next(token)},narration.items[narration.index].turn===item.turn?180:350)};
     u.onerror=()=>{if(current())fail('Speech interrupted. Resume retries this sentence.')};try{speak(u)}catch{if(current())fail('Speech unavailable. Resume retries this sentence.')}
   }
-  function start(){if(journalLanding)return;stop();try{narration.items=(journal?collectJournal(main,lang):collect(main,lang)).items}catch{error=journal?'Journal text could not be read completely.':'Interview structure could not be read completely.';ui();return}refresh();if(journal&&!voices.Harm){ui();return}narration.index=0;narration.speaking=true;narration.paused=false;ui();next(narration.token)}
+  function start(){if(journalLanding)return;stop();try{narration.items=(journal?collectJournal(main,lang):collect(main,lang)).items}catch{error=journal?'Journal text could not be read completely.':'Interview structure could not be read completely.';ui();return}refresh();if(journal&&!voices.Answer){ui();return}narration.index=0;narration.speaking=true;narration.paused=false;ui();next(narration.token)}
   function pause(){if(!narration.speaking||narration.paused)return;narration.paused=true;if(timer){clearTimeout(timer);timer=0}if(utterance)synth.pause();unduck();ui()}
   function resume(){if(!narration.speaking||!narration.paused)return;narration.paused=false;error='';duck();ui();if(synth.paused||utterance)synth.resume();if(!utterance)next(narration.token)}
   readToggle.addEventListener('click',()=>!narration.speaking?start():narration.paused?resume():pause());readStop.addEventListener('click',stop);readRate.value=String(getRate());readRate.addEventListener('change',()=>{setRate(Math.min(1.3,Math.max(.8,Number(readRate.value)||.9)))});
