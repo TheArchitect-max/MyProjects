@@ -1,0 +1,13 @@
+# BIND-AI substantive editorial revision — 13 December 2026
+
+**The Biological Foundations of Intelligence · TA-IP-077 / Iona**
+
+## Scope and evidence
+Creator instruction: professionally update the existing interview on the public Interviews page, following the preceding R12 repository assessment (13 December 2026). Source repository main `3c40fa5ce35c69ecfce22ac3933e1ae63b69a958`; accepted R12 evidence in pull request 65 and `evidence/p3t_r12_colab_acceptance.json`; frozen design `docs/P3T_R12_JOINT_VOLTAGE.md`; R13 draft pull request 66. Previous edition dated 11 December relied on R7. Package remains v2.9.18.
+
+The revised article explains the measurement model, information retained by averaging, uncertain pulse onset, missing samples, joint feasibility and justified abstention. The controlled panel counts reconcile: 869,776 outside separate sets + 30,536 start conflicts + 148,188 baseline conflicts + 278,604 feasible = 1,327,104. Of 457,328 passing separate checks only 278,604 are jointly feasible. No empirical frequency estimate is claimed. Both hosted rounds passed 170 focused tests, no skips; 47 pinned sources, four matching local replays, independent review of 1,327,104 decisions and 6,635,520 erasure comparisons are documented. R13 remains a candidate. Earlier structural data are distinguished from individual physiological recordings; empirical admission and the later phase remain closed. No clinical, general intelligence, comparative superiority or production qualification.
+
+## Editorial and publication review
+Original title, canonical URL, portfolio identity, publication date, eight editorial functions, existing subject coverage and links retained. Three Executive Takeaways added. Questions: 27 → 31. Q&A: 2706 words; 13 min at 220 words/minute rounded up; Extended edition. Updated introduction, selected questions/answers, evidence and critical boundaries, source note and index metadata. No private implementation, participant records, pricing, audio or other article edits.
+
+Targeted in-memory checks PASS: title/register, identity, ordered transcript/HTML text parity, chapter anchors, three takeaways, arithmetic, read-time metadata, unchanged directory ordering. Source-project validation not rerun. Full repository-native Python and browser/accessibility/responsive validation NOT RUN in this connector-based editorial operation; live verification separate. Creator commissioned the revision for website publication; publication of the exact revised edition is implemented within that requested scope, without claiming independent editorial endorsement or full technical acceptance. Existing schema standard 1.0 retained for generator compatibility; editorial principles v1.1 applied.

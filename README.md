@@ -164,3 +164,7 @@ The owner adopted the final **Engineering Energy Systems Beyond Earth** (FusionL
 ## DMT Laser Phenomenology Engine creator interview — 2026-12-12
 
 The creator-approved seventh interview, **Between Perception and Physical Reality** (TA-IP-023 / Aurora), preserves the 24 Q&A pairs, eight editorial functions and three Executive Takeaways. The [editorial review record](INTERVIEW_DMT_EDITORIAL_REVIEW_20261212.md) describes the revised text, documented evidence boundaries and outstanding publication validation. The canonical transcript and static article are approved for the static website publication. Targeted publication checks passed; the full Python and browser suites were not run, and live verification is recorded separately. Existing articles and commercial content are unchanged.
+
+## BIND-AI substantive interview revision — 2026-12-13
+
+[The Biological Foundations of Intelligence](interviews/bio-inspired-neural-dynamics-active-inference-simulation-platform/index.html) is revised against the accepted P3t R12 measurement-consistency evidence. The Extended edition contains 31 questions, eight chapters, three Executive Takeaways and an estimated 13-minute reading time. The [editorial review record](INTERVIEW_BINDAI_EDITORIAL_REVIEW_20261213.md) distinguishes accepted synthetic software results from the outstanding R13 candidate and empirical recording admission. Targeted static checks passed; full Python/browser validation was not run. Original publication date, route, other interviews and commercial records are unchanged.
