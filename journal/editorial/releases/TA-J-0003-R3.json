@@ -24,5 +24,14 @@
   "supersedes": "journal/editorial/releases/TA-J-0003-R2.json",
   "changes": [
     "Fourth section: replace second occurrence of particular with explicit; retain meaning and improve rhythm."
-  ]
+  ],
+  "technical_verification": {
+    "structural_validator": "PASS: all three issues, zero failures",
+    "pull_request": 91,
+    "expected_head": "0e16bb6e6e054129e4fac8f42bbff8602d4005aa",
+    "merge_commit": "c9afa3d2f108ff870b652aab65ae806dee0129b7",
+    "main_blob_verification": "PASS: all three changed files match candidate",
+    "public_deployment": "UNVERIFIED",
+    "native_audio": "Not retested; audio implementation unchanged"
+  }
 }
