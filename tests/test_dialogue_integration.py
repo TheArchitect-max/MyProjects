@@ -7,7 +7,7 @@ window.spoken=[];window.active=null;window.voices=[{name:'Microsoft Sonia Natura
 const fake=new EventTarget();Object.assign(fake,{paused:false,getVoices:()=>voices,cancel(){active=null},pause(){this.paused=true},resume(){this.paused=false},speak(u){active=u;spoken.push({text:u.text,voice:u.voice?.name||null,pitch:u.pitch,rate:u.rate});u.onstart?.()}});
 Object.defineProperty(window,'speechSynthesis',{value:fake});window.SpeechSynthesisUtterance=function(text){this.text=text};window.finishSentence=()=>{const u=active;active=null;u.onend()};
 '''
-INTERVIEW='<h1>Page heading</h1><section class="interview-chapter"><h2>Chapter heading</h2><div class="exchange"><h3>Who is speaking?</h3><div class="answer"><p>Harm is speaking.</p><p>Harm is speaking.</p></div></div></section>'
+INTERVIEW='<h1>Page heading</h1><section class="interview-chapter"><h2>Chapter heading</h2><div class="exchange"><h3>Who is speaking?</h3><div class="answer"><p>THE ARCHITECT is speaking.</p><p>THE ARCHITECT is speaking.</p></div></div></section>'
 ORDINARY='<h1>Page heading</h1><p>Ordinary portfolio narration.</p>'
 with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=browser.new_page();passed=[];errors=[];page.on('pageerror',lambda e:errors.append(str(e)))

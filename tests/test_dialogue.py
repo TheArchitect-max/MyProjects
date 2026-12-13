@@ -29,7 +29,7 @@ with sync_playwright() as pw:
     for name,counts in [('OME',[2,2,2,2,2,3,4]),('FusionLunar',[3,4,4,3,4,6,3,3,2,3,2,3,7])]:
         setup(fixture(counts));r=page.evaluate('()=>{const r=__TA_INTERVIEW_DIALOGUE__.collect(document.querySelector("main"),"en");return {pairs:r.exchanges,turns:r.turns,items:r.items.map(x=>[x.role,x.turn,x.text])}}')
         check(name+' synthetic structure',r['pairs']==sum(counts) and r['turns']==2*sum(counts) and len(r['items'])==3*sum(counts))
-        check(name+' role/order/repetitions',all(r['items'][3*i:3*i+3]==[['Interviewer',2*i+1,'Same question?'],['Harm',2*i+2,'Repeated answer.'],['Harm',2*i+2,'Another sentence.']] for i in range(sum(counts))))
+        check(name+' role/order/repetitions',all(r['items'][3*i:3*i+3]==[['Interviewer',2*i+1,'Same question?'],['Answer',2*i+2,'Repeated answer.'],['Answer',2*i+2,'Another sentence.']] for i in range(sum(counts))))
     setup();toggle=page.locator('.ta-read-toggle');stop=page.locator('.ta-read-stop')
     check('preferred voices',page.locator('.ta-dialogue-status').inner_text()=='Two-voice interview · synthetic')
     check('manual start only',page.evaluate('spoken.length')==0)
