@@ -140,7 +140,7 @@ def render_index(stories, base):
                 raise ValueError(f"Excerpt does not match an answer in {story['ref']}")
             feature = f'''<figure class="journal-excerpt">
           <blockquote>“{escape(excerpt['text'])}”</blockquote>
-          <figcaption>From the written interview with Harm Booij on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
+          <figcaption>From the written interview with THE ARCHITECT on <a href="{url}#{section['id']}">{escape(project['title'])}</a></figcaption>
         </figure>'''
         identity = project['ref'] + (' · Editorial only' if project.get('editorialOnly') else '')
         rows.append((project['title'], project['slug'], f'''      <li class="story-row">
@@ -181,7 +181,7 @@ def render_index(stories, base):
     </header>
     <nav class="interview-alphabet" aria-label="Jump to project initial"><span>Browse A–Z</span>{navigation}</nav>
 {listing}'''
-    return page('Interviews with Harm Booij', summary, 'interviews/', base, content)
+    return page('Interviews with THE ARCHITECT', summary, 'interviews/', base, content)
 
 
 def paragraphs(lines):
@@ -260,7 +260,7 @@ def render_article(project, story, base):
       <header class="article-masthead">
         <nav class="journal-breadcrumb" aria-label="Breadcrumb"><a href="{prefix}interviews/">Interviews</a><span aria-hidden="true">/</span><a href="{display_url}">{project_name}</a></nav>
         <h1>{title}</h1>
-        <p class="article-byline">An interview with <strong>Harm Booij</strong> <span aria-hidden="true">·</span> <time datetime="{published.isoformat()}">{published.day} {published.strftime('%B %Y')}</time></p>{metadata}
+        <p class="article-byline">An interview with <strong>THE ARCHITECT</strong> <span aria-hidden="true">·</span> <time datetime="{published.isoformat()}">{published.day} {published.strftime('%B %Y')}</time></p>{metadata}
         <div class="article-start"><a class="journal-button" href="#{sections[0]['id']}">Start the interview</a><a class="text-link" href="#future-vision">Jump to the future vision</a></div>
       </header>
       <div class="interview-layout">
