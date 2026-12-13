@@ -21,3 +21,10 @@ Journal landing and article pages use the interview dialogue engine's single Har
 - PASS: loader cache revisions
 
 Executed exact candidate script syntax and deterministic checks in isolated JavaScript; added Node regression fixture. No full Chromium DOM, existing Playwright suite, native speech/audio or deployment check executed in this session. No live claim. Existing journal markup and audio loader URL contract unchanged; browser cache revalidation may be needed.
+
+## Additional verification
+
+- 10/10 mocked DOM/control-flow checks passed against the committed candidate: two interview roles, selected answer voice, single journal voice control, cross-page shared preference in both directions, retry same sentence without skipping, all journal chunks same voice, no synthesis without male-hinted voice.
+- 26/26 total isolated checks; the mock DOM is not Chromium or a native speech engine.
+- PR #84 merged with expected head `56fd74fd6a26d8ff479c8c5acec9c688e99158c6` at `768e632803ef599cc21a58502faffbd90e9f669a`; all six candidate blobs verified on main. Existing interview and journal HTML and music files unchanged.
+- Live deployment and genuine audible voice verification remain unverified.
