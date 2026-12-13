@@ -26,5 +26,14 @@
     "Opening: distinguish a successful computation and persuasive graph from independent confirmation.",
     "First heading: Testing the instrument, not the phenomenon.",
     "Hypothetical simulated stellar light curve with a constant brightness offset; no claim of empirical results."
-  ]
+  ],
+  "technical_verification": {
+    "structural_validator": "PASS: all three issues, zero failures",
+    "pull_request": 90,
+    "expected_head": "b1d92c4545cb9ec7c430070c953c064897bf6875",
+    "merge_commit": "fc4251b92cd6252f97e3a5725c43930e56262c3e",
+    "main_blob_verification": "PASS: all three changed files match candidate",
+    "public_deployment": "UNVERIFIED",
+    "native_audio": "Not retested; audio implementation unchanged"
+  }
 }
