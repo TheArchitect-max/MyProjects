@@ -27,13 +27,28 @@ function pair(voices,lang,choices={}){
 const VOICE_STORE='ta_portfolio_harm_voice_v1';
 function savedVoice(){try{return localStorage.getItem(VOICE_STORE)||''}catch{return ''}}
 function saveVoice(v){try{if(v&&hint(v)==='male')localStorage.setItem(VOICE_STORE,key(v));else localStorage.removeItem(VOICE_STORE)}catch{}}
-// Editorial policy: George only. Interview preferences must not override this.
-function journalVoice(voices,lang){
-  const list=available(voices,lang).filter(v=>/\bGeorge\b/i.test(v.name||'')&&hint(v)==='male');
+// The same exact voice identity (voiceURI, name, locale) is used across pages.
+const GEORGE_STORE='ta_portfolio_george_voice_v1';
+const isGeorge=v=>Boolean(v&&/\bGeorge\b/i.test(v.name||'')&&hint(v)==='male');
+function pinnedGeorge(){try{return localStorage.getItem(GEORGE_STORE)||''}catch{return ''}}
+function rememberGeorge(v){try{if(isGeorge(v))localStorage.setItem(GEORGE_STORE,key(v))}catch{}}
+function journalVoice(voices,lang,identity=''){
+  const list=available(voices,lang).filter(isGeorge);
   const rank=v=>((v.lang||'').toLowerCase()==='en-gb'?100:0)+(/^(?:Microsoft )?George(?:\s+-\s+English.*)?$/i.test(v.name||'')?10:0);
   list.sort((a,b)=>rank(b)-rank(a));
-  const George=list[0]||null;
+  const George=identity?list.find(v=>key(v)===identity)||null:list[0]||null;
   return {list:George?[George]:[],Harm:George};
+}
+function sharedGeorge(voices,lang){
+  const pin=pinnedGeorge();
+  if(pin)return journalVoice(voices,lang,pin);
+  const oldChoice=savedVoice(),prior=available(voices,lang).find(v=>key(v)===oldChoice&&isGeorge(v));
+  return journalVoice(voices,lang,prior?key(prior):'');
+}
+function interviewChoices(voices,lang,choices){
+  const fixed=sharedGeorge(voices,lang).Harm;
+  // Explicit interview controls remain available; default answer is the shared George.
+  return {...choices,Harm:choices.Harm|| (fixed?key(fixed):'')};
 }
 function collectJournal(main,lang){
   const article=main.querySelector('article > .issue-prose'),masthead=main.querySelector('article > .article-masthead');
@@ -67,27 +82,27 @@ function collect(main,lang){
   function add(el,role,turn){const text=normalize(el.textContent),parts=split(text,lang);if(!parts.length)throw new Error('Empty dialogue text');for(const text of parts)out.push({el,text,role,turn})}
 }
 function install({main,box,synth,narration,readToggle,readStatus,readStop,readRate,getRate,setRate,duck,unduck,speak,mode='interview'}){
-  const journal=mode==='journal',lang=document.documentElement.lang||'en',choices=journal?{}:{Harm:savedVoice()};let voices=journal?journalVoice([],lang):pair([],lang),utterance=null,error='',timer=0;
-  const details=document.createElement('details');details.className='ta-dialogue-voices';details.innerHTML=journal?'<summary>Voice</summary><div class="ta-dialogue-panel"><label>George / journal narrator <select aria-label="Journal narrator voice"></select></label><small>George is the fixed journal narrator. Browser-generated narration, not a recording of Harm Booij. No substitute voice is used.</small></div>':'<summary>Voices</summary><div class="ta-dialogue-panel"><label>Interviewer <select aria-label="Interviewer voice"></select></label><label>Harm Booij <select aria-label="Harm Booij voice"></select></label><small>Browser-generated synthetic dialogue; not an original interview recording. Voice names are provider hints, not verified gender.</small></div>';
+  const journal=mode==='journal',lang=document.documentElement.lang||'en',choices={};let voices=journal?journalVoice([],lang):pair([],lang),utterance=null,error='',timer=0;
+  const details=document.createElement('details');details.className='ta-dialogue-voices';details.innerHTML=journal?'<summary>Voice</summary><div class="ta-dialogue-panel"><label>George / journal narrator <select aria-label="Journal narrator voice"></select></label><small>The exact George voice identity used for interview answers is shared with the Journal. Synthetic browser narration, not a recording of Harm Booij. No substitute voice is used.</small></div>':'<summary>Voices</summary><div class="ta-dialogue-panel"><label>Interviewer <select aria-label="Interviewer voice"></select></label><label>Harm Booij <select aria-label="Harm Booij voice"></select></label><small>Browser-generated synthetic dialogue; not an original interview recording. Voice names are provider hints, not verified gender.</small></div>';
   const style=document.createElement('style');style.textContent='.ta-dialogue-voices{position:relative;text-transform:none;letter-spacing:0}.ta-dialogue-voices summary{cursor:pointer;padding:5px}.ta-dialogue-panel{position:absolute;right:0;bottom:calc(100% + 12px);width:min(300px,80vw);padding:10px;display:grid;gap:8px;background:#15110b;color:#ead9b5;border:1px solid #8b744b;border-radius:10px}.ta-dialogue-panel label{display:grid;gap:4px}.ta-dialogue-panel select{width:100%;max-width:100%}.ta-dialogue-panel small,.ta-dialogue-status{font:500 11px/1.35 system-ui,sans-serif;letter-spacing:0;text-transform:none}.ta-dialogue-status{max-width:200px;overflow-wrap:anywhere}@media(max-width:760px){.ta-dialogue-status{flex-basis:100%;max-width:none;text-align:center}.ta-dialogue-panel{right:auto;left:50%;transform:translateX(-50%)}}';document.head.appendChild(style);
   const selects=[...details.querySelectorAll('select')],roles=journal?['Harm']:['Interviewer','Harm'];const status=document.createElement('span');status.className='ta-dialogue-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');box.append(details,status);
-  function describe(){if(error)return error;if(journal)return voices.Harm?'Journal · '+voices.Harm.name:'George unavailable. Enable the English George voice to listen.';if(!voices.distinct)return voices.list.length?'Single voice available; both roles use it.':'No matching voices listed; browser default (single voice).';return voices.preferred?'Two-voice interview · synthetic':'Two distinct voices · gender not verified';}
-  function refresh(){voices=journal?journalVoice(synth.getVoices(),lang):pair(synth.getVoices(),lang,choices);for(let i=0;i<roles.length;i++){const s=selects[i],role=roles[i];s.replaceChildren();if(!voices.list.length){const o=document.createElement('option');o.textContent=journal?'George unavailable':'Browser default';s.append(o)}for(const v of voices.list){const o=document.createElement('option');o.value=key(v);o.textContent=`${v.name} (${v.lang})`;s.append(o)}if(voices[role])s.value=key(voices[role]);s.disabled=narration.speaking||voices.list.length<2}ui()}
-  for(let i=0;i<roles.length;i++)selects[i].addEventListener('change',()=>{if(journal||narration.speaking)return;const role=roles[i],other=roles[1-i];choices[role]=selects[i].value;if(other&&(choices[other]===choices[role]||key(voices[other]||{})===choices[role]))delete choices[other];error='';refresh();saveVoice(voices.Harm);});
+  function describe(){if(error)return error;if(journal)return voices.Harm?'Journal · synthetic · '+voices.Harm.name:'George unavailable. Enable the English George voice to listen.';if(!voices.distinct)return voices.list.length?'Single voice available; both roles use it.':'No matching voices listed; browser default (single voice).';return voices.preferred?'Two-voice interview · synthetic':'Two distinct voices · gender not verified';}
+  function refresh(){const availableVoices=synth.getVoices();voices=journal?sharedGeorge(availableVoices,lang):pair(availableVoices,lang,interviewChoices(availableVoices,lang,choices));for(let i=0;i<roles.length;i++){const s=selects[i],role=roles[i];s.replaceChildren();if(!voices.list.length){const o=document.createElement('option');o.textContent=journal?'George unavailable':'Browser default';s.append(o)}for(const v of voices.list){const o=document.createElement('option');o.value=key(v);o.textContent=`${v.name} (${v.lang})`;s.append(o)}if(voices[role])s.value=key(voices[role]);s.disabled=narration.speaking||voices.list.length<2}ui()}
+  for(let i=0;i<roles.length;i++)selects[i].addEventListener('change',()=>{if(journal||narration.speaking)return;const role=roles[i],other=roles[1-i];choices[role]=selects[i].value;if(other&&(choices[other]===choices[role]||key(voices[other]||{})===choices[role]))delete choices[other];error='';refresh();saveVoice(voices.Harm);if(role==='Harm'&&isGeorge(voices.Harm))rememberGeorge(voices.Harm);});
   function ui(){const running=narration.speaking&&!narration.paused,label=narration.speaking?(narration.paused?(journal?'Resume journal':'Resume interview'):(journal?'Pause journal':'Pause interview')):journal?'Listen to journal':'Listen to interview';readToggle.setAttribute('aria-pressed',String(running));readToggle.setAttribute('aria-label',label);readToggle.title=label;readToggle.querySelector('.ta-audio-icon').textContent=running?'Ⅱ':'▶';readStatus.textContent=narration.speaking?(narration.paused?'Resume':'Pause'):journal?'Listen to journal':'Listen to interview';status.textContent=describe();for(const s of selects)s.disabled=narration.speaking||voices.list.length<2}
   function clear(){if(timer){clearTimeout(timer);timer=0}if(narration.active){narration.active.classList.remove('ta-narrating');narration.active=null}}
   function finish(){clear();utterance=null;narration.speaking=false;narration.paused=false;narration.items=[];narration.index=0;unduck();ui()}
   function stop(){narration.token++;utterance=null;synth.cancel();if(synth.paused)synth.resume();error='';finish()}
   function fail(message){error=message;utterance=null;narration.paused=true;unduck();ui()}
   function next(token){if(token!==narration.token||!narration.speaking||narration.paused||utterance)return;if(narration.index>=narration.items.length){finish();return}const item=narration.items[narration.index];if(journal&&!synth.getVoices().some(v=>key(v)===key(voices.Harm||{}))){fail('George unavailable. Enable George and resume to retry this sentence.');return}clear();narration.active=item.el;item.el.classList.add('ta-narrating');const u=new SpeechSynthesisUtterance(item.text);utterance=u;u.lang=voices[item.role]?.lang||lang;u.rate=getRate();u.pitch=1;u.volume=1;if(voices[item.role])u.voice=voices[item.role];const current=()=>token===narration.token&&utterance===u;
-    u.onstart=()=>{if(current()&&!narration.paused)duck()};u.onend=()=>{if(!current())return;utterance=null;narration.index++;if(narration.index===narration.items.length){finish();return}if(!narration.paused)timer=setTimeout(()=>{timer=0;next(token)},narration.items[narration.index].turn===item.turn?180:350)};
+    u.onstart=()=>{if(current()&&!narration.paused){if(item.role==='Harm'&&isGeorge(u.voice))rememberGeorge(u.voice);duck()}};u.onend=()=>{if(!current())return;utterance=null;narration.index++;if(narration.index===narration.items.length){finish();return}if(!narration.paused)timer=setTimeout(()=>{timer=0;next(token)},narration.items[narration.index].turn===item.turn?180:350)};
     u.onerror=()=>{if(current())fail('Speech interrupted. Resume retries this sentence.')};try{speak(u)}catch{if(current())fail('Speech unavailable. Resume retries this sentence.')}
   }
   function start(){stop();refresh();if(journal&&!voices.Harm){ui();return}try{narration.items=(journal?collectJournal(main,lang):collect(main,lang)).items}catch{error=journal?'Journal text could not be read completely.':'Interview structure could not be read completely.';ui();return}narration.index=0;narration.speaking=true;narration.paused=false;ui();next(narration.token)}
   function pause(){if(!narration.speaking||narration.paused)return;narration.paused=true;if(timer){clearTimeout(timer);timer=0}if(utterance)synth.pause();unduck();ui()}
-  function resume(){if(!narration.speaking||!narration.paused)return;if(journal&&!utterance){const fixed=journalVoice(synth.getVoices(),lang);if(!fixed.Harm){error='George unavailable. Enable George and resume to retry this sentence.';ui();return}voices=fixed}narration.paused=false;error='';duck();ui();if(synth.paused||utterance)synth.resume();if(!utterance)next(narration.token)}
+  function resume(){if(!narration.speaking||!narration.paused)return;if(journal&&!utterance){const fixed=journalVoice(synth.getVoices(),lang,key(voices.Harm||{}));if(!fixed.Harm){error='George unavailable. Enable George and resume to retry this sentence.';ui();return}voices=fixed}narration.paused=false;error='';duck();ui();if(synth.paused||utterance)synth.resume();if(!utterance)next(narration.token)}
   readToggle.addEventListener('click',()=>!narration.speaking?start():narration.paused?resume():pause());readStop.addEventListener('click',stop);readRate.value=String(getRate());readRate.addEventListener('change',()=>{setRate(Math.min(1.3,Math.max(.8,Number(readRate.value)||.9)))});
   synth.addEventListener('voiceschanged',()=>{if(!narration.speaking)refresh()});window.addEventListener('pagehide',stop);refresh();return {stop};
 }
-window.__TA_INTERVIEW_DIALOGUE__={pair,collect,split,install,journalVoice,collectJournal};
+window.__TA_INTERVIEW_DIALOGUE__={pair,collect,split,install,journalVoice,collectJournal,sharedGeorge,interviewChoices};
 })();
