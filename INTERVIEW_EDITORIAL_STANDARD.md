@@ -18,7 +18,7 @@ The governing editorial reference for future interviews is **Engineering Energy 
 
 ## 2. Editorial responsibilities and disclosure
 
-- Harm Booij is the creator and architect whose project vision is represented.
+- THE ARCHITECT is the creator and architect whose project vision is represented.
 - The interviewer acts as a professionally critical questioner, not as a promoter or an independent external journalist whose involvement has not occurred.
 - AI-assisted drafting may organise documented project material and formulate questions and proposed answers. It may not invent personal experiences, testimony, quotations, discoveries, external endorsements, customer adoption or research achievements.
 - Every interview requires the creator's editorial approval before publication. Approval of a title does not approve an interview body.
