@@ -4,7 +4,7 @@
 
 ## THE ARCHITECT — Commercial Enterprise Edition
 
-[Enterprise framework](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) presents V1.1 CE2 as a separate commercial licence (22 chapters, 19 assurance controls, 25 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE2-L1 pre-purchase licence](https://drive.google.com/drive/folders/1eOO7Bc_XZ5ohdLsmQjg9Jj0-7jLubWEK?usp=sharing) is available separately. Seller asking price USD 10,000; final checkout price and terms apply. No private master or protected operational material is published here. This is the sole current commercial framework offering.
+[Enterprise framework](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) presents V1.1 CE6 as a separate commercial licence (22 chapters, 27 assurance controls, 39 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE6-L1 pre-purchase licence](https://drive.google.com/file/d/1WTw9pm3IJJM-ESWIxQ1aZms9gPmQ6h0H/view) requires Drive access. Regular one-time licence fee EUR 14,400 (P3); EUR 10,800 offer reported on 14 December 2026, subject to Payhip availability and terms. No private master or protected operational material is published here. This is the sole current commercial framework offering.
 
 ## The Architect's Journal
 
@@ -79,7 +79,7 @@ The content gate distinguishes dated source observations, priced scope, hypothet
 
 ## THE ARCHITECT · Governance framework
 
-[Governance framework](https://thearchitect-max.github.io/MyProjects/governance-framework.html) presents the creator's professional foundation. Commercial Enterprise Edition V1.1 CE2 is the sole current framework offering, licensed via Payhip. The current enterprise overview and pre-purchase licence are publicly accessible. The creator's five professional perspectives are self-reflections, not independent reviews. No Private Master, paid files or confidential methods are published. The portfolio does not process orders, payments or purchased-file delivery.
+[Governance framework](https://thearchitect-max.github.io/MyProjects/governance-framework.html) presents the creator's professional foundation. Commercial Enterprise Edition V1.1 CE6 is the sole current framework offering, licensed via Payhip. The current enterprise overview is public; CE6-L1 licence access must be verified before purchase. The creator's five professional perspectives are self-reflections, not independent reviews. No Private Master, paid files or confidential methods are published. The portfolio does not process orders, payments or purchased-file delivery.
 
 ## Commercial brand independence
 
