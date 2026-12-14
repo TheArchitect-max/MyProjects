@@ -13,11 +13,20 @@ SHORT_LABELS = {key: key.capitalize() for key in (*FIVE_WS, 'how')}
 SHORT_LABELS['future-vision'] = 'Future vision'
 EDITORIAL_IDS = ('who', 'why', 'what', 'when', 'challenge', 'where', 'future-vision', 'final-question')
 EDITORIAL_FUNCTIONS = ('THE ORIGIN', 'THE FUNDAMENTAL QUESTION', 'THE ARCHITECTURE', 'THE EVIDENCE', 'THE CHALLENGE', 'THE APPLICATION', 'THE ULTIMATE OBJECTIVE', 'THE FINAL QUESTION')
+LONG_FORM_IDS = ('who', 'why', 'what', 'prediction', 'challenge', 'where', 'independence', 'when', 'ownership', 'future-vision')
+LONG_FORM_FUNCTIONS = ('THE ORIGIN', 'THE FUNDAMENTAL QUESTION', 'THE ARCHITECTURE', 'THE PREDICTION', 'THE CHALLENGE', 'THE APPLICATION', 'VALIDATION BEYOND AI', 'THE EVIDENCE', 'SCIENTIFIC INDEPENDENCE & INTELLECTUAL PROPERTY', 'THE ULTIMATE OBJECTIVE')
+
+
+def editorial_structure(story):
+    if story.get('editorial', {}).get('layout') == 'scientific-long-form':
+        return LONG_FORM_IDS, LONG_FORM_FUNCTIONS
+    return EDITORIAL_IDS, EDITORIAL_FUNCTIONS
 
 
 def chapter_label(section):
     if 'editorialFunction' in section:
-        return f"{EDITORIAL_IDS.index(section['id']) + 1:02d} / {section['editorialFunction']}"
+        number = section['chapterNumber'] if 'chapterNumber' in section else EDITORIAL_IDS.index(section['id']) + 1
+        return f"{number:02d} / {section['editorialFunction']}"
     return SHORT_LABELS.get(section['id'], section['heading'])
 
 
@@ -188,6 +197,25 @@ def paragraphs(lines):
     return '\n'.join(f'            <p>{escape(line)}</p>' for line in lines)
 
 
+def render_answer(qa):
+    table = qa.get('table')
+    if not table:
+        return paragraphs(qa['answer'])
+    if (set(table) != {'after', 'headers', 'rows'} or not isinstance(table['after'], int)
+            or not 1 <= table['after'] <= len(qa['answer']) or len(table['headers']) != 2
+            or not table['rows'] or any(len(row) != 2 for row in table['rows'])):
+        raise ValueError('Invalid interview comparison table')
+    head = ''.join(f'<th scope="col">{escape(h)}</th>' for h in table['headers'])
+    body = ''.join(f'<tr><th scope="row">{escape(row[0])}</th><td>{escape(row[1])}</td></tr>' for row in table['rows'])
+    markup = f'            <div class="interview-table-wrap"><table class="interview-table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+    lines = []
+    for i, line in enumerate(qa['answer'], 1):
+        lines.append(paragraphs([line]))
+        if i == table['after']:
+            lines.append(markup)
+    return '\n'.join(lines)
+
+
 def render_section(section):
     key = section['id']
     heading = escape(section['heading'])
@@ -198,7 +226,7 @@ def render_section(section):
         questions.append(f'''        <div class="exchange">
           <h3>{escape(qa['question'])}</h3>
           <div class="answer">
-{paragraphs(qa['answer'])}
+{render_answer(qa)}
           </div>
         </div>''')
     return f'''      <section class="interview-chapter" id="{key}" aria-labelledby="{key}-heading">
@@ -211,14 +239,16 @@ def render_takeaways(story):
     items = story.get('executiveTakeaways')
     if items is None:
         return ''
-    if (not isinstance(items, list) or len(items) != 3
+    expected = 5 if story.get('editorial', {}).get('layout') == 'scientific-long-form' else 3
+    heading = 'Executive Takeaways' if expected == 5 else 'Executive Takeaway'
+    if (not isinstance(items, list) or len(items) != expected
             or any(not isinstance(item, dict) or set(item) != {'title', 'text'}
                    or any(not isinstance(value, str) or not value.strip() for value in item.values())
                    for item in items)):
-        raise ValueError('Executive Takeaway requires exactly three titled points')
+        raise ValueError(f'Executive Takeaway requires exactly {expected} titled points')
     rows = '\n'.join(f'              <li><p><strong>{escape(item["title"])}</strong> {escape(item["text"])}</p></li>' for item in items)
-    return f'''          <aside class="interview-takeaways" aria-label="Executive Takeaway">
-            <h2 class="journal-label">Executive Takeaway</h2>
+    return f'''          <aside class="interview-takeaways" aria-label="{heading}">
+            <h2 class="journal-label">{heading}</h2>
             <ol>
 {rows}
             </ol>
@@ -237,8 +267,12 @@ def render_article(project, story, base):
     aliases = [alias for section in sections for alias in section.get('aliases', [])]
     if len(set(section_ids + aliases)) != len(section_ids + aliases) or not all(re.fullmatch(r'[a-z][a-z0-9-]*', key) for key in aliases):
         raise ValueError(f'Invalid legacy anchors for {project["ref"]}')
-    if editorial and (tuple(section_ids) != EDITORIAL_IDS or tuple(s.get('editorialFunction') for s in sections) != EDITORIAL_FUNCTIONS):
+    expected_ids, expected_functions = editorial_structure(story)
+    if editorial and (tuple(section_ids) != expected_ids or tuple(s.get('editorialFunction') for s in sections) != expected_functions):
         raise ValueError(f'Invalid editorial structure for {project["ref"]}')
+    long_form = editorial and editorial.get('layout') == 'scientific-long-form'
+    if long_form:
+        sections = [dict(s, chapterNumber=i) for i, s in enumerate(sections, 1)]
     topics = '\n'.join(f'<li><a href="#{s["id"]}">{escape(chapter_label(s))}</a></li>' for s in sections)
     published = date.fromisoformat(story['published'])
     title = escape(story['title'])
@@ -256,10 +290,15 @@ def render_article(project, story, base):
     credits = '<br>'.join(escape(line) for line in story['credit'])
     chapters = '\n'.join(render_section(s) for s in sections)
     takeaways = render_takeaways(story)
+    subtitle = f'\n        <p class="journal-deck">{escape(story["subtitle"])}</p>' if story.get('subtitle') else ''
+    closing = ''
+    if story.get('closingPerspective'):
+        closing = '          <section class="interview-intro" aria-labelledby="closing-perspective-heading"><h2 id="closing-perspective-heading">Closing Perspective</h2>\n' + paragraphs(story['closingPerspective']) + '\n          </section>\n'
+    body = (chapters + '\n' + takeaways + closing.rstrip('\n')) if long_form else takeaways + chapters
     content = f'''    <article>
       <header class="article-masthead">
         <nav class="journal-breadcrumb" aria-label="Breadcrumb"><a href="{prefix}interviews/">Interviews</a><span aria-hidden="true">/</span><a href="{display_url}">{project_name}</a></nav>
-        <h1>{title}</h1>
+        <h1>{title}</h1>{subtitle}
         <p class="article-byline">An interview with <strong>THE ARCHITECT</strong> <span aria-hidden="true">·</span> <time datetime="{published.isoformat()}">{published.day} {published.strftime('%B %Y')}</time></p>{metadata}
         <div class="article-start"><a class="journal-button" href="#{sections[0]['id']}">Start the interview</a><a class="text-link" href="#future-vision">Jump to the future vision</a></div>
       </header>
@@ -270,7 +309,7 @@ def render_article(project, story, base):
         </nav></aside>
         <div class="interview-copy">
           <div class="interview-intro">{paragraphs(story['introduction'])}</div>
-{takeaways}{chapters}
+{body}
           <footer class="interview-end">
             <p class="journal-label">About this interview</p>
             <p class="credit">{credits}</p>
@@ -281,8 +320,9 @@ def render_article(project, story, base):
         </div>
       </div>
     </article>'''
-    return page(story['title'] + ' · ' + project['title'], story['summary'],
+    result = page(story['title'] + ' · ' + project['title'], story['summary'],
                 story_path(project['slug']), base, content, article=True)
+    return result.replace('interviews.css?v=3', 'interviews.css?v=4') if long_form else result
 
 
 def build_interviews(root: Path, projects, base):

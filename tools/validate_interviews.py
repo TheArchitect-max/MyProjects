@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
-from build_interviews import EDITORIAL_IDS, EDITORIAL_FUNCTIONS, reading_minutes, editorial_only_projects
+from build_interviews import editorial_structure, reading_minutes, editorial_only_projects
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -123,8 +123,10 @@ def validate():
         article = Page(sources[slug].with_name('index.html'))
         info = story.get('editorial')
         assert info and info['standard'] == '1.0', slug
-        assert tuple(s['id'] for s in story['sections']) == EDITORIAL_IDS, slug
-        assert tuple(s['editorialFunction'] for s in story['sections']) == EDITORIAL_FUNCTIONS, slug
+        expected_ids, expected_functions = editorial_structure(story)
+        long_form = info.get('layout') == 'scientific-long-form'
+        assert tuple(s['id'] for s in story['sections']) == expected_ids, slug
+        assert tuple(s['editorialFunction'] for s in story['sections']) == expected_functions, slug
         assert len(story['sections'][4]['questions']) >= 3, slug
         assert info['disclosure'] in article.text, slug
         assert 'not a transcript of an independently conducted interview' in info['disclosure'], slug
@@ -152,13 +154,17 @@ def validate():
         cursor = 0
         for line in story['introduction']:
             cursor = article.text.index(line, cursor) + 1
-        if 'executiveTakeaways' in story:
-            points = story['executiveTakeaways']
-            assert len(points) == 3, slug
-            cursor = article.text.index('Executive Takeaway', cursor) + 1
-            for point in points:
-                cursor = article.text.index(point['title'], cursor) + 1
-                cursor = article.text.index(point['text'], cursor) + 1
+        def check_takeaways(cursor):
+            if 'executiveTakeaways' in story:
+                points = story['executiveTakeaways']
+                assert len(points) == (5 if long_form else 3), slug
+                cursor = article.text.index('Executive Takeaways' if long_form else 'Executive Takeaway', cursor) + 1
+                for point in points:
+                    cursor = article.text.index(point['title'], cursor) + 1
+                    cursor = article.text.index(point['text'], cursor) + 1
+            return cursor
+        if not long_form:
+            cursor = check_takeaways(cursor)
         for section in story['sections']:
             assert '#' + section['id'] in links, (slug, section['id'])
             assert section['questions'], slug
@@ -166,9 +172,19 @@ def validate():
             for qa in section['questions']:
                 cursor = article.text.index(qa['question'], cursor) + 1
                 assert qa['answer'], (slug, qa['question'])
-                for paragraph in qa['answer']:
+                for i, paragraph in enumerate(qa['answer'], 1):
                     cursor = article.text.index(paragraph, cursor) + 1
+                    if qa.get('table', {}).get('after') == i:
+                        table = qa['table']
+                        for cell in [*table['headers'], *(cell for row in table['rows'] for cell in row)]:
+                            cursor = article.text.index(cell, cursor) + 1
                 total_questions += 1
+        if long_form:
+            cursor = check_takeaways(cursor)
+            if story.get('closingPerspective'):
+                cursor = article.text.index('Closing Perspective', cursor) + 1
+                for line in story['closingPerspective']:
+                    cursor = article.text.index(line, cursor) + 1
         assert story['editorialNote'] in article.text[cursor:], slug
     return dict(interviews=len(sources), questions=total_questions, chapters=total_chapters, projectPairsChecked=len(projects), editorialOnlyInterviews=len(standalone_projects))
 

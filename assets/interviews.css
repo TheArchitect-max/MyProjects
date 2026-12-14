@@ -128,3 +128,11 @@
 .interview-takeaways li + li { margin-top: .85rem; }
 .interview-takeaways p { margin: 0; font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
 .interview-takeaways strong { color: var(--ink); }
+
+/* Long-form scientific interview evidence tables. */
+.interview-table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+.interview-table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.5; }
+.interview-table th, .interview-table td { border-bottom: 1px solid var(--rule); padding: .65rem .5rem; text-align: left; vertical-align: top; }
+.interview-table thead th { color: var(--accent); }
+.interview-table tbody th { font-weight: normal; }
+.interview-table td { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
