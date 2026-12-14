@@ -1,6 +1,6 @@
 {
   "schema": "pricing-calculation-check-1",
-  "basisDate": "2026-12-09",
+  "basisDate": "2026-12-14",
   "status": "PASS",
   "scope": "Arithmetic consistency of disclosed seller inputs, model outputs, cost budgets, currency conversion and totals. This is not independent validation of assumed effort, market value, product performance, ownership or transfer readiness.",
   "displayCurrency": {
@@ -15,88 +15,88 @@
     "projects": 141,
     "modelOutputs": 564,
     "usdConversions": 1128,
-    "costBudgets": 208,
+    "costBudgets": 209,
     "conditionalReferences": 67,
     "portfolioTotals": 8
   },
   "totals": [
     {
       "key": "sellerAskEUR",
-      "sumEUR": 26202500,
-      "publishedEUR": 26202500,
-      "convertedUSD": 28738902,
-      "publishedUSD": 28738902,
-      "sumRoundedProjectUSD": 28738904,
+      "sumEUR": 26216000,
+      "publishedEUR": 26216000,
+      "convertedUSD": 28753709,
+      "publishedUSD": 28753709,
+      "sumRoundedProjectUSD": 28753711,
       "usdRoundingDifference": -2,
       "match": true
     },
     {
       "key": "negotiationLowEUR",
-      "sumEUR": 20935300,
-      "publishedEUR": 20935300,
-      "convertedUSD": 22961837,
-      "publishedUSD": 22961837,
-      "sumRoundedProjectUSD": 22961840,
+      "sumEUR": 20946100,
+      "publishedEUR": 20946100,
+      "convertedUSD": 22973682,
+      "publishedUSD": 22973682,
+      "sumRoundedProjectUSD": 22973685,
       "usdRoundingDifference": -3,
       "match": true
     },
     {
       "key": "negotiationHighEUR",
-      "sumEUR": 32806125,
-      "publishedEUR": 32806125,
-      "convertedUSD": 35981758,
-      "publishedUSD": 35981758,
-      "sumRoundedProjectUSD": 35981775,
-      "usdRoundingDifference": -17,
+      "sumEUR": 32823000,
+      "publishedEUR": 32823000,
+      "convertedUSD": 36000266,
+      "publishedUSD": 36000266,
+      "sumRoundedProjectUSD": 36000284,
+      "usdRoundingDifference": -18,
       "match": true
     },
     {
       "key": "replacementCostEUR",
-      "sumEUR": 109954500,
-      "publishedEUR": 109954500,
-      "convertedUSD": 120598096,
-      "publishedUSD": 120598096,
-      "sumRoundedProjectUSD": 120598098,
-      "usdRoundingDifference": -2,
+      "sumEUR": 110001000,
+      "publishedEUR": 110001000,
+      "convertedUSD": 120649097,
+      "publishedUSD": 120649097,
+      "sumRoundedProjectUSD": 120649100,
+      "usdRoundingDifference": -3,
       "match": true
     },
     {
       "key": "marketComparableProxyEUR",
-      "sumEUR": 123814542,
-      "publishedEUR": 123814542,
-      "convertedUSD": 135799790,
-      "publishedUSD": 135799790,
-      "sumRoundedProjectUSD": 135799794,
+      "sumEUR": 123859996,
+      "publishedEUR": 123859996,
+      "convertedUSD": 135849644,
+      "publishedUSD": 135849644,
+      "sumRoundedProjectUSD": 135849648,
       "usdRoundingDifference": -4,
       "match": true
     },
     {
       "key": "incomeLicensingProxyEUR",
-      "sumEUR": 145103488,
-      "publishedEUR": 145103488,
-      "convertedUSD": 159149506,
-      "publishedUSD": 159149506,
-      "sumRoundedProjectUSD": 159149506,
+      "sumEUR": 145156847,
+      "publishedEUR": 145156847,
+      "convertedUSD": 159208030,
+      "publishedUSD": 159208030,
+      "sumRoundedProjectUSD": 159208030,
       "usdRoundingDifference": 0,
       "match": true
     },
     {
       "key": "probabilityAdjustedStrategicValueEUR",
-      "sumEUR": 134802901,
-      "publishedEUR": 134802901,
-      "convertedUSD": 147851822,
-      "publishedUSD": 147851822,
-      "sumRoundedProjectUSD": 147851822,
+      "sumEUR": 134848761,
+      "publishedEUR": 134848761,
+      "convertedUSD": 147902121,
+      "publishedUSD": 147902121,
+      "sumRoundedProjectUSD": 147902121,
       "usdRoundingDifference": 0,
       "match": true
     },
     {
       "key": "triangulatedEconomicReferenceEUR",
-      "sumEUR": 128453250,
-      "publishedEUR": 128453250,
-      "convertedUSD": 140887525,
-      "publishedUSD": 140887525,
-      "sumRoundedProjectUSD": 140887524,
+      "sumEUR": 128500689,
+      "publishedEUR": 128500689,
+      "convertedUSD": 140939556,
+      "publishedUSD": 140939556,
+      "sumRoundedProjectUSD": 140939555,
       "usdRoundingDifference": 1,
       "match": true
     }
@@ -105,9 +105,9 @@
     "projectCount": 141,
     "discountPercent": 10,
     "payablePercent": 90,
-    "individualAskingTotalEUR": 26202500,
-    "savingEUR": 2620250,
-    "packageAskingEUR": 23582250
+    "individualAskingTotalEUR": 26216000,
+    "savingEUR": 2621600,
+    "packageAskingEUR": 23594400
   },
   "projects": [
     {
@@ -8967,88 +8967,88 @@
       "modelChecks": [
         {
           "key": "marketComparableProxyEUR",
-          "publishedEUR": 3416851,
-          "recomputedEUR": 3416851,
-          "formula": "round(3495500 × 1.15 × 1 × 0.85) = 3416851",
+          "publishedEUR": 3462305,
+          "recomputedEUR": 3462305,
+          "formula": "round(3542000 × 1.15 × 1 × 0.85) = 3462305",
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "publishedEUR": 4011086,
-          "recomputedEUR": 4011086,
-          "formula": "round(3495500 × 1.35 × 1 × 0.85) = 4011086",
+          "publishedEUR": 4064445,
+          "recomputedEUR": 4064445,
+          "formula": "round(3542000 × 1.35 × 1 × 0.85) = 4064445",
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "publishedEUR": 3447385,
-          "recomputedEUR": 3447385,
-          "formula": "round(3495500 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 0.85) = 3447385",
+          "publishedEUR": 3493245,
+          "recomputedEUR": 3493245,
+          "formula": "round(3542000 × 2.75 × 0.95 × 0.55 × 0.85 × 0.95 × 0.85) = 3493245",
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "publishedEUR": 3566047,
-          "recomputedEUR": 3566047,
-          "formula": "round(3495500 × 0.25 + 3416851 × 0.2 + 4011086 × 0.2 + 3447385 × 0.35) = 3566047",
+          "publishedEUR": 3613486,
+          "recomputedEUR": 3613486,
+          "formula": "round(3542000 × 0.25 + 3462305 × 0.2 + 4064445 × 0.2 + 3493245 × 0.35) = 3613486",
           "match": true
         }
       ],
       "usdChecks": [
         {
           "key": "sellerAskEUR",
-          "eur": 981000,
-          "publishedUSD": 1075961,
-          "convertedUSD": 1075961,
+          "eur": 994500,
+          "publishedUSD": 1090768,
+          "convertedUSD": 1090768,
           "match": true
         },
         {
           "key": "negotiationLowEUR",
-          "eur": 784800,
-          "publishedUSD": 860769,
-          "convertedUSD": 860769,
+          "eur": 795600,
+          "publishedUSD": 872614,
+          "convertedUSD": 872614,
           "match": true
         },
         {
           "key": "negotiationHighEUR",
-          "eur": 1226250,
-          "publishedUSD": 1344951,
-          "convertedUSD": 1344951,
+          "eur": 1243125,
+          "publishedUSD": 1363460,
+          "convertedUSD": 1363460,
           "match": true
         },
         {
           "key": "replacementCostEUR",
-          "eur": 3495500,
-          "publishedUSD": 3833864,
-          "convertedUSD": 3833864,
+          "eur": 3542000,
+          "publishedUSD": 3884866,
+          "convertedUSD": 3884866,
           "match": true
         },
         {
           "key": "marketComparableProxyEUR",
-          "eur": 3416851,
-          "publishedUSD": 3747602,
-          "convertedUSD": 3747602,
+          "eur": 3462305,
+          "publishedUSD": 3797456,
+          "convertedUSD": 3797456,
           "match": true
         },
         {
           "key": "incomeLicensingProxyEUR",
-          "eur": 4011086,
-          "publishedUSD": 4399359,
-          "convertedUSD": 4399359,
+          "eur": 4064445,
+          "publishedUSD": 4457883,
+          "convertedUSD": 4457883,
           "match": true
         },
         {
           "key": "probabilityAdjustedStrategicValueEUR",
-          "eur": 3447385,
-          "publishedUSD": 3781092,
-          "convertedUSD": 3781092,
+          "eur": 3493245,
+          "publishedUSD": 3831391,
+          "convertedUSD": 3831391,
           "match": true
         },
         {
           "key": "triangulatedEconomicReferenceEUR",
-          "eur": 3566047,
-          "publishedUSD": 3911240,
-          "convertedUSD": 3911240,
+          "eur": 3613486,
+          "publishedUSD": 3963271,
+          "convertedUSD": 3963271,
           "match": true
         }
       ],
@@ -9181,6 +9181,21 @@
           "allowance": 0.15,
           "recomputedWithAllowanceEUR": 24214.4,
           "publishedWithAllowanceEUR": 24214.4,
+          "directMatch": true,
+          "allowanceMatch": true,
+          "workPackagesMatch": true,
+          "adoptedIncrementMatch": true,
+          "resultingAnchorMatch": true,
+          "match": true
+        },
+        {
+          "budgetIndex": 9,
+          "method": "432 hours × EUR 94/hour",
+          "recomputedDirectEUR": 40608,
+          "publishedDirectEUR": 40608,
+          "allowance": 0.15,
+          "recomputedWithAllowanceEUR": 46699.2,
+          "publishedWithAllowanceEUR": 46699.2,
           "directMatch": true,
           "allowanceMatch": true,
           "workPackagesMatch": true,
@@ -17285,7 +17300,7 @@
   "publicFiles": {
     "pricingCatalogue": {
       "path": "assets/pricing-catalogue.json",
-      "sha256": "47a426a35b845ec57210a3ce8ab609d302841cf1c88ab0fb220f6cd33835d4e9"
+      "sha256": "6b451ad7730c72544b09dbe2b8e7cd2c8fcd99f8f1773e96cf93a451142498d8"
     },
     "calculationModule": {
       "path": "assets/pricing-math.js",

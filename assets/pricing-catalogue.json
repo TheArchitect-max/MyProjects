@@ -1,8 +1,8 @@
 {
   "schema": "public-pricing-1",
-  "basisDate": "2026-12-09",
+  "basisDate": "2026-12-14",
   "currency": "EUR",
-  "statement": "Seller asking references for all 141 accessible private project repositories; historical retained price anchors preserved and separately scoped additional work added. Supporting assets include unique work only. EUR authoritative; market value not established.",
+  "statement": "Seller asking references for the 141 individually priced private assets; 9 December references retained except TA-IP-077, updated 14 December for distinct R8–R14 work. EUR authoritative; market value not established.",
   "fields": [
     {
       "key": "sellerAskEUR",
@@ -46,14 +46,14 @@
     }
   ],
   "portfolio": {
-    "sellerAskEUR": 26202500,
-    "negotiationLowEUR": 20935300,
-    "negotiationHighEUR": 32806125,
-    "replacementCostEUR": 109954500,
-    "marketComparableProxyEUR": 123814542,
-    "incomeLicensingProxyEUR": 145103488,
-    "probabilityAdjustedStrategicValueEUR": 134802901,
-    "triangulatedEconomicReferenceEUR": 128453250
+    "sellerAskEUR": 26216000,
+    "negotiationLowEUR": 20946100,
+    "negotiationHighEUR": 32823000,
+    "replacementCostEUR": 110001000,
+    "marketComparableProxyEUR": 123859996,
+    "incomeLicensingProxyEUR": 145156847,
+    "probabilityAdjustedStrategicValueEUR": 134848761,
+    "triangulatedEconomicReferenceEUR": 128500689
   },
   "displayCurrency": {
     "base": "EUR",
@@ -8255,22 +8255,22 @@
     {
       "ref": "TA-IP-077",
       "values": {
-        "sellerAskEUR": 981000,
-        "negotiationLowEUR": 784800,
-        "negotiationHighEUR": 1226250,
-        "replacementCostEUR": 3495500,
-        "marketComparableProxyEUR": 3416851,
-        "incomeLicensingProxyEUR": 4011086,
-        "probabilityAdjustedStrategicValueEUR": 3447385,
-        "triangulatedEconomicReferenceEUR": 3566047
+        "sellerAskEUR": 994500,
+        "negotiationLowEUR": 795600,
+        "negotiationHighEUR": 1243125,
+        "replacementCostEUR": 3542000,
+        "marketComparableProxyEUR": 3462305,
+        "incomeLicensingProxyEUR": 4064445,
+        "probabilityAdjustedStrategicValueEUR": 3493245,
+        "triangulatedEconomicReferenceEUR": 3613486
       },
-      "basisDate": "2026-12-09",
+      "basisDate": "2026-12-14",
       "sourceIds": [
         "WIPO-COST",
         "KNAB-2026",
         "UPWORK-RATES"
       ],
-      "costBasisNote": "Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.",
+      "costBasisNote": "Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.",
       "costBudgets": [
         {
           "kind": "Scoped implementation reproduction budget",
@@ -8635,6 +8635,74 @@
           "currentRecreationCostEUR": 3495500,
           "boundary": "Estimated equivalent first-party reproduction work only; not logged labour, expenditure, independent quotation or market value. Prior scope, repeated historical versions, third-party rights and future work excluded.",
           "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-14",
+          "scope": "Accepted R8–R14 incremental first-party software, validation and recovery tooling",
+          "sourceEdition": "NEW_MAIN_DELTA_20261214",
+          "workPackages": [
+            {
+              "scope": "R8 — Planned measurement information retention",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "R9 — Timing uncertainty",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "R10 — Missing command observations",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "R11 — Missing voltage observations",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "R12 — Joint measurement feasibility",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "R13 — Acquisition-order consistency",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "R14 — Shared-clock uncertainty",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Incremental validation and numerical review",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Recovery and archive tooling",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Numerical compatibility and notebook repair",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 432,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 40608,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 46699.2,
+          "adoptedRecreationIncrementEUR": 46500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 3495500,
+          "currentRecreationCostEUR": 3542000,
+          "boundary": "Estimated equivalent first-party reproduction effort, not logged work, expenditure, independent quotation or market value. Prior scope, duplicate archives, external rights and future work excluded. Synthetic acceptance only.",
+          "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy.",
+          "effortSensitivity": {
+            "lowEffortHours": 216,
+            "baseEffortHours": 432,
+            "highEffortHours": 864,
+            "lowCostEUR": 23000,
+            "baseCostEUR": 46500,
+            "highCostEUR": 93000,
+            "sensitivityBasis": "50%-200% of incremental effort; not a confidence interval. Prior baseline held fixed."
+          }
         }
       ],
       "futureReference": {
@@ -8651,19 +8719,19 @@
         "route": "Research / R&D licensing"
       },
       "valuesUSD": {
-        "sellerAskUSD": 1075961,
-        "negotiationLowUSD": 860769,
-        "negotiationHighUSD": 1344951,
-        "replacementCostUSD": 3833864,
-        "marketComparableProxyUSD": 3747602,
-        "incomeLicensingProxyUSD": 4399359,
-        "probabilityAdjustedStrategicValueUSD": 3781092,
-        "triangulatedEconomicReferenceUSD": 3911240
+        "sellerAskUSD": 1090768,
+        "negotiationLowUSD": 872614,
+        "negotiationHighUSD": 1363460,
+        "replacementCostUSD": 3884866,
+        "marketComparableProxyUSD": 3797456,
+        "incomeLicensingProxyUSD": 4457883,
+        "probabilityAdjustedStrategicValueUSD": 3831391,
+        "triangulatedEconomicReferenceUSD": 3963271
       },
       "assessment": {
-        "assessedOn": "2026-12-09",
-        "offeredEdition": "P3t R7",
-        "financialScopeRule": "19 November seller baseline preserved; only distinct new first-party work added. Separate written candidates are not release accepted.",
+        "assessedOn": "2026-12-14",
+        "offeredEdition": "P3t R14",
+        "financialScopeRule": "9 December seller baseline preserved; only distinct accepted first-party work after R7 added.",
         "costEvidenceStatus": "PARTIAL_SCOPED_BUDGET",
         "costEvidenceLabel": "Retained base with partially scoped work budgets",
         "costEvidenceNote": "Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.",
@@ -8676,7 +8744,7 @@
         },
         "marketValueStatus": "NOT_ESTABLISHED",
         "commercialEvidence": "No attributable project revenue, executed comparable IP sale, accepted external valuation or independently calibrated probability model is established in this assessment.",
-        "acceptancePosition": "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification."
+        "acceptancePosition": "Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished."
       }
     },
     {
@@ -17017,13 +17085,13 @@
     }
   ],
   "portfolioUSD": {
-    "sellerAskUSD": 28738902,
-    "negotiationLowUSD": 22961837,
-    "negotiationHighUSD": 35981758,
-    "replacementCostUSD": 120598096,
-    "marketComparableProxyUSD": 135799790,
-    "incomeLicensingProxyUSD": 159149506,
-    "probabilityAdjustedStrategicValueUSD": 147851822,
-    "triangulatedEconomicReferenceUSD": 140887525
+    "sellerAskUSD": 28753709,
+    "negotiationLowUSD": 22973682,
+    "negotiationHighUSD": 36000266,
+    "replacementCostUSD": 120649097,
+    "marketComparableProxyUSD": 135849644,
+    "incomeLicensingProxyUSD": 159208030,
+    "probabilityAdjustedStrategicValueUSD": 147902121,
+    "triangulatedEconomicReferenceUSD": 140939556
   }
 }

@@ -1,0 +1,144 @@
+{
+  "schema": "targeted-asset-price-refresh-1",
+  "basisDate": "2026-12-14",
+  "assetReference": "TA-IP-077",
+  "previousEdition": "P3t R7",
+  "acceptedEdition": "P3t R14",
+  "baseline": {
+    "recreationEUR": 3495500,
+    "askingEUR": 981000
+  },
+  "increment": {
+    "recreationEUR": 46500,
+    "askingEUR": 13500,
+    "budget": {
+      "kind": "Scoped implementation reproduction budget",
+      "economicAssessmentAt": "2026-12-14",
+      "scope": "Accepted R8–R14 incremental first-party software, validation and recovery tooling",
+      "sourceEdition": "NEW_MAIN_DELTA_20261214",
+      "workPackages": [
+        {
+          "scope": "R8 — Planned measurement information retention",
+          "lowEffortHours": 32
+        },
+        {
+          "scope": "R9 — Timing uncertainty",
+          "lowEffortHours": 40
+        },
+        {
+          "scope": "R10 — Missing command observations",
+          "lowEffortHours": 40
+        },
+        {
+          "scope": "R11 — Missing voltage observations",
+          "lowEffortHours": 48
+        },
+        {
+          "scope": "R12 — Joint measurement feasibility",
+          "lowEffortHours": 56
+        },
+        {
+          "scope": "R13 — Acquisition-order consistency",
+          "lowEffortHours": 48
+        },
+        {
+          "scope": "R14 — Shared-clock uncertainty",
+          "lowEffortHours": 56
+        },
+        {
+          "scope": "Incremental validation and numerical review",
+          "lowEffortHours": 56
+        },
+        {
+          "scope": "Recovery and archive tooling",
+          "lowEffortHours": 32
+        },
+        {
+          "scope": "Numerical compatibility and notebook repair",
+          "lowEffortHours": 24
+        }
+      ],
+      "assumedHours": 432,
+      "hourlyRateEUR": 94,
+      "rawEngineeringCostEUR": 40608,
+      "coordinationToolingAllowance": 0.15,
+      "withAllowanceEUR": 46699.2,
+      "adoptedRecreationIncrementEUR": 46500,
+      "rounding": "DOWN_TO_EUR_500",
+      "previousRecreationCostEUR": 3495500,
+      "currentRecreationCostEUR": 3542000,
+      "boundary": "Estimated equivalent first-party reproduction effort, not logged work, expenditure, independent quotation or market value. Prior scope, duplicate archives, external rights and future work excluded. Synthetic acceptance only.",
+      "sellerAskRule": "30% of adopted recreation increment, rounded down to EUR 500; seller policy.",
+      "effortSensitivity": {
+        "lowEffortHours": 216,
+        "baseEffortHours": 432,
+        "highEffortHours": 864,
+        "lowCostEUR": 23000,
+        "baseCostEUR": 46500,
+        "highCostEUR": 93000,
+        "sensitivityBasis": "50%-200% of incremental effort; not a confidence interval. Prior baseline held fixed."
+      }
+    }
+  },
+  "current": {
+    "values": {
+      "sellerAskEUR": 994500,
+      "negotiationLowEUR": 795600,
+      "negotiationHighEUR": 1243125,
+      "replacementCostEUR": 3542000,
+      "marketComparableProxyEUR": 3462305,
+      "incomeLicensingProxyEUR": 4064445,
+      "probabilityAdjustedStrategicValueEUR": 3493245,
+      "triangulatedEconomicReferenceEUR": 3613486
+    },
+    "valuesUSD": {
+      "sellerAskUSD": 1090768,
+      "negotiationLowUSD": 872614,
+      "negotiationHighUSD": 1363460,
+      "replacementCostUSD": 3884866,
+      "marketComparableProxyUSD": 3797456,
+      "incomeLicensingProxyUSD": 4457883,
+      "probabilityAdjustedStrategicValueUSD": 3831391,
+      "triangulatedEconomicReferenceUSD": 3963271
+    }
+  },
+  "portfolio": {
+    "projectCount": 141,
+    "otherProjectPriceChanges": 0,
+    "values": {
+      "sellerAskEUR": 26216000,
+      "negotiationLowEUR": 20946100,
+      "negotiationHighEUR": 32823000,
+      "replacementCostEUR": 110001000,
+      "marketComparableProxyEUR": 123859996,
+      "incomeLicensingProxyEUR": 145156847,
+      "probabilityAdjustedStrategicValueEUR": 134848761,
+      "triangulatedEconomicReferenceEUR": 128500689
+    },
+    "valuesUSD": {
+      "sellerAskUSD": 28753709,
+      "negotiationLowUSD": 22973682,
+      "negotiationHighUSD": 36000266,
+      "replacementCostUSD": 120649097,
+      "marketComparableProxyUSD": 135849644,
+      "incomeLicensingProxyUSD": 159208030,
+      "probabilityAdjustedStrategicValueUSD": 147902121,
+      "triangulatedEconomicReferenceUSD": 140939556
+    },
+    "fullPortfolioOffer": {
+      "projectCount": 141,
+      "discountPercent": 10,
+      "payablePercent": 90,
+      "individualAskingTotalEUR": 26216000,
+      "savingEUR": 2621600,
+      "packageAskingEUR": 23594400
+    }
+  },
+  "verification": {
+    "method": "Exact source snapshot comparison and documentary acceptance review; arithmetic recalculated for all listed projects; no product tests rerun.",
+    "newFiles": 360,
+    "modifiedFiles": 24,
+    "archiveNewFiles": 286
+  },
+  "boundary": "Retained seller estimate; no independent appraisal, biological validation, production readiness or market value established."
+}
