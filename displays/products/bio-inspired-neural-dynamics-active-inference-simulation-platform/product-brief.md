@@ -2,13 +2,13 @@
 
 TA-IP-077 | Reference name: Iona
 
-Assessment date: 2026-12-09
+Assessment date: 2026-12-14
 
 ## Product overview
 
 Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.
 
-Identified edition: P3t R7
+Identified edition: P3t R14
 
 Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 
@@ -28,7 +28,7 @@ Computational-neuroscience research software with source-locked metadata invento
 - Published-asset metadata inventory and source reconciliation
 - Metadata-only benchmark suitability and subject-group separation checks
 - Bounded suitability reporting, replay and verification
-- Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis
+- Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.
 
 ## Output types
 
@@ -40,17 +40,17 @@ Computational-neuroscience research software with source-locked metadata invento
 
 - Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
-- Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
+- Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
 
 ## Acquisition evidence profile
 
 - Technical scope: V — Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
-- Evidence and validation: E2 — Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. No fresh source execution in this website review.
+- Evidence and validation: E2 — Source-reported v2.9.18 / P3t R14 acceptance: 212 focused tests per Colab round, 1,224 project tests and 78 notebook tests under the qualified reference profile. R14 compares 8,748,000 synthetic combinations per round; historical portability failures retained. No fresh private source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
 
 Development: No separate open candidate at the reviewed snapshot.
 
@@ -73,16 +73,16 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 981,000 | 1,075,961 |
-| Negotiation reference - low | 784,800 | 860,769 |
-| Negotiation reference - high | 1,226,250 | 1,344,951 |
-| Recreation cost estimate | 3,495,500 | 3,833,864 |
-| Marketability cost scenario | 3,416,851 | 3,747,602 |
-| Monetisation cost scenario | 4,011,086 | 4,399,359 |
-| Risk-adjusted strategic reference | 3,447,385 | 3,781,092 |
-| Weighted economic reference | 3,566,047 | 3,911,240 |
+| Seller asking reference | 994,500 | 1,090,768 |
+| Negotiation reference - low | 795,600 | 872,614 |
+| Negotiation reference - high | 1,243,125 | 1,363,460 |
+| Recreation cost estimate | 3,542,000 | 3,884,866 |
+| Marketability cost scenario | 3,462,305 | 3,797,456 |
+| Monetisation cost scenario | 4,064,445 | 4,457,883 |
+| Risk-adjusted strategic reference | 3,493,245 | 3,831,391 |
+| Weighted economic reference | 3,613,486 | 3,963,271 |
 
-Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
@@ -90,19 +90,21 @@ EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not es
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
 
 - Complete published-asset inventory and metadata reconciliation — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
 - Metadata suitability and subject-group diagnostic; Report schema and command interfaces; Reproducibility, negative-path and acceptance tooling — 96 assumed hours; NEW_MAIN_DELTA_20261129
 - Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging — 224 assumed hours; NEW_MAIN_DELTA_20261209
 
+- Accepted R8–R14 incremental first-party work — 432 assumed hours; NEW_MAIN_DELTA_20261214
+
 ## Individual source review
 
-Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records.
+Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.
 
-Remaining limits: Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
+Remaining limits: Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
 
-Price decision: Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+Price decision: Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
 
 Documentary review only; private product tests were not re-executed in this website update.
 

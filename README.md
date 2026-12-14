@@ -168,3 +168,8 @@ The creator-approved seventh interview, **Between Perception and Physical Realit
 ## BIND-AI substantive interview revision — 2026-12-13
 
 [The Biological Foundations of Intelligence](interviews/bio-inspired-neural-dynamics-active-inference-simulation-platform/index.html) is revised against the accepted P3t R12 measurement-consistency evidence. The Extended edition contains 31 questions, eight chapters, three Executive Takeaways and an estimated 13-minute reading time. The [editorial review record](INTERVIEW_BINDAI_EDITORIAL_REVIEW_20261213.md) distinguishes accepted synthetic software results from the outstanding R13 candidate and empirical recording admission. Targeted static checks passed; full Python/browser validation was not run. Original publication date, route, other interviews and commercial records are unchanged.
+
+
+### 14 December 2026 — targeted BIND-AI financial refresh
+
+TA-IP-077 / Iona, P3t R14: EUR 3,542,000 recreation estimate and EUR 994,500 seller asking reference. The 9 December baseline is retained; distinct R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking. The 141 individually priced assets total EUR 26,216,000 asking and EUR 110,001,000 recreation; the fixed 10% full-portfolio offer is EUR 23,594,400. All other project prices are unchanged. See [the dated increment record](audits/BIND_AI_PRICE_REFRESH_20261214.json). Estimates are seller-side references, not independent market value.
