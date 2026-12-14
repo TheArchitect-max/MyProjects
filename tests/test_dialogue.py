@@ -47,6 +47,22 @@ with sync_playwright() as pw:
     setup(voices=[{'name':'Voice 1','lang':'en-US','voiceURI':'one'},{'name':'Voice 2','lang':'en-US','voiceURI':'two'}]);check('unknown gender disclosure','gender not verified' in page.locator('.ta-dialogue-status').inner_text())
     page.locator('summary').click();page.locator('select[aria-label="Interviewer voice"]').select_option(index=1);toggle.click();page.evaluate('finishSentence()');page.wait_for_timeout(450);check('manual voice swap distinct',page.evaluate('spoken[0].voice!==spoken[1].voice && spoken[0].voice==="Voice 2"'))
     setup('<section class="interview-chapter"><div class="exchange"><h3>Question?</h3><div class="answer"><li>Bad</li></div></div></section>');toggle.click();check('unsupported structure fail closed',page.evaluate('spoken.length===0') and 'could not' in page.locator('.ta-dialogue-status').inner_text())
+    # Exercise the actual published page, including both evidence tables.
+    actual=(ROOT/'interviews/fractal-physics-discovery-platform/index.html').read_text()
+    import re
+    main=re.search(r'<main\b[^>]*>(.*?)</main>',actual,re.S).group(1)
+    setup(main)
+    result=page.evaluate('()=>{const r=__TA_INTERVIEW_DIALOGUE__.collect(document.querySelector("main"),"en");return {pairs:r.exchanges,turns:r.turns,items:r.items.map(x=>({role:x.role,turn:x.turn,text:x.text,tag:x.el.tagName}))}}')
+    check('FPDP all 31 exchanges and 62 turns',result['pairs']==31 and result['turns']==62)
+    spoken_rows={}
+    for item in result['items']:
+        if item['tag']=='TR':
+            spoken_rows.setdefault(item['turn'],[]).append(item['text'])
+    row_text=[' '.join(parts) for parts in spoken_rows.values()]
+    check('FPDP both complete table readings',len(row_text)==2 and all(x in row_text[0] for x in ['Predicted relationship. Comparisons.','Target configuration exhibits higher return intensity: 31.','Target configuration exhibits lower return intensity: 70.','Difference remains mathematically unresolved: 7.','Total comparisons: 108.']) and all(x in row_text[1] for x in ['Engineering qualification. Recorded outcome.','Software regression tests: 649/649 PASS.','Validation commands: 27/27 PASS.','Cryptographic output-integrity checks: 54/54 PASS.','Documentation-link verification: 507/507 PASS.']))
+    check('FPDP tables use creator role',all(i['role']=='Answer' for i in result['items'] if i['tag']=='TR'))
+    page.locator('.ta-read-toggle').click();check('FPDP playback starts',page.evaluate('spoken.length===1 && narration.speaking'))
+    setup('<section class="interview-chapter"><div class="exchange"><h3>Question?</h3><div class="answer"><div class="interview-table-wrap"><table class="interview-table"><tbody><tr><td>Malformed</td></tr></tbody></table></div></div></div></section>');page.locator('.ta-read-toggle').click();check('malformed table fails closed',page.evaluate('spoken.length===0') and 'could not' in page.locator('.ta-dialogue-status').inner_text())
     setup();check('long text exact split',page.evaluate('()=>{const s="A. A. "+"word ".repeat(150)+"end."; const p=__TA_INTERVIEW_DIALOGUE__.split(s,"en");return p.join(" ")===s.trim()&&p.every(x=>x.length<=220)}'))
     check('unspaced punctuation preserved',page.evaluate('()=>__TA_INTERVIEW_DIALOGUE__.split("Hello!Next?","en").join(" ")==="Hello!Next?"'))
     browser.close();print(f'{len(passed)}/{len(passed)} PASS — Chromium DOM, mocked speech engine')

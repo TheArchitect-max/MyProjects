@@ -55,14 +55,36 @@ function split(text,lang){
 }
 function collect(main,lang){
   const chapters=[...main.querySelectorAll('section.interview-chapter')],out=[];let exchanges=0,turn=0;
+  const hasText=el=>[...el.childNodes].some(n=>n.nodeType===3&&normalize(n.textContent));
+  const requireStructure=(ok)=>{if(!ok)throw new Error('Unsupported interview exchange')};
+  function readTable(wrapper,turn){
+    const table=wrapper.children[0];
+    requireStructure(wrapper.children.length===1&&!hasText(wrapper)&&table.matches('table.interview-table'));
+    const [head,body]=table.children;
+    requireStructure(table.children.length===2&&!hasText(table)&&head.matches('thead')&&body.matches('tbody'));
+    requireStructure(head.children.length===1&&!hasText(head)&&head.children[0].matches('tr')&&body.children.length>0&&!hasText(body));
+    const header=head.children[0],headers=[...header.children];
+    requireStructure(headers.length===2&&!hasText(header)&&headers.every(c=>c.matches('th[scope="col"]')&&!c.children.length&&normalize(c.textContent)));
+    add(header,'Answer',turn,headers.map(c=>normalize(c.textContent)).join('. ')+'.');
+    for(const row of body.children){
+      const cells=[...row.children];
+      requireStructure(row.matches('tr')&&!hasText(row)&&cells.length===2&&cells[0].matches('th[scope="row"]')&&cells[1].matches('td')&&cells.every(c=>!c.children.length&&normalize(c.textContent)));
+      add(row,'Answer',turn,normalize(cells[0].textContent)+': '+normalize(cells[1].textContent)+'.');
+    }
+  }
   for(const chapter of chapters){const rows=[...chapter.querySelectorAll('.exchange')];if(!rows.length)throw new Error('Empty interview chapter');
     for(const row of rows){const children=[...row.children],q=children[0],a=children[1];
-      if(children.length!==2||!q.matches('h3')||!a.matches('.answer')||!a.children.length||[...a.children].some(p=>!p.matches('p'))||[...a.childNodes].some(n=>n.nodeType===3&&normalize(n.textContent)))throw new Error('Unsupported interview exchange');
-      exchanges++;turn++;add(q,'Interviewer',turn);turn++;for(const p of a.children)add(p,'Answer',turn);
+      requireStructure(children.length===2&&q.matches('h3')&&a.matches('.answer')&&a.children.length&&!hasText(a));
+      exchanges++;turn++;add(q,'Interviewer',turn);turn++;
+      for(const block of a.children){
+        if(block.matches('p'))add(block,'Answer',turn);
+        else if(block.matches('div.interview-table-wrap'))readTable(block,turn);
+        else throw new Error('Unsupported interview exchange');
+      }
     }
   }
   if(!exchanges||exchanges!==main.querySelectorAll('.exchange').length)throw new Error('Incomplete interview coverage');return {items:out,exchanges,turns:turn};
-  function add(el,role,turn){const text=normalize(el.textContent),parts=split(text,lang);if(!parts.length)throw new Error('Empty dialogue text');for(const text of parts)out.push({el,text,role,turn})}
+  function add(el,role,turn,content=el.textContent){const parts=split(content,lang);if(!parts.length)throw new Error('Empty dialogue text');for(const text of parts)out.push({el,text,role,turn})}
 }
 function install({main,box,synth,narration,readToggle,readStatus,readStop,readRate,getRate,setRate,duck,unduck,speak,mode='interview'}){
   const journal=mode==='journal',journalLanding=journal&&!main?.querySelector('article > .issue-prose'),lang=document.documentElement.lang||'en',choices={};let voices=journal?journalNarrator([],lang):pair([],lang),utterance=null,error='',timer=0;
