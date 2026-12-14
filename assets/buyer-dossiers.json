@@ -1,6 +1,6 @@
 {
   "schema": "public-buyer-dossiers-1",
-  "basisDate": "2026-12-09",
+  "basisDate": "2026-12-14",
   "purpose": "Current version, qualification, rights and delivery position for all 141 private project repositories. Supporting assets are distinct scoped work products; no duplicate game or software IP.",
   "definitions": {
     "purpose": "Seller-side evidence, transfer and acquisition-documentation readiness. This is not buyer due diligence and does not replace buyer-specific legal, technical, security or financial review.",
@@ -6082,10 +6082,10 @@
     },
     {
       "ref": "TA-IP-077",
-      "version": "P3t R7",
+      "version": "P3t R14",
       "developmentEdition": "",
       "productPosition": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
-      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -6098,7 +6098,7 @@
           "axis": "evidenceMaturity",
           "label": "Evidence and validation",
           "grade": "E2",
-          "criterion": "Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. No fresh source execution in this website review."
+          "criterion": "Source-reported v2.9.18 / P3t R14 acceptance: 212 focused tests per Colab round, 1,224 project tests and 78 notebook tests under the qualified reference profile. R14 compares 8,748,000 synthetic combinations per round; historical portability failures retained. No fresh private source execution in this website review."
         },
         {
           "axis": "ipRightsMaturity",
@@ -6157,10 +6157,10 @@
           ]
         },
         {
-          "title": "Source review - 2026-12-09",
-          "text": "Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records.",
+          "title": "Source review - 2026-12-14",
+          "text": "Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.; retained CPU acceptance records.",
           "items": [
-            "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification."
+            "Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished."
           ]
         }
       ]
