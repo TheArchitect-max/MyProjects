@@ -322,7 +322,7 @@ def render_article(project, story, base):
     </article>'''
     result = page(story['title'] + ' · ' + project['title'], story['summary'],
                 story_path(project['slug']), base, content, article=True)
-    return result.replace('interviews.css?v=3', 'interviews.css?v=4') if long_form else result
+    return result.replace('interviews.css?v=3', 'interviews.css?v=4').replace('audio-player.js?v=music4', 'audio-player.js?v=table1') if long_form else result
 
 
 def build_interviews(root: Path, projects, base):
