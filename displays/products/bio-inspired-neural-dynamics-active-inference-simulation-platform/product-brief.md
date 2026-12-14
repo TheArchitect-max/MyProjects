@@ -50,7 +50,7 @@ Computational-neuroscience research software with source-locked metadata invento
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
 
 Development: No separate open candidate at the reviewed snapshot.
 
@@ -100,7 +100,7 @@ Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,5
 
 ## Individual source review
 
-Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.; retained CPU acceptance records.
+Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.
 
 Remaining limits: Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
 
