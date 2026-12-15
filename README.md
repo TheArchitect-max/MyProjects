@@ -2,6 +2,10 @@
 
 [Open the acquisition portfolio](https://thearchitect-max.github.io/MyProjects/). The navigation sections provide access to professional services, the collection, individual project displays, portfolio thesis, qualifications, financial method, sources and acquisition process.
 
+## Professional Profile
+
+[Professional Profile](https://thearchitect-max.github.io/MyProjects/professional-profile.html) is a dedicated static public section with the professional identity, eight functional responsibilities, six portfolio areas, human direction and AI contribution, professional integrity and commercial engagement. The dated inventory records 159 reviewed repositories; the public profile does not equate portfolio scope with personal certification. It is linked from primary navigation, the homepage and sitemap. No private master audit, confidential implementation method or private personal name is published.
+
 ## THE ARCHITECT — Commercial Enterprise Edition
 
 [THE ARCHITECT — Enterprise Edition](https://thearchitect-max.github.io/MyProjects/enterprise-framework.html) is the dedicated product section (linked from primary navigation, not embedded in Overview or Governance framework) and presents V1.1 CE6 as a separate commercial licence (22 chapters, 27 assurance controls, 39 governance templates). [Payhip](https://payhip.com/b/S8cYg) handles checkout and purchased-file delivery; [CE6-L1 pre-purchase licence](https://drive.google.com/file/d/1WTw9pm3IJJM-ESWIxQ1aZms9gPmQ6h0H/view) requires Drive access. Regular one-time licence fee EUR 14,400 (P3); EUR 10,800 offer reported on 14 December 2026, subject to Payhip availability and terms. No private master or protected operational material is published here. This is the sole current commercial framework offering.
