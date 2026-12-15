@@ -1,6 +1,10 @@
-# THEARCHITECT_MAX - Seller-led software IP acquisition portfolio
+# THEARCHITECT_MAX — Living research & development portfolio
 
-[Open the acquisition portfolio](https://thearchitect-max.github.io/MyProjects/). The navigation sections provide access to professional services, the collection, individual project displays, portfolio thesis, qualifications, financial method, sources and acquisition process.
+[Open the public project archive](https://thearchitect-max.github.io/MyProjects/). The navigation sections provide access to professional services, the collection, individual project displays, portfolio thesis, qualifications, financial method, sources and acquisition process.
+
+## Editorial positioning — 15 December 2026
+
+The homepage is a personal visual archive and public window into private source-based projects, not a portfolio-wide sales catalogue. It remains a work in progress; an independent web presence may follow. Project evidence and development status take precedence over commercial references. The homepage retains source-linked financial references inside an optional evidence disclosure; the existing valuation, calculation, acquisition and individual dossier routes retain their financial records and terms. Project highlights are ordered by TA-IP reference, not asking price. No underlying project, source identity, pricing input, commercial term, artwork or stylesheet is changed by this editorial revision.
 
 ## Professional Profile
 
@@ -54,7 +58,7 @@ The [homepage statement](https://thearchitect-max.github.io/MyProjects/#completi
 
 ## Publication and verification
 
-The website is a static presentation of professional services and software-IP acquisition opportunities. It does not run the underlying products, host accounts, submit enquiries or process payments. Enquiry controls prepare drafts locally. The original visual style, artwork and optional music remain part of the presentation.
+The website is a static visual project archive with separately documented professional services and selective commercial opportunities. It does not run the underlying products, host accounts, submit enquiries or process payments. Enquiry controls prepare drafts locally. The original visual style, artwork and optional music remain part of the presentation.
 
 Repository tools verify identity consistency, documents, complete prices, disclosed arithmetic, sources, public disclosure boundaries and internal links. Website checks do not independently certify the underlying products or establish legal title, market value or production acceptance.
 
