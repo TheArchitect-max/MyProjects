@@ -10,6 +10,10 @@ The homepage is a personal visual archive and public window into private source-
 
 [Professional Profile](https://thearchitect-max.github.io/MyProjects/professional-profile.html) is a dedicated static public section with the professional identity, eight functional responsibilities, six portfolio areas, human direction and AI contribution, professional integrity and commercial engagement. The dated inventory records 159 reviewed repositories; the public profile does not equate portfolio scope with personal certification. It is linked from primary navigation, the homepage and sitemap. No private master audit, confidential implementation method or private personal name is published.
 
+## Uniform project collection — 15 December 2026
+
+All 146 registered project identities now share the homepage discovery scope, Collection search, Project Displays card grid and Identity Register. TA-IP-143–147 retain their individual source records, display/dossier routes, maturity and individual financial assessments; HOLD is not zero. The former new-assets page redirects to the general collection. The 141-record financial and acquisition dataset stays unchanged and distinct; no unregistered repository is automatically treated as an asset. The existing full-regeneration guard remains necessary until the generator supports both registers. New public identities must be integrated into the unified collection rather than promoted as a separate group.
+
 ## Independent development record — metric alignment (15 December 2026)
 
 The homepage and standalone development model now distinguish the 159 repositories (156 private, 3 public) in the 14 December internal review from the 146 published project identities (141 established dossiers plus five additional identities, 10 December). The existing 22,038 contribution count retains its 10 December screenshot date; no newer contribution observation is asserted. Human architect count remains founder-reported. The four metric cells, original editorial statement and visual style are preserved. No financial or project register inputs changed.

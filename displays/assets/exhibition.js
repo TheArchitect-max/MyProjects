@@ -19,10 +19,12 @@
       card.hidden = !visible;
       if (visible) shown += 1;
     }
-    document.getElementById('result-count').textContent = `${shown} ${shown === 1 ? 'asset' : 'assets'}`;
+    document.getElementById('result-count').textContent = `${shown} ${shown === 1 ? 'project' : 'projects'}`;
     document.getElementById('empty-state').hidden = shown !== 0;
     const ordered = [...cards].sort((a, b) => {
-      const price = Number(a.dataset.price) - Number(b.dataset.price);
+      const av=a.dataset.price===''?null:Number(a.dataset.price), bv=b.dataset.price===''?null:Number(b.dataset.price);
+      if(sort.value.startsWith('price-')&&(av===null||bv===null))return av===null?(bv===null?a.dataset.name.localeCompare(b.dataset.name,'en'):1):-1;
+      const price = (av??0) - (bv??0);
       if (sort.value === 'price-asc' && price !== 0) return price;
       if (sort.value === 'price-desc' && price !== 0) return -price;
       return a.dataset.name.localeCompare(b.dataset.name, 'en');
