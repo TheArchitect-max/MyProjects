@@ -81,8 +81,8 @@ static={
 'portfolio-evaluation.html':['60 labelled developed software','58 labelled prototypes','23 labelled research software','NOT RUN / NOT VERIFIED'],
 'portfolio-pricing-review.html':[formatted(ask),formatted(recreation),formatted(package),'30% of the adopted incremental recreation cost','45 full scoped budgets','59 partial scoped budgets','37 retained estimates','not their current operating status','140,859','1,690,308'],
 'interviews/index.html':['6 published interviews','additional interviews are not yet published'],
-'displays/index.html':['141 individual project presentations','141 INDEPENDENT ASSETS'],
-'new-assets.html':['TA-IP-143','TA-IP-144','TA-IP-145','TA-IP-146','TA-IP-147']
+'displays/index.html':['146 individual project presentations','146 REGISTERED PROJECTS','TA-IP-143','TA-IP-144','TA-IP-145','TA-IP-146','TA-IP-147'],
+'new-assets.html':['Open the complete project collection']
 }
 for route,terms in static.items():
  must(visible(R/route),terms,route);results.append({'route':route,'checks':len(terms),'status':'PASS'})
