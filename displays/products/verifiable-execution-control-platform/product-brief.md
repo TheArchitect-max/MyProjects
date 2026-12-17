@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 An execution-control asset for authorised actions and attributable operational transitions.
 
-Identified edition: Delivery edition to be agreed
+Identified edition: Go execution controls and Rust edge 0.1.0
 
 Available software for evaluation against your intended use. Deployment suitability is assessed separately.
 
@@ -88,6 +88,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. Go execution controls and Rust edge 0.1.0. Open documentation, identity or dependency correction reviewed; no separate implementation addition is priced. The individual price is unchanged.
+
 Reviewed first-party work: Go and Rust execution-control runtime; Durable catalogue, workload state and distribution contracts; Execution interfaces, configuration and service adapters. Written development: Dependency-update proposals only; no extra first-party functional scope or price premium. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: AWS/EKS deployment not executed; real machine safety/commissioning and multi-writer persistence not qualified.
@@ -101,7 +103,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/verifiable-execution-control-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/verifiable-execution-control-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

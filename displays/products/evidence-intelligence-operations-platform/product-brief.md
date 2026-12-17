@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation.
 
-Identified edition: 6.3.0
+Identified edition: 6.3.0 with 6.4.0 document connector candidate
 
 A multi-source intelligence prototype for monitoring changes and keeping review decisions attributable.
 
@@ -93,6 +93,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 6.3.0 with 6.4.0 document connector candidate. Authorized document connectors and verified collection proofs. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Evidence ingestion, classification and workspace domain; Backend execution, routing, retention and alert lifecycle; Collection interfaces, reports and operator workflows. Written development: Authorized document connectors and verified collection proofs. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation.
@@ -106,7 +108,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/evidence-intelligence-operations-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/evidence-intelligence-operations-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

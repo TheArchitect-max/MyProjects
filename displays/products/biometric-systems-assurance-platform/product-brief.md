@@ -2,15 +2,15 @@
 
 TA-IP-035 | Reference name: Iris
 
-Assessment date: 2026-11-19
+Assessment date: 2026-12-17
 
 ## Product overview
 
-A biometric assurance asset for simulated authentication studies and reviewable evidence.
+Compare authentication-system results and review the evidence behind performance and fairness assessments.
 
-Identified edition: 0.3.0
+Identified edition: 0.3.0 with 1.0.9 assurance candidate
 
-Available software for evaluation against your intended use. Deployment suitability is assessed separately.
+Previously identified first-party work with the following additions. Later work packages trial evidence, checks release provenance and assembles a reproducible handover for a buyer. The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open.
 
 ## Potential acquirers
 
@@ -25,6 +25,7 @@ Available software for evaluation against your intended use. Deployment suitabil
 - Study presentation and fault scenarios
 - Review error and latency measures
 - Prepare evidence reports
+- Later work packages trial evidence, checks release provenance and assembles a reproducible handover for a buyer.
 
 ## Output types
 
@@ -35,18 +36,19 @@ Available software for evaluation against your intended use. Deployment suitabil
 ## Material scope boundaries
 
 - Software and simulation for biometric assurance studies. Physical-device performance and independent certification are outside the current scope.
+- The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — A biometric assurance asset for simulated authentication studies and reviewable evidence. The offered edition and material boundaries govern review.
-- Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
-- Rights and component obligations: R3 — R2 plus SBOM/lockfile and provenance/rights-supporting evidence identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
-- Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
+- Technical scope · V — The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open.
+- Evidence and validation · E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Rights and component obligations · R3 — R2 plus SBOM/lockfile and provenance/rights-supporting evidence identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
+- Commercial basis · C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
+- Delivery and handover · T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
+Offered first-party scope: The specifically agreed first-party software or research work product. Associated first-party product documentation and retained evaluation material. The expressly agreed transferable first-party rights.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: The assessed branch adds Trial evidence and operational review, Release integrity, authenticity and packaging, Handover tooling and verification cases. Release acceptance remains separate.
 
 ## Conditions before handover
 
@@ -66,43 +68,46 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 240,000 | 263,232 |
-| Negotiation reference - low | 190,000 | 208,392 |
-| Negotiation reference - high | 300,000 | 329,040 |
-| Recreation cost estimate | 800,000 | 877,440 |
-| Marketability cost scenario | 966,000 | 1,059,509 |
-| Monetisation cost scenario | 1,188,000 | 1,302,998 |
-| Risk-adjusted strategic reference | 974,632 | 1,068,976 |
-| Weighted economic reference | 971,921 | 1,066,003 |
+| Seller asking reference | 249,000 | 273,103 |
+| Negotiation reference - low | 197,200 | 216,289 |
+| Negotiation reference - high | 311,250 | 341,379 |
+| Recreation cost estimate | 831,500 | 911,989 |
+| Marketability cost scenario | 1,004,036 | 1,101,227 |
+| Monetisation cost scenario | 1,234,778 | 1,354,305 |
+| Risk-adjusted strategic reference | 1,013,008 | 1,111,067 |
+| Weighted economic reference | 1,010,191 | 1,107,977 |
 
-Published baseline retained once: recreation EUR 800,000, seller ask EUR 240,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Prior seller reference EUR 240,000 and reproduction estimate EUR 800,000. Distinct work adds EUR 31,500 in estimated reproduction cost and EUR 9,000 to the asking reference. Prior estimates retain their original evidence limits.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Previously published asking and recreation references retained. No separately priced new work established in this review.
+- Trial evidence and operational review — 96 assumed hours
+- Release integrity, authenticity and packaging — 104 assumed hours
+- Handover tooling and verification cases — 96 assumed hours
 
+Branch work · 296 hours × EUR 94 plus 15%, rounded down to EUR 31,500. The 30% asking share rounds down to EUR 9,000.
 
 ## Individual source review
 
-Reviewed first-party work: Biometric output, presentation-attack and adapter contracts; Lab-trial and enterprise evidence workflows; Trial configuration, intake and qualification reports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+Later work packages trial evidence, checks release provenance and assembles a reproducible handover for a buyer.
 
-Remaining limits: No real device biometric accuracy, liveness performance, regulatory compliance or physical deployment certification.
+Remaining limits: The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open.
 
-Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
+Price decision: Prior seller reference EUR 240,000 and reproduction estimate EUR 800,000. Distinct work adds EUR 31,500 in estimated reproduction cost and EUR 9,000 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/biometric-systems-assurance-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/biometric-systems-assurance-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

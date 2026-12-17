@@ -2,15 +2,15 @@
 
 TA-IP-077 | Reference name: Iona
 
-Assessment date: 2026-12-14
+Assessment date: 2026-12-17
 
 ## Product overview
 
-Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.
+Computational neuroscience research software for evaluating signal evidence and uncertainty in controlled synthetic experiments.
 
-Identified edition: P3t R14
+Identified edition: P3t R19 with R20 verification candidate
 
-Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+Previously identified first-party work with the following additions. R15 through R19 extend the synthetic signal experiments to clock errors, recovery choices and unreliable copies. R20 compares ways of checking selected observations. R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use.
 
 ## Potential acquirers
 
@@ -28,7 +28,7 @@ Computational-neuroscience research software with source-locked metadata invento
 - Published-asset metadata inventory and source reconciliation
 - Metadata-only benchmark suitability and subject-group separation checks
 - Bounded suitability reporting, replay and verification
-- Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.
+- R15 through R19 extend the synthetic signal experiments to clock errors, recovery choices and unreliable copies. R20 compares ways of checking selected observations.
 
 ## Output types
 
@@ -40,19 +40,19 @@ Computational-neuroscience research software with source-locked metadata invento
 
 - Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
-- Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
+- R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
-- Evidence and validation: E2 — Source-reported v2.9.18 / P3t R14 acceptance: 212 focused tests per Colab round, 1,224 project tests and 78 notebook tests under the qualified reference profile. R14 compares 8,748,000 synthetic combinations per round; historical portability failures retained. No fresh private source execution in this website review.
-- Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
-- Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
+- Technical scope · V — R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use.
+- Evidence and validation · E2 — Source-reported v2.9.18 / P3t R14 acceptance: 212 focused tests per Colab round, 1,224 project tests and 78 notebook tests under the qualified reference profile. R14 compares 8,748,000 synthetic combinations per round; historical portability failures retained. No fresh private source execution in this website review.
+- Rights and component obligations · R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
+- Commercial basis · C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
+- Delivery and handover · T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
+Offered first-party scope: The specifically agreed first-party software or research work product. Associated first-party product documentation and retained evaluation material. The expressly agreed transferable first-party rights.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: The assessed branch adds R20 observation verification and comparison tests. Release acceptance remains separate.
 
 ## Conditions before handover
 
@@ -73,48 +73,53 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 994,500 | 1,090,768 |
-| Negotiation reference - low | 795,600 | 872,614 |
-| Negotiation reference - high | 1,243,125 | 1,363,460 |
-| Recreation cost estimate | 3,542,000 | 3,884,866 |
-| Marketability cost scenario | 3,462,305 | 3,797,456 |
-| Monetisation cost scenario | 4,064,445 | 4,457,883 |
-| Risk-adjusted strategic reference | 3,493,245 | 3,831,391 |
-| Weighted economic reference | 3,613,486 | 3,963,271 |
+| Seller asking reference | 1,005,000 | 1,102,284 |
+| Negotiation reference - low | 804,000 | 881,827 |
+| Negotiation reference - high | 1,256,250 | 1,377,855 |
+| Recreation cost estimate | 3,580,000 | 3,926,544 |
+| Marketability cost scenario | 3,499,450 | 3,838,197 |
+| Monetisation cost scenario | 4,108,050 | 4,505,709 |
+| Risk-adjusted strategic reference | 3,530,722 | 3,872,496 |
+| Weighted economic reference | 3,652,253 | 4,005,791 |
 
-Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
+Prior seller reference EUR 994,500 and reproduction estimate EUR 3,542,000. Distinct work adds EUR 38,000 in estimated reproduction cost and EUR 10,500 to the asking reference. Prior estimates retain their original evidence limits.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
+- R15 clock-rate uncertainty — 40 assumed hours
+- R16 independent timing checks — 40 assumed hours
+- R17 paired timing comparisons — 48 assumed hours
+- R18 recovery decisions — 48 assumed hours
+- R19 integrity of copied records — 56 assumed hours
+- Incremental replay and regression checks — 64 assumed hours
 
-- Complete published-asset inventory and metadata reconciliation — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
-- Metadata suitability and subject-group diagnostic; Report schema and command interfaces; Reproducibility, negative-path and acceptance tooling — 96 assumed hours; NEW_MAIN_DELTA_20261129
-- Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging — 224 assumed hours; NEW_MAIN_DELTA_20261209
+Existing work · 296 hours × EUR 94 plus 15%, rounded down to EUR 31,500. The 30% asking share rounds down to EUR 9,000.
 
-- Accepted R8–R14 incremental first-party work — 432 assumed hours; NEW_MAIN_DELTA_20261214
+- R20 observation verification and comparison tests — 64 assumed hours
+
+Branch work · 64 hours × EUR 94 plus 15%, rounded down to EUR 6,500. The 30% asking share rounds down to EUR 1,500.
 
 ## Individual source review
 
-Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records.
+R15 through R19 extend the synthetic signal experiments to clock errors, recovery choices and unreliable copies. R20 compares ways of checking selected observations.
 
-Remaining limits: Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.
+Remaining limits: R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use.
 
-Price decision: Preserved 9 December 2026 seller baseline EUR 981,000 and recreation EUR 3,495,500. Distinct accepted R8–R14 work adds EUR 46,500 recreation and EUR 13,500 asking reference. Historical budget confidence retained; no market value established.
+Price decision: Prior seller reference EUR 994,500 and reproduction estimate EUR 3,542,000. Distinct work adds EUR 38,000 in estimated reproduction cost and EUR 10,500 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/bio-inspired-neural-dynamics-active-inference-simulation-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/bio-inspired-neural-dynamics-active-inference-simulation-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

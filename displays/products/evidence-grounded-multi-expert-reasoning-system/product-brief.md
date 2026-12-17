@@ -93,6 +93,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 2.1.0 / engineering release. Real-model H1-H7 execution-preparation and admission tooling. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Multi-expert reasoning, grounding and revision domain; Claim relations, adjudication and replication protocols; Model adapters, experiment configuration and review output. Written development: Real-model H1-H7 execution-preparation and admission tooling. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No measured real-model/human superiority, causal expert benefit or scientific H1–H7 success; draft model-execution carrier is not actual experimental evidence.
@@ -106,7 +108,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/evidence-grounded-multi-expert-reasoning-system/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/evidence-grounded-multi-expert-reasoning-system/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

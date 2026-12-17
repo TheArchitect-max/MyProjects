@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 Adds separate synthetic rollback witnesses, a simulated third trust domain, an offline remote-authority contract and a main-source outage/acknowledgement fence.
 
-Identified edition: R5.45 main-source prelaunch / accepted offline evidence through R5.44
+Identified edition: R5.45 with R5.46 reconciliation candidate
 
 Adds separate synthetic rollback witnesses, a simulated third trust domain, an offline remote-authority contract and a main-source outage/acknowledgement fence.
 
@@ -87,6 +87,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. R5.45 with R5.46 reconciliation candidate. Untrusted reconciliation admission and workflow consistency corrections. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Original satire newsroom and editorial-workflow engine; Source ingestion, deduplication and publishing qualification; Web and ASGI interfaces, durable state and backup tooling. Written development: Untrusted reconciliation admission and workflow consistency corrections. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: All authority domains remain simulations on one offline host. R5.45 source documents retain pending acceptance; real remote custody, live publishing rights, operator recovery and commercial launch remain blocked.
@@ -100,7 +102,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/gossquibble/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/gossquibble/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

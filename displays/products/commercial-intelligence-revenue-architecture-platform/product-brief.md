@@ -85,6 +85,8 @@ Initial seller-side work-package estimate for unique present work only. EUR 16,5
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. P0 accepted; P1 asset-registry candidate. Separately identified written candidate; acceptance unresolved. The individual price is unchanged.
+
 Commercial intelligence research architecture with a written offline asset-registry implementation. P0 original commercial and governance specification; P1 registry, CLI and validation candidate
 
 Remaining limits: No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run.
@@ -98,7 +100,7 @@ Only expressly agreed transferable first-party rights are offered. Third-party t
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/commercial-intelligence-revenue-architecture-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

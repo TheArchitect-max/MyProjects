@@ -1,22 +1,24 @@
 {
   "schema": "thearchitect-portfolio-identity-ledger-1",
-  "basisDate": "2026-12-09",
-  "scope": "141 private source-linked assets; all 141 unique portfolio IDs and feminine aliases verified in their respective default-branch identity files on 9 December 2026. TA-IP-128 is retired and not reused. Only two public publication repositories are excluded.",
+  "basisDate": "2026-12-17",
+  "scope": "All 159 projects have distinct IDs, feminine reference names and individual seller estimates. The 160 project repositories include two records of one design framework. Three public repositories and one private website project are outside the offer. 146 source identity files checked against persistent repository identifiers, twelve further identities reconciled with the project register and one new catalogue assignment. The restored design records and original design work share one reference.",
   "inventory": {
-    "totalGitHubRepositories": 143,
-    "privateRepositories": 141,
-    "publicRepositories": 2,
-    "distinctPrivateIPAssets": 141,
-    "publishedIndividualAskingReferences": 141,
+    "totalGitHubRepositories": 164,
+    "privateRepositories": 161,
+    "publicRepositories": 3,
+    "distinctPrivateIPAssets": 159,
+    "publishedIndividualAskingReferences": 159,
     "newUnpricedAssets": 0,
-    "verifiedSourceIdentities": 141,
-    "provisionalPortfolioIdentities": 0
+    "verifiedSourceIdentities": 146,
+    "registerConfirmedIdentities": 12,
+    "provisionalPortfolioIdentities": 1,
+    "projectRepositories": 160
   },
   "exclusions": {
-    "publicRepositoryCount": 2,
+    "publicRepositoryCount": 3,
     "sellerExcludedPrivateArchiveCount": 0,
-    "confidentialPublicationRepositoryCount": 0,
-    "policy": "Only two public publication repositories excluded. Private supporting projects listed for unique work, not underlying assets or confidential material."
+    "confidentialPublicationRepositoryCount": 1,
+    "policy": "Publication infrastructure and profile repositories are excluded. The two records of the same visual design framework contribute one asset."
   },
   "assets": [
     {
@@ -185,7 +187,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A publishing infrastructure asset for governed collections of useful utility pages."
+      "description": "Create and maintain useful collections of web pages, with review controls for your publishing workflow."
     },
     {
       "id": "TA-IP-015",
@@ -197,7 +199,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A protein-structure evidence workbench for controlled model admission and scientific review."
+      "description": "Review computational protein-structure evidence and identify which questions still need scientific investigation."
     },
     {
       "id": "TA-IP-016",
@@ -401,7 +403,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "An electric-flight research foundation for early simulation and control experiments."
+      "description": "Explore electric-flight concepts and compare simulated behaviour before physical testing."
     },
     {
       "id": "TA-IP-033",
@@ -413,7 +415,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A Dutch and EU legal-operations prototype for structured knowledge and reviewable evidence."
+      "description": "Organise legal research, references and case material into reviewable workspaces for your professional workflow."
     },
     {
       "id": "TA-IP-034",
@@ -437,7 +439,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A biometric assurance asset for simulated authentication studies and reviewable evidence."
+      "description": "Compare authentication-system results and review the evidence behind performance and fairness assessments."
     },
     {
       "id": "TA-IP-036",
@@ -701,7 +703,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "An energy and lunar-infrastructure research platform with traceable engineering studies."
+      "description": "Compare energy and lunar-logistics concepts for your systems-engineering studies, with a separately scoped launch and transport module."
     },
     {
       "id": "TA-IP-058",
@@ -941,7 +943,7 @@
       "maturity": "Developed software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment."
+      "description": "Computational neuroscience research software for evaluating signal evidence and uncertainty in controlled synthetic experiments."
     },
     {
       "id": "TA-IP-078",
@@ -1037,7 +1039,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "An audio-transcription prototype for editable, inspectable music tracks."
+      "description": "Turn your recordings into editable MIDI tracks, inspect the notes and take individual parts into your music workflow."
     },
     {
       "id": "TA-IP-086",
@@ -1337,7 +1339,7 @@
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software."
+      "description": "Research software for comparing physical hypotheses against reference observations and testing the limits of a proposed study."
     },
     {
       "id": "TA-IP-111",
@@ -1519,7 +1521,7 @@
       "maturity": "Research software",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "A research architecture and deterministic evidence-validation toolkit with a historical reference corpus and documented future workflow designs."
+      "description": "Structure cognitive-workflow research around explicit evidence contracts, source provenance and bounded historical admission."
     },
     {
       "id": "TA-IP-126",
@@ -1544,6 +1546,18 @@
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
       "description": "A mathematically bounded decision engine and training foundation with a provider-independent backend transport."
+    },
+    {
+      "id": "TA-IP-128",
+      "alias": "Leonora",
+      "title": "Art Direction & Visual Design Research Framework",
+      "slug": "art-direction-visual-design-research-framework",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/art-direction-visual-design-research-framework/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A design research framework for checking whether the same visual identity survives a change of medium."
     },
     {
       "id": "TA-IP-129",
@@ -1651,7 +1665,7 @@
       "maturity": "Prototype",
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
-      "description": "Separately scoped acquisition-documentation and portfolio-record management work product."
+      "description": "Tools for managing acquisition records, comparing project inventories and reviewing declared software components."
     },
     {
       "id": "TA-IP-138",
@@ -1712,6 +1726,210 @@
       "financialStatus": "Dated seller asking reference; market value not established",
       "identityVerified": true,
       "description": "Game-studio development and presentation framework for original premium artistic 2D game IP."
+    },
+    {
+      "id": "TA-IP-143",
+      "alias": "Cecily",
+      "title": "Universal Narrative Audio Production Platform",
+      "slug": "interview-audio-production-engine",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/interview-audio-production-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "Production tools that turn approved interviews and structured manuscripts into reviewable narration."
+    },
+    {
+      "id": "TA-IP-144",
+      "alias": "Amara",
+      "title": "Universal Personal Resonance Intelligence Platform",
+      "slug": "universal-personal-resonance-intelligence-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-personal-resonance-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A ranking prototype that shows how a recommendation follows from interests a person has chosen to share."
+    },
+    {
+      "id": "TA-IP-145",
+      "alias": "Eulalia",
+      "title": "Universal Acoustic Intelligence & Signal Interpretation Platform",
+      "slug": "universal-acoustic-intelligence-signal-interpretation-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "An acoustic research toolkit for checking digital samples and inspecting simple spectra before attempting an interpretation."
+    },
+    {
+      "id": "TA-IP-146",
+      "alias": "Irene",
+      "title": "Universal AI Incident, Evidence & Damage Assessment Platform",
+      "slug": "universal-ai-incident-evidence-damage-assessment-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-ai-incident-evidence-damage-assessment-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "Evidence review tools for studying the sequence of an AI incident and the completeness of a response record."
+    },
+    {
+      "id": "TA-IP-147",
+      "alias": "Eudora",
+      "title": "AI-Augmented Individual Research & Development Platform",
+      "slug": "ai-augmented-individual-research-development-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/ai-augmented-individual-research-development-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A written framework for organising individual research, recording decisions and connecting development claims to evidence."
+    },
+    {
+      "id": "TA-IP-148",
+      "alias": "Eunomia",
+      "title": "Universal Institutional Integrity & Power Analysis Framework",
+      "slug": "universal-institutional-integrity-power-analysis-framework",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-institutional-integrity-power-analysis-framework/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-institutional-integrity-power-analysis-framework/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A research framework for examining how authority, oversight and alternatives interact in fictional institutional cases."
+    },
+    {
+      "id": "TA-IP-149",
+      "alias": "Erato",
+      "title": "Cinematic Audiobook Production System",
+      "slug": "cinematic-audiobook-production-system",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cinematic-audiobook-production-system/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cinematic-audiobook-production-system/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A reusable production engine for coordinating narration, sound, text cues and picture timing in an audiobook adaptation."
+    },
+    {
+      "id": "TA-IP-150",
+      "alias": "Héloïse",
+      "title": "SHE·ERA MAGAZINE",
+      "slug": "she-era-magazine",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/she-era-magazine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/she-era-magazine/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A digital magazine concept with editorial standards, a multimedia prototype and a review process for matching material to a brief."
+    },
+    {
+      "id": "TA-IP-151",
+      "alias": "Aletheia",
+      "title": "Universal Cinematic Intelligence & Production Platform",
+      "slug": "universal-cinematic-intelligence-production-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-cinematic-intelligence-production-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cinematic-intelligence-production-platform/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A documentary production prototype that links an account of a case to its sources and checks whether a sequence plays to time."
+    },
+    {
+      "id": "TA-IP-152",
+      "alias": "Metis",
+      "title": "Universal Research, Innovation & Intellectual Property Intelligence Platform",
+      "slug": "universal-research-innovation-intellectual-property-intelligence-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-research-innovation-intellectual-property-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-research-innovation-intellectual-property-intelligence-platform/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "Research software that records observations and asks which conclusions survive a change in the starting assumptions."
+    },
+    {
+      "id": "TA-IP-153",
+      "alias": "Fides",
+      "title": "Universal Physical Asset Identity & Transaction Integrity Platform",
+      "slug": "universal-physical-asset-identity-transaction-integrity-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-physical-asset-identity-transaction-integrity-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-physical-asset-identity-transaction-integrity-platform/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A transaction review prototype for comparing evidence about a physical object across capture sessions."
+    },
+    {
+      "id": "TA-IP-154",
+      "alias": "Flora",
+      "title": "THE ARCHITECT — SIGNATURE COLLECTION",
+      "slug": "the-architect-signature-collection",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-architect-signature-collection/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-signature-collection/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A collection design framework connecting original motifs to product families, edition briefs and visual review criteria."
+    },
+    {
+      "id": "TA-IP-155",
+      "alias": "Chryseis",
+      "title": "Proprietary Jewelry Rendering Engine",
+      "slug": "proprietary-jewelry-rendering-engine",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/proprietary-jewelry-rendering-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/proprietary-jewelry-rendering-engine/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A rendering engine for comparing how jewellery geometry and materials appear under controlled studio lighting."
+    },
+    {
+      "id": "TA-IP-156",
+      "alias": "Nyx",
+      "title": "THE UNSEEN OBSERVER",
+      "slug": "the-unseen-observer",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-unseen-observer/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-unseen-observer/",
+      "maturity": "Prototype",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "An original fictional screen project with visual studies and tools for reviewing scene composition, voice timing and captions."
+    },
+    {
+      "id": "TA-IP-157",
+      "alias": "Eos",
+      "title": "Harm Booij Horology",
+      "slug": "harm-booij-horology",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/harm-booij-horology/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/harm-booij-horology/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A watch design archive that separates the history of the house from the specification of an individual timepiece."
+    },
+    {
+      "id": "TA-IP-158",
+      "alias": "Ananke",
+      "title": "Fundamental Principles of Autonomous Timekeeping",
+      "slug": "fundamental-principles-of-autonomous-timekeeping",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-principles-of-autonomous-timekeeping/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-principles-of-autonomous-timekeeping/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": true,
+      "description": "A first-principles study of what an autonomous clock would need to observe, count and sustain."
+    },
+    {
+      "id": "TA-IP-159",
+      "alias": "Emilie",
+      "title": "Universal Mathematical Proof & Counterproof Platform",
+      "slug": "universal-mathematical-proof-counterproof-platform",
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-mathematical-proof-counterproof-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-mathematical-proof-counterproof-platform/",
+      "maturity": "Research software",
+      "financialStatus": "Dated seller asking reference, market value not established",
+      "identityVerified": false,
+      "description": "A research framework for preserving the assumptions, references and arguments behind a mathematical claim and its possible refutation."
     }
   ]
 }

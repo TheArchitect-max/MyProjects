@@ -2,15 +2,15 @@
 
 TA-IP-110 | Reference name: Urania
 
-Assessment date: 2026-12-09
+Assessment date: 2026-12-17
 
 ## Product overview
 
-Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.
+Research software for comparing physical hypotheses against reference observations and testing the limits of a proposed study.
 
-Identified edition: W2C7-Q / bounded research baseline
+Identified edition: 0.18.0 W2C8-G with W2C8-H candidate
 
-Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.
+Previously identified first-party work with the following additions. The later work checks reference material, observation coverage, numerical resolution and the ability of a proposed study to distinguish explanations. W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open.
 
 ## Potential acquirers
 
@@ -26,6 +26,7 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 - Malformed-response and provenance regression
 - Source-bound evidence and research-gate reconciliation
 - New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification
+- The later work checks reference material, observation coverage, numerical resolution and the ability of a proposed study to distinguish explanations.
 
 ## Output types
 
@@ -37,19 +38,19 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 ## Material scope boundaries
 
 - Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
-- No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
+- W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open.
 
 ## Acquisition evidence profile
 
-- Technical scope: R — Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software. Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.
-- Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
-- Rights and component obligations: R1 — Repository licence file identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
-- Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
+- Technical scope · R — W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open.
+- Evidence and validation · E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Rights and component obligations · R1 — Repository licence file identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
+- Commercial basis · C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
+- Delivery and handover · T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance. No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
+Offered first-party scope: The specifically agreed first-party software or research work product. Associated first-party product documentation and retained evaluation material. The expressly agreed transferable first-party rights.
 
-Development: W2C7-R bounded offline engineering acceptance reported; the next controlled live acquisition requires separate authorization.
+Development: The assessed branch adds W2C8-H constraint feasibility study and tests. Release acceptance remains separate.
 
 ## Conditions before handover
 
@@ -66,44 +67,50 @@ Development: W2C7-R bounded offline engineering acceptance reported; the next co
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 34,000 | 37,291 |
-| Negotiation reference - low | 27,200 | 29,833 |
-| Negotiation reference - high | 42,500 | 46,614 |
-| Recreation cost estimate | 114,500 | 125,584 |
-| Marketability cost scenario | 44,283 | 48,570 |
-| Monetisation cost scenario | 29,198 | 32,024 |
-| Risk-adjusted strategic reference | 9,048 | 9,924 |
-| Weighted economic reference | 46,488 | 50,988 |
+| Seller asking reference | 45,500 | 49,904 |
+| Negotiation reference - low | 36,400 | 39,924 |
+| Negotiation reference - high | 56,875 | 62,381 |
+| Recreation cost estimate | 153,000 | 167,810 |
+| Marketability cost scenario | 59,173 | 64,901 |
+| Monetisation cost scenario | 39,015 | 42,792 |
+| Risk-adjusted strategic reference | 12,091 | 13,261 |
+| Weighted economic reference | 62,119 | 68,132 |
 
-Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
+Prior seller reference EUR 34,000 and reproduction estimate EUR 114,500. Distinct work adds EUR 38,500 in estimated reproduction cost and EUR 11,500 to the asking reference. Prior estimates retain their original evidence limits.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
+- Reference acquisition, lineage and coverage checks beyond W2C7-Q — 112 assumed hours
+- W2C8 comparison studies and numerical diagnostics — 128 assumed hours
+- Replay and regression checks — 72 assumed hours
 
-- Observation data, lineage and reference qualification; Calibration and correction research; Geometry and response bounds; Bounded response computation and archive replay; Reference metadata and verification controls — 512 assumed hours; NEW_MAIN_DELTA_20261209
+Existing work · 312 hours × EUR 94 plus 15%, rounded down to EUR 33,500. The 30% asking share rounds down to EUR 10,000.
+
+- W2C8-H constraint feasibility study and tests — 48 assumed hours
+
+Branch work · 48 hours × EUR 94 plus 15%, rounded down to EUR 5,000. The 30% asking share rounds down to EUR 1,500.
 
 ## Individual source review
 
-Source records report W2C7-R offline transport acceptance and recovery integrity, with repeated CPU regression and matching synthetic replays. No actual publisher requests were made in this transport stage.
+The later work checks reference material, observation coverage, numerical resolution and the ability of a proposed study to distinguish explanations.
 
-Remaining limits: Official comparison, exposure, full semantic review and scientific qualification remain on hold. Exact legacy file hashes and licences remain unresolved; no physical hypothesis is independently established.
+Remaining limits: W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open.
 
-Price decision: Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
+Price decision: Prior seller reference EUR 34,000 and reproduction estimate EUR 114,500. Distinct work adds EUR 38,500 in estimated reproduction cost and EUR 11,500 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/reality-substrate-hypothesis-testing-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/reality-substrate-hypothesis-testing-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

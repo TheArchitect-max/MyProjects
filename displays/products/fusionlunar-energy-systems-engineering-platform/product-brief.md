@@ -2,15 +2,15 @@
 
 TA-IP-057 | Reference name: Luna
 
-Assessment date: 2026-11-19
+Assessment date: 2026-12-17
 
 ## Product overview
 
-An energy and lunar-infrastructure research platform with traceable engineering studies.
+Compare energy and lunar-logistics concepts for your systems-engineering studies, with a separately scoped launch and transport module.
 
-Identified edition: 0.46.0
+Identified edition: 0.46.0 with 0.47.0 development candidate
 
-Evaluate energy and lunar-infrastructure concepts with the implemented prototype. Launch & Cislunar Transportation Engineering Platform is its separate transport module; review both scopes and qualify the combined workflow for your intended study.
+Previously identified first-party work with the following additions. The later engineering studies add controlled reference inputs, extended simulation campaigns and checks that interrupted runs can resume consistently. The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate.
 
 ## Potential acquirers
 
@@ -25,6 +25,7 @@ Evaluate energy and lunar-infrastructure concepts with the implemented prototype
 - Review logistics dependencies
 - Assess engineering uncertainty
 - Retain qualified release records
+- The later engineering studies add controlled reference inputs, extended simulation campaigns and checks that interrupted runs can resume consistently.
 
 ## Output types
 
@@ -35,18 +36,19 @@ Evaluate energy and lunar-infrastructure concepts with the implemented prototype
 ## Material scope boundaries
 
 - Energy and lunar-infrastructure analysis software. Physical hardware, construction and demonstrated energy production are excluded.
+- The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate.
 
 ## Acquisition evidence profile
 
-- Technical scope: P — An energy and lunar-infrastructure research platform with traceable engineering studies. The offered edition and material boundaries govern review.
-- Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
-- Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
-- Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
+- Technical scope · P — The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate.
+- Evidence and validation · E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Rights and component obligations · R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
+- Commercial basis · C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
+- Delivery and handover · T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
+Offered first-party scope: The specifically agreed first-party software or research work product. Associated first-party product documentation and retained evaluation material. The expressly agreed transferable first-party rights.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: The assessed branch adds Reference inputs and consistency checks, Long-duration studies and tracking comparisons, Campaign restart, equivalence and regression tools. Release acceptance remains separate.
 
 ## Conditions before handover
 
@@ -66,43 +68,46 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 360,000 | 394,848 |
-| Negotiation reference - low | 290,000 | 318,072 |
-| Negotiation reference - high | 450,000 | 493,560 |
-| Recreation cost estimate | 2,900,000 | 3,180,720 |
-| Marketability cost scenario | 1,885,725 | 2,068,263 |
-| Monetisation cost scenario | 1,663,875 | 1,824,938 |
-| Risk-adjusted strategic reference | 935,005 | 1,025,513 |
-| Weighted economic reference | 1,762,172 | 1,932,750 |
+| Seller asking reference | 372,000 | 408,010 |
+| Negotiation reference - low | 299,600 | 328,601 |
+| Negotiation reference - high | 465,000 | 510,012 |
+| Recreation cost estimate | 2,940,500 | 3,225,140 |
+| Marketability cost scenario | 1,912,060 | 2,097,147 |
+| Monetisation cost scenario | 1,687,112 | 1,850,424 |
+| Risk-adjusted strategic reference | 948,063 | 1,039,835 |
+| Weighted economic reference | 1,786,781 | 1,959,741 |
 
-Published baseline retained once: recreation EUR 2,900,000, seller ask EUR 360,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
+Prior seller reference EUR 360,000 and reproduction estimate EUR 2,900,000. Distinct work adds EUR 40,500 in estimated reproduction cost and EUR 12,000 to the asking reference. Prior estimates retain their original evidence limits.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Previously published asking and recreation references retained. No separately priced new work established in this review.
+- Reference inputs and consistency checks — 120 assumed hours
+- Long-duration studies and tracking comparisons — 144 assumed hours
+- Campaign restart, equivalence and regression tools — 112 assumed hours
 
+Branch work · 376 hours × EUR 94 plus 15%, rounded down to EUR 40,500. The 30% asking share rounds down to EUR 12,000.
 
 ## Individual source review
 
-Reviewed first-party work: Lunar mission, power and energy-system numerical models; Attitude, actuation and bounded stress simulations; Campaign configuration, provenance and analysis reporting. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
+The later engineering studies add controlled reference inputs, extended simulation campaigns and checks that interrupted runs can resume consistently.
 
-Remaining limits: v0.46 final complete independent reruns not established by earlier development PASS; no commercially viable fusion propulsion, lunar deployment or experimentally proven energy-system capability.
+Remaining limits: The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate.
 
-Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
+Price decision: Prior seller reference EUR 360,000 and reproduction estimate EUR 2,900,000. Distinct work adds EUR 40,500 in estimated reproduction cost and EUR 12,000 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/fusionlunar-energy-systems-engineering-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/fusionlunar-energy-systems-engineering-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

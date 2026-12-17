@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 An adaptive learning-model prototype for governed development and candidate acceptance.
 
-Identified edition: 0.5.0
+Identified edition: 0.5.0 with 0.6.0 lifecycle candidate
 
 An implemented prototype for evaluation and further development.
 
@@ -91,6 +91,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 0.5.0 with 0.6.0 lifecycle candidate. Transactional lifecycle, strict contracts and concurrency controls. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Adaptive neural shared core and prequential modelling; Drift, replay, task state and bounded world model; Training interfaces, qualification and experiment output. Written development: Transactional lifecycle, strict contracts and concurrency controls. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Identity-preserving network growth is not demonstrated general intelligence or broad model superiority; synthetic policies, real canary thresholds and production security remain unqualified.
@@ -104,7 +106,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/adaptive-neural-architecture-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-neural-architecture-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

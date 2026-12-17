@@ -6,9 +6,9 @@
 
 The portfolio represents an extensive collection of independently initiated software engineering and research projects spanning advanced computational technologies, artificial intelligence, autonomous systems, scientific modeling, digital infrastructure, and specialized engineering applications.
 
-As of December 9, 2026, the identity register contains **141 private software and research IP asset candidates**. There are 141 individually assessed seller asking references; all 141 feminine portfolio aliases are verified in the respective source repositories.
+On 17 December 2026 the catalogue covers 159 private software, research and design projects. Every project has a unique TA-IP reference, feminine name, dossier and dated seller estimate.
 
-**Catalogue scope:** Each of the **141 assets** is associated with one private source repository and one unique feminine portfolio alias. All 141 source identities were verified against the central register on 9 December 2026. The 9 December inventory excluded only the two public publication repositories. Five additional projects registered on 10 December are separately presented. Private supporting work is priced separately without duplicating underlying assets. The agreed first-party work, rights and transfer perimeter govern each acquisition.
+**Catalogue scope:** The 17 December 2026 inventory covers 164 repositories. Four support publication or the public profile. The remaining 160 cover 159 projects because the design framework and its restoration share a single identity. Private supporting work is priced separately without duplicating underlying assets. The agreed first-party work, rights and transfer perimeter govern each acquisition.
 
 The portfolio is characterized by technological diversity, independently managed development initiatives, and an overarching emphasis on intellectual property creation, engineering methodologies, and long-term technological independence.
 
@@ -25,7 +25,7 @@ This distinction is essential to maintaining transparency between existing devel
 
 ### 2.1 Established Repository Portfolio
 
-The current acquisition inventory comprises 141 distinct private software and research asset candidates. In the 9 December acquisition inventory the two public publication repositories were excluded; five newly registered private projects are separately presented. Private supporting projects include unique work only.
+The acquisition inventory covers each project once. The estimate for supporting work excludes any separately listed projects it describes. The 159 individual asking references total EUR 26,456,000. The 10% discount brings the full portfolio to EUR 23,810,400.
 
 The repository inventory establishes the existence and organizational scope of these initiatives. It does not, by itself, establish that every repository contains a complete product, independently validated technology, or commercially deployable software.
 
@@ -149,7 +149,7 @@ Any defensible commercial valuation should consider factors such as:
 - Legal transferability and contractual restrictions.
 - Independent technical assessment and buyer-specific strategic relevance.
 
-Repository count, development effort, architectural complexity, and projected applications are insufficient on their own to establish market value. All 141 projects have dated individual seller asking references. Their combined total is the basis for the full-portfolio asking offer, which applies a fixed 10% discount when all listed projects are acquired in one transaction. The amount updates as individual asking references change. This seller pricing policy does not establish independently appraised market value, a completed transaction price or realized revenue. Availability, included editions, transferable rights and final consideration require due diligence and written agreement.
+Repository count, development effort, architectural complexity, and projected applications are insufficient on their own to establish market value. All 159 projects have dated individual seller asking references. Their combined total is the basis for the full-portfolio asking offer, which applies a fixed 10% discount when all listed projects are acquired in one transaction. The amount updates as individual asking references change. This seller pricing policy does not establish independently appraised market value, a completed transaction price or realized revenue. Availability, included editions, transferable rights and final consideration require due diligence and written agreement.
 
 Furthermore, strategic value to a particular prospective acquirer should be distinguished from generally realizable market value. Buyer-specific synergies, expected cost savings, and future business opportunities may influence negotiations but should not be presented as established financial outcomes without supporting evidence.
 
@@ -179,9 +179,9 @@ Achievement of that ambition remains dependent on the measurable performance and
 
 ## 6. Portfolio Status and Forward-Looking Statement
 
-**Current Status — December 9, 2026**
+**Current Status — December 17, 2026**
 
-The acquisition portfolio comprises 141 individually mapped private software and research asset candidates covering a broad range of advanced software, scientific, computational, and engineering disciplines. The repository inventory has been established, but comprehensive portfolio-wide technical certification, independent scientific validation, production-readiness verification, legal clearance, and commercial valuation are not established by that inventory.
+The acquisition portfolio comprises 159 individually mapped private software and research asset candidates covering a broad range of advanced software, scientific, computational, and engineering disciplines. The repository inventory has been established, but comprehensive portfolio-wide technical certification, independent scientific validation, production-readiness verification, legal clearance, and commercial valuation are not established by that inventory.
 
 **Future Potential — Conditional and Forward-Looking**
 
@@ -193,13 +193,8 @@ These prospective outcomes are dependent on further engineering development, suc
 
 *Portfolio Classification: Independent Software Research & Development, Advanced Computational Systems, and Proprietary Technology Development.*
 
-*Portfolio Inventory Date: December 9, 2026.*
+*Portfolio Inventory Date: December 17, 2026.*
 
 *Disclosure: This document is an independent, seller-authored portfolio description. No affiliation, endorsement, commissioning, acquisition commitment, or buyer interest from any external organization is claimed.*
 
 *Interpretation: Statements concerning current status describe the available portfolio inventory and its represented development scope. Statements concerning future capabilities, commercial applications, strategic opportunities, and financial outcomes are forward-looking and must not be construed as independently verified existing achievements.*
-
-
-### 10 December 2026 — additional identities
-
-The updated inventory contains 148 repositories, including 146 private projects. Five additional individually identified candidates are presented on [the additional asset register](https://thearchitect-max.github.io/MyProjects/new-assets.html). Three have indicative references and two remain financially unqualified. The dated 141-asset acquisition package is unchanged.

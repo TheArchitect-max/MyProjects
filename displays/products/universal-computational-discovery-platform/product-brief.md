@@ -85,6 +85,8 @@ Initial seller-side work-package estimate for unique present work only. EUR 129,
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. P3-WP4 R7 bounded synthesis acceptance. The reviewed work remains within the earlier scope. The individual price is unchanged.
+
 Research platform for bounded specification-driven discovery, candidate search and verification. Representation, contracts and bounded expression evaluation; Search, indexing and native acceleration; Restricted solver integration and independent replay; Benchmark and resource comparison infrastructure; Bounded certificate, strategy and interface work; Qualification, regression and documentation
 
 Remaining limits: Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim.
@@ -98,7 +100,7 @@ Only expressly agreed transferable first-party rights are offered. Third-party t
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-computational-discovery-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

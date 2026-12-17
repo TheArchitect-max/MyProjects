@@ -1,6 +1,6 @@
 {
   "schema": "public-evaluation-sources-1",
-  "basisDate": "2026-11-19",
+  "basisDate": "2026-12-17",
   "title": "Sources behind the asset evaluation",
   "scope": "External references inform method, rate, currency and diligence context. Project-specific descriptions, grades, effort assumptions and prices remain attributed to the seller records. Market value has not been established.",
   "categories": [
@@ -48,11 +48,11 @@
     {
       "id": "KNAB-2026",
       "publisher": "Knab",
-      "title": "Software developer freelance rates in 2026",
-      "url": "https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst",
+      "title": "Zzp Uurtarievenboekje 2026, p. 78 — Software developer",
+      "url": "https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78",
       "finding": "Reported 2026 mean software-developer rate: EUR 94/hour excluding VAT; broader survey includes over 20,000 Dutch self-employed people.",
       "application": "EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.",
-      "checkedOn": "2026-11-10",
+      "checkedOn": "2026-12-17",
       "categoryId": "rates",
       "referenceBasisDate": "2026-10-17",
       "access": "Primary publisher page reviewed during this refresh",
@@ -232,7 +232,7 @@
     {
       "id": "product-scope",
       "title": "Product editions and implemented scope",
-      "basis": "Each current main and open-PR head rechecked against retained immutable README, full file inventory, selected first-party implementation and project-specific records; written development is separately identified.",
+      "basis": "The review compared default branches and other branches, including work outside open pull requests. It considered file inventories, revision history, selected implementation files and project records. No private product suite was rerun for this review.",
       "application": "Public purpose, functions, outputs, identified version and priced first-party scope.",
       "limit": "The public summary is not the underlying source code or a guarantee of fitness for a buyer’s deployment.",
       "publicUrl": "assets/buyer-dossiers.json",
@@ -259,7 +259,7 @@
     {
       "id": "financial-inputs",
       "title": "Seller cost and commercial inputs",
-      "basis": "Immutable 29 November seller references, plus separately scoped first-party additions for the existing projects and 14 new assets. Main and written-candidate work remain distinct.",
+      "basis": "Previously published seller references, separately scoped additions and 18 entries integrated into the financial register. Each first-party work package is counted once.",
       "application": "Eight EUR and USD reference fields, conditional scenarios and portfolio reconciliation.",
       "limit": "Historical effort confidence is retained. New effort, rates and asking additions are seller assumptions; no market value, logged expenditure or product acceptance is established.",
       "publicUrl": "valuation.html#assessment",
@@ -286,7 +286,7 @@
     {
       "id": "asset-identity",
       "title": "Asset identity and display linkage",
-      "basis": "All 141 distinct private project sources have verified source-side identity files and unique public aliases. Two public publication repositories are excluded; retired TA-IP-128 is not reused.",
+      "basis": "All 159 projects have distinct IDs, feminine reference names and individual seller estimates. The 160 project repositories include two records of one design framework. Three public repositories and one private website project are outside the offer. 146 source identity files checked against persistent repository identifiers, twelve further identities reconciled with the project register and one new catalogue assignment. The restored design records and original design work share one reference.",
       "application": "Canonical project title, TA-IP reference and feminine alias across repository identity metadata, asset dossiers, displays, factsheets and product briefs.",
       "limit": "Identity consistency does not establish ownership clearance, product qualification or market value. Private source and detailed internal records are outside the public register.",
       "publicUrl": "identities.html",

@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 Numerical FLRW/CPL and BAO likelihood research, authenticated DESI reference products, published-chain reanalysis and a source-parameterized Cobaya/CAMB model comparison.
 
-Identified edition: R3B2D3C / original Cobaya Model
+Identified edition: R3B2D3C with R3B2D3D0 comparison candidate
 
 Numerical FLRW/CPL and BAO likelihood research, authenticated DESI reference products, published-chain reanalysis and a source-parameterized Cobaya/CAMB model comparison. Independent four-chain sampling is an open candidate. R3 remains open and R4 blocked; no complete independently sampled posterior, new physics or scientific peer-review acceptance.
 
@@ -86,6 +86,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. R3B2D3C with R3B2D3D0 comparison candidate. First-party four-chain MCMC pilot and convergence-audit tooling. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: FLRW, CPL, BAO and dark-sector likelihood models; Published-chain reanalysis and source-expression qualification; Cosmology inference bridge, data adapters and analysis reports. Written development: First-party four-chain MCMC pilot and convergence-audit tooling. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Independent four-chain sampling is an open candidate. R3 remains open and R4 blocked; no complete independently sampled posterior, new physics or scientific peer-review acceptance.
@@ -99,7 +101,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/fundamental-dark-sector-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

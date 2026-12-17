@@ -2,15 +2,15 @@
 
 TA-IP-135 | Reference name: Anthea
 
-Assessment date: 2026-12-09
+Assessment date: 2026-12-17
 
 ## Product overview
 
 Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.
 
-Identified edition: v1.0.0rc4 / P10 WP3 private engineering acceptance
+Identified edition: 1.0.0 RC8, P11 WP3
 
-Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.
+Previously identified first-party work with the following additions. The offline assurance toolkit adds evidence views, reproducible handover records and a comparison of findings across supplied source packages. The records cover private T1 engineering only. Operational security, external certification and deployment remain open.
 
 ## Potential acquirers
 
@@ -24,6 +24,7 @@ Offline engineering and cyber-assurance research platform for declared architect
 - Inventory approved local metadata and evidence
 - Produce bounded risk and assurance observations
 - Generate offline operator and domain reports
+- The offline assurance toolkit adds evidence views, reproducible handover records and a comparison of findings across supplied source packages.
 
 ## Output types
 
@@ -33,19 +34,17 @@ Offline engineering and cyber-assurance research platform for declared architect
 
 ## Material scope boundaries
 
-- Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+- The records cover private T1 engineering only. Operational security, external certification and deployment remain open.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
-- Evidence and validation: E3 — Documentary source review and identified source-native records; no fresh independent execution.
-- Rights and component obligations: R0 — Independent rights and dependency clearance not established.
-- Commercial basis: C2 — Scoped seller asking estimate and disclosed arithmetic; no established market value.
-- Delivery and handover: T1 — Delivery edition and component obligations require recipient review.
+- Technical scope · V — The records cover private T1 engineering only. Operational security, external certification and deployment remain open.
+- Evidence and validation · E3 — Documentary source review and identified source-native records; no fresh independent execution.
+- Rights and component obligations · R0 — Independent rights and dependency clearance not established.
+- Commercial basis · C2 — Scoped seller asking estimate and disclosed arithmetic; no established market value.
+- Delivery and handover · T1 — Delivery edition and component obligations require recipient review.
 
-Offered first-party scope: Unique present work only: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification
-
-Development: RC5 P10 private engineering and handoff accepted in source records; broader release and independent acceptance remain open.
+Offered first-party scope: Expressly agreed unique first-party work: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification. Associated original documentation and expressly transferable rights.
 
 ## Conditions before handover
 
@@ -62,44 +61,46 @@ Development: RC5 P10 private engineering and handoff accepted in source records;
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 20,500 | 22,484 |
-| Negotiation reference - low | 16,400 | 17,988 |
-| Negotiation reference - high | 25,625 | 28,106 |
-| Recreation cost estimate | 69,000 | 75,679 |
-| Marketability cost scenario | 83,318 | 91,383 |
-| Monetisation cost scenario | 102,465 | 112,384 |
-| Risk-adjusted strategic reference | 84,062 | 92,199 |
-| Weighted economic reference | 83,828 | 91,943 |
+| Seller asking reference | 27,500 | 30,162 |
+| Negotiation reference - low | 22,000 | 24,130 |
+| Negotiation reference - high | 34,375 | 37,703 |
+| Recreation cost estimate | 93,000 | 102,002 |
+| Marketability cost scenario | 112,297 | 123,167 |
+| Monetisation cost scenario | 138,105 | 151,474 |
+| Risk-adjusted strategic reference | 113,301 | 124,269 |
+| Weighted economic reference | 112,986 | 123,923 |
 
-Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+Prior seller reference EUR 20,500 and reproduction estimate EUR 69,000. Distinct work adds EUR 24,000 in estimated reproduction cost and EUR 7,000 to the asking reference. Prior estimates retain their original evidence limits.
 
 Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+- P10 WP4 and WP5 evidence views and handover — 72 assumed hours
+- P11 WP1 through WP3 offline source comparison — 96 assumed hours
+- Native comparison and packaging checks — 56 assumed hours
 
-- Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification — 640 assumed hours; MAIN_INITIAL_SCOPE
+Existing work · 224 hours × EUR 94 plus 15%, rounded down to EUR 24,000. The 30% asking share rounds down to EUR 7,000.
 
 ## Individual source review
 
-Source records report RC5 private T1 engineering acceptance through P10 WP5, integrated evidence presentation and reproducible offline handoff. Native regression and CLI qualification remain source-reported.
+The offline assurance toolkit adds evidence views, reproducible handover records and a comparison of findings across supplied source packages.
 
-Remaining limits: Private offline engineering only; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+Remaining limits: The records cover private T1 engineering only. Operational security, external certification and deployment remain open.
 
-Price decision: Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+Price decision: Prior seller reference EUR 20,500 and reproduction estimate EUR 69,000. Distinct work adds EUR 24,000 in estimated reproduction cost and EUR 7,000 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/sovereign-cyber-intelligence-systems-architecture/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

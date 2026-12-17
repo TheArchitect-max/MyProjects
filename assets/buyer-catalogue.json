@@ -827,7 +827,8 @@
         "Check publication consistency",
         "Review evidence-led promotion",
         "Record release decisions",
-        "Prepare controlled rollback material"
+        "Prepare controlled rollback material",
+        "The recovered release includes source restoration checks and an optional publishing extension. The separate operator approval module has tests but awaits independent replay."
       ],
       "outputTypes": [
         "Page collections",
@@ -835,12 +836,13 @@
         "Publication review packages"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 265000,
+      "maturityNote": "The published engine remains at 1.9.0. No production activation, advertising income or live promotion is established.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 267000,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately.",
-        "The delivery perimeter and transfer requirements need further review before terms can be finalised."
+        "The delivery perimeter and transfer requirements need further review before terms can be finalised.",
+        "The published engine remains at 1.9.0. No production activation, advertising income or live promotion is established."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -879,7 +881,8 @@
         "Compare independent model records",
         "Review model integrity",
         "Track scientific approval gates",
-        "Retain canonical review decisions"
+        "Retain canonical review decisions",
+        "A separate intake and reporting extension checks the form and provenance of external evidence."
       ],
       "outputTypes": [
         "Structure review dossiers",
@@ -887,11 +890,12 @@
         "Gate-decision records"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 100000,
+      "maturityNote": "Gate 1 remains unresolved. There is no independent scientific or clinical acceptance.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 101500,
       "materialBoundaries": [
-        "Computational biology research software. Model outputs do not establish experimental or clinical validation."
+        "Computational biology research software. Model outputs do not establish experimental or clinical validation.",
+        "Gate 1 remains unresolved. There is no independent scientific or clinical acceptance."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -1784,7 +1788,8 @@
         "Study altitude control",
         "Compare energy behaviour",
         "Inject modelled failures",
-        "Record experimental telemetry"
+        "Record experimental telemetry",
+        "The later branch extends the simulation to motion, powertrain behaviour, independent holdout checks and operating limits."
       ],
       "outputTypes": [
         "Flight-study records",
@@ -1792,11 +1797,12 @@
         "Engineering reports"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 50000,
+      "maturityNote": "The comparison remains a simulation study. Flight performance, safe operating limits and certification require physical evidence.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 61500,
       "materialBoundaries": [
-        "Electric-flight research software. Physical aircraft, flight certification and operational approval are excluded."
+        "Electric-flight research software. Physical aircraft, flight certification and operational approval are excluded.",
+        "The comparison remains a simulation study. Flight performance, safe operating limits and certification require physical evidence."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -1837,7 +1843,8 @@
         "Record citation evidence",
         "Track source changes",
         "Manage human review queues",
-        "Written development: Written matter-graph workspace and integrated architecture documentation"
+        "Written development: Written matter-graph workspace and integrated architecture documentation",
+        "Beyond the previously priced matter graph, the later branch tracks source changes, review corrections and the replay of exported case records."
       ],
       "outputTypes": [
         "Knowledge workspaces",
@@ -1845,11 +1852,12 @@
         "Review records"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Defined AS IS first-party main and separately identified written development",
-      "askingReferenceEUR": 113500,
+      "maturityNote": "The software supports professional review. Current law and individual legal propositions require separate verification.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 126500,
       "materialBoundaries": [
-        "A legal-operations knowledge prototype. Its content and workflow must be reviewed for the intended jurisdiction and use."
+        "A legal-operations knowledge prototype. Its content and workflow must be reviewed for the intended jurisdiction and use.",
+        "The software supports professional review. Current law and individual legal propositions require separate verification."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -1946,7 +1954,8 @@
         "Model device conditions",
         "Study presentation and fault scenarios",
         "Review error and latency measures",
-        "Prepare evidence reports"
+        "Prepare evidence reports",
+        "Later work packages trial evidence, checks release provenance and assembles a reproducible handover for a buyer."
       ],
       "outputTypes": [
         "Assurance reports",
@@ -1954,11 +1963,12 @@
         "Laboratory review records"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 240000,
+      "maturityNote": "The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 249000,
       "materialBoundaries": [
-        "Software and simulation for biometric assurance studies. Physical-device performance and independent certification are outside the current scope."
+        "Software and simulation for biometric assurance studies. Physical-device performance and independent certification are outside the current scope.",
+        "The evidence concerns software and packaging. Device accuracy, liveness detection, field deployment and certification remain open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -2147,7 +2157,7 @@
         "assurance"
       ],
       "summary": "Adds live-qualification evidence admission, export and command-line workflows to the software-assurance control plane.",
-      "overview": "Adds live-qualification evidence admission, export and command-line workflows to the software-assurance control plane.",
+      "overview": "Adds live-qualification evidence admission, export and command-line workflows to the software-assurance control plane. The maintenance branch adds checks for controlled process execution, failover sessions and repository consistency.",
       "potentialBuyers": [
         "Developer-tool companies",
         "Software assurance teams",
@@ -2158,7 +2168,8 @@
         "Retain governance and recovery histories",
         "Live qualification evidence contracts and validation",
         "Evidence export and command-line integration",
-        "Negative controls and release regression"
+        "Negative controls and release regression",
+        "The maintenance branch adds checks for controlled process execution, failover sessions and repository consistency."
       ],
       "outputTypes": [
         "Component dossiers",
@@ -2166,11 +2177,11 @@
         "Qualification decisions"
       ],
       "maturity": "Developed software",
-      "maturityNote": "The software can inspect bounded evidence records; independently operated deployment hosts, real external trust identities and a completed multi-role live qualification ceremony remain open.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 478500,
+      "maturityNote": "Runtime hardening is a written candidate. Independent host and production assurance remain open.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 480000,
       "materialBoundaries": [
-        "The software can inspect bounded evidence records; independently operated deployment hosts, real external trust identities and a completed multi-role live qualification ceremony remain open."
+        "Runtime hardening is a written candidate. Independent host and production assurance remain open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -2829,7 +2840,7 @@
         "research"
       ],
       "summary": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit.",
-      "overview": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Quantitative comparison foundation and source qualification; Original-asset provenance and measurement adapters; Exhaustive measurement consistency and precision audit.",
+      "overview": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. WP6 compares the disputed measurements with a separate precision calculation and reports remaining discrepancies.",
       "potentialBuyers": [
         "Perception research groups",
         "AI software vendors",
@@ -2843,7 +2854,8 @@
         "Control scientific claim promotion",
         "Quantitative comparison foundation and source qualification",
         "Original-asset provenance and measurement adapters",
-        "Exhaustive measurement consistency and precision audit"
+        "Exhaustive measurement consistency and precision audit",
+        "WP6 compares the disputed measurements with a separate precision calculation and reports remaining discrepancies."
       ],
       "outputTypes": [
         "Experiment comparisons",
@@ -2851,12 +2863,13 @@
         "Release evidence"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
-      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
-      "askingReferenceEUR": 180500,
+      "maturityNote": "Scientific acceptance remains open. Precision, uncertainty and replicate equivalence require independent resolution.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 183000,
       "materialBoundaries": [
         "Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
+        "Scientific acceptance remains open. Precision, uncertainty and replicate equivalence require independent resolution."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -2941,7 +2954,7 @@
         "industrial"
       ],
       "summary": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration.",
-      "overview": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Benchmark source and admission integrity, replay and evidence review; Bounded observation ingestion, journalling and segmented persistence; Transactional local segment orchestration, idempotency and audit.",
+      "overview": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. The WP12 branch adds controlled archive and restore operations, with checks for history, request identity and quotas.",
       "potentialBuyers": [
         "Industrial AI vendors",
         "Maintenance software developers",
@@ -2956,7 +2969,8 @@
         "Benchmark source and admission integrity, replay and evidence review",
         "Bounded observation ingestion, journalling and segmented persistence",
         "Transactional local segment orchestration, idempotency and audit",
-        "File intake, bounded local intake service and persistent storage-governance improvements"
+        "File intake, bounded local intake service and persistent storage-governance improvements",
+        "The WP12 branch adds controlled archive and restore operations, with checks for history, request identity and quotas."
       ],
       "outputTypes": [
         "Condition scores",
@@ -2964,13 +2978,13 @@
         "Model qualification records"
       ],
       "maturity": "Developed software",
-      "maturityNote": "No physical storage bound, external dataset admission or field qualification.",
-      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
-      "askingReferenceEUR": 452500,
+      "maturityNote": "Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 455000,
       "materialBoundaries": [
         "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
-        "No physical storage bound, external dataset admission or field qualification."
+        "Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -3112,7 +3126,8 @@
         "Study lunar infrastructure",
         "Review logistics dependencies",
         "Assess engineering uncertainty",
-        "Retain qualified release records"
+        "Retain qualified release records",
+        "The later engineering studies add controlled reference inputs, extended simulation campaigns and checks that interrupted runs can resume consistently."
       ],
       "outputTypes": [
         "Architecture comparisons",
@@ -3120,11 +3135,12 @@
         "Qualification dossiers"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 360000,
+      "maturityNote": "The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 372000,
       "materialBoundaries": [
-        "Energy and lunar-infrastructure analysis software. Physical hardware, construction and demonstrated energy production are excluded."
+        "Energy and lunar-infrastructure analysis software. Physical hardware, construction and demonstrated energy production are excluded.",
+        "The simulations provide no physical demonstration of propulsion, energy production or lunar operations. External reference rights are separate."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -4139,8 +4155,8 @@
         "software",
         "research"
       ],
-      "summary": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment.",
-      "overview": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.",
+      "summary": "Computational neuroscience research software for evaluating signal evidence and uncertainty in controlled synthetic experiments.",
+      "overview": "Computational neuroscience research software for evaluating signal evidence and uncertainty in controlled synthetic experiments. R15 through R19 extend the synthetic signal experiments to clock errors, recovery choices and unreliable copies. R20 compares ways of checking selected observations.",
       "potentialBuyers": [
         "Computational-neuroscience research teams",
         "Research-software and simulation vendors",
@@ -4155,7 +4171,7 @@
         "Published-asset metadata inventory and source reconciliation",
         "Metadata-only benchmark suitability and subject-group separation checks",
         "Bounded suitability reporting, replay and verification",
-        "Fourteen controlled synthetic research stages, including prediction, sampling, measurement-window uncertainty, missing observations, joint feasibility and clock consistency; retained CPU acceptance records."
+        "R15 through R19 extend the synthetic signal experiments to clock errors, recovery choices and unreliable copies. R20 compares ways of checking selected observations."
       ],
       "outputTypes": [
         "Synthetic cross-qualification and witness reports",
@@ -4163,13 +4179,13 @@
         "Schema-checked comparison and lineage packages"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished.",
-      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
-      "askingReferenceEUR": 994500,
+      "maturityNote": "R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 1005000,
       "materialBoundaries": [
         "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
-        "Synthetic scope only; no real neuronal recording validation, biological, clinical or production claim. R14 records bounded software acceptance; universal numerical portability remains unestablished."
+        "R19 has source-reported CPU acceptance. R20 is a written candidate. Neither establishes performance on real recordings, biological validity or clinical use."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -4577,7 +4593,8 @@
         "Separate source parts when configured",
         "Create approximate note tracks",
         "Inspect tracks in a piano roll",
-        "Export individual or combined MIDI"
+        "Export individual or combined MIDI",
+        "The branch adds waveform inspection and runtime checks to the existing transcription and export tools."
       ],
       "outputTypes": [
         "Editable note tracks",
@@ -4585,12 +4602,13 @@
         "Multitrack MIDI files"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 80000,
+      "maturityNote": "Transcription accuracy, reproducibility across environments and rights to redistribute models and recordings require independent review.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 81500,
       "materialBoundaries": [
         "An audio-to-MIDI prototype. Transcription quality and compatibility must be assessed against representative buyer-supplied music.",
-        "The delivery perimeter and transfer requirements need further review before terms can be finalised."
+        "The delivery perimeter and transfer requirements need further review before terms can be finalised.",
+        "Transcription accuracy, reproducibility across environments and rights to redistribute models and recordings require independent review."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -5038,7 +5056,7 @@
         "education"
       ],
       "summary": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line.",
-      "overview": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. Loss-aware private library backup and conservative recovery; Context-bound saved-progress comparison and adaptive practice curriculum; V17 metadata/source qualification and separately scoped acoustic research.",
+      "overview": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. The learner application retains V13. Separate research includes generated harmonic checks and a candidate for reviewing the same question on recorded features.",
       "potentialBuyers": [
         "Music education vendors",
         "Creator-tool developers",
@@ -5053,7 +5071,8 @@
         "Loss-aware private library backup and conservative recovery",
         "Context-bound saved-progress comparison and adaptive practice curriculum",
         "V17 metadata/source qualification and separately scoped acoustic research",
-        "Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced."
+        "Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.",
+        "The learner application retains V13. Separate research includes generated harmonic checks and a candidate for reviewing the same question on recorded features."
       ],
       "outputTypes": [
         "Practice projects",
@@ -5061,13 +5080,13 @@
         "Private library backups"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.",
-      "availability": "Defined AS IS main and separately scoped written candidate, subject to acceptance",
-      "askingReferenceEUR": 249000,
+      "maturityNote": "R81B-G is limited to generated cases. The earlier empirical preflight failed. R81B-E R1 remains unaccepted. V16 failure is retained, and V17 training and promotion are on hold.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 252500,
       "materialBoundaries": [
         "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
-        "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope."
+        "R81B-G is limited to generated cases. The earlier empirical preflight failed. R81B-E R1 remains unaccepted. V16 failure is retained, and V17 training and promotion are on hold."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -5901,8 +5920,8 @@
         "software",
         "education"
       ],
-      "summary": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
-      "overview": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
+      "summary": "Research software for comparing physical hypotheses against reference observations and testing the limits of a proposed study.",
+      "overview": "Research software for comparing physical hypotheses against reference observations and testing the limits of a proposed study. The later work checks reference material, observation coverage, numerical resolution and the ability of a proposed study to distinguish explanations.",
       "potentialBuyers": [
         "Scientific research organisations",
         "Research-software vendors",
@@ -5914,7 +5933,8 @@
         "Bounded public-record collector and schema handling",
         "Malformed-response and provenance regression",
         "Source-bound evidence and research-gate reconciliation",
-        "New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification"
+        "New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification",
+        "The later work checks reference material, observation coverage, numerical resolution and the ability of a proposed study to distinguish explanations."
       ],
       "outputTypes": [
         "Synthetic experiment and model-comparison reports",
@@ -5923,12 +5943,12 @@
         "Reproducibility packages"
       ],
       "maturity": "Research software",
-      "maturityNote": "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 34000,
+      "maturityNote": "W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 45500,
       "materialBoundaries": [
         "Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.",
-        "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD."
+        "W2C8-G has bounded engineering evidence. W2C8-H explores feasibility. Scientific qualification, independent reference equivalence and relevant rights remain open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -6694,7 +6714,7 @@
         "research"
       ],
       "summary": "Structure cognitive-workflow research around explicit evidence contracts, source provenance and bounded historical admission.",
-      "overview": "A research architecture and deterministic evidence-validation toolkit with a historical reference corpus and documented future workflow designs.",
+      "overview": "Structure cognitive-workflow research around explicit evidence contracts, source provenance and bounded historical admission. The later branch checks whether two historical records refer to the same edition and documents ambiguous cases for review.",
       "potentialBuyers": [
         "Cognitive-architecture researchers",
         "Evidence-workflow tool developers",
@@ -6704,7 +6724,8 @@
         "Validate versioned epistemic records",
         "Track historical-source and edition provenance",
         "Record source-access limitations and admission decisions",
-        "Separate proposed cognitive workflows from implemented validators"
+        "Separate proposed cognitive workflows from implemented validators",
+        "The later branch checks whether two historical records refer to the same edition and documents ambiguous cases for review."
       ],
       "outputTypes": [
         "Validated contract records",
@@ -6712,11 +6733,11 @@
         "Research and admission ledgers"
       ],
       "maturity": "Research software",
-      "maturityNote": "The architecture specifications are not deployed agents or a trained model. Historical authentication, complete corpus admission and empirical intelligence superiority are not established. R2 remains HOLD; WP5B acceptance is unresolved.",
-      "availability": "Defined AS IS scope; project-specific diligence required",
-      "askingReferenceEUR": 10000,
+      "maturityNote": "WP5B R2 qualification remains on hold. Historical authenticity, complete corpus coverage and intended-use performance remain unverified.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 11500,
       "materialBoundaries": [
-        "The architecture specifications are not deployed agents or a trained model. Historical authentication, complete corpus admission and empirical intelligence superiority are not established. R2 remains HOLD; WP5B acceptance is unresolved."
+        "WP5B R2 qualification remains on hold. Historical authenticity, complete corpus coverage and intended-use performance remain unverified."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -6834,6 +6855,56 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/",
       "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/factsheet.pdf",
       "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-128",
+      "slug": "art-direction-visual-design-research-framework",
+      "title": "Art Direction & Visual Design Research Framework",
+      "referenceName": "Leonora",
+      "categoryId": "visual-multimodal",
+      "buyerGroupIds": [
+        "media",
+        "specialist",
+        "research"
+      ],
+      "summary": "A design research framework for checking whether the same visual identity survives a change of medium.",
+      "overview": "A design research framework for checking whether the same visual identity survives a change of medium. The source records cover digital studies and print preflight. Physical proofing, material response and independent recognition remain open. The restoration documents describe the same design lineage.",
+      "potentialBuyers": [
+        "Design studios",
+        "Brand custodians",
+        "Print production teams"
+      ],
+      "capabilities": [
+        "Specify colour and composition rules",
+        "Compare visual studies and rendered references",
+        "Prepare print reference targets for review"
+      ],
+      "outputTypes": [
+        "Design specifications",
+        "Visual studies",
+        "Print preflight records"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "The source records cover digital studies and print preflight. Physical proofing, material response and independent recognition remain open. The restoration documents describe the same design lineage.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 8500,
+      "materialBoundaries": [
+        "The source records cover digital studies and print preflight. Physical proofing, material response and independent recognition remain open. The restoration documents describe the same design lineage."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including design language and original visual studies; Digital reference tooling and browser checks; Print preflight and reference targets; Distinct restoration inventory and reconciliation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/art-direction-visual-design-research-framework/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/art-direction-visual-design-research-framework/product-brief.md"
     },
     {
       "ref": "TA-IP-129",
@@ -7150,7 +7221,7 @@
         "assurance"
       ],
       "summary": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
-      "overview": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+      "overview": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence. The offline assurance toolkit adds evidence views, reproducible handover records and a comparison of findings across supplied source packages.",
       "potentialBuyers": [
         "Cyber-assurance teams",
         "Architecture governance groups",
@@ -7160,7 +7231,8 @@
         "Review declared architectures and trust boundaries",
         "Inventory approved local metadata and evidence",
         "Produce bounded risk and assurance observations",
-        "Generate offline operator and domain reports"
+        "Generate offline operator and domain reports",
+        "The offline assurance toolkit adds evidence views, reproducible handover records and a comparison of findings across supplied source packages."
       ],
       "outputTypes": [
         "Architecture reports",
@@ -7168,11 +7240,11 @@
         "Bounded risk assessments"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.",
+      "maturityNote": "The records cover private T1 engineering only. Operational security, external certification and deployment remain open.",
       "availability": "Defined AS IS first-party work; scope and rights review required",
-      "askingReferenceEUR": 20500,
+      "askingReferenceEUR": 27500,
       "materialBoundaries": [
-        "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+        "The records cover private T1 engineering only. Operational security, external certification and deployment remain open."
       ],
       "offeredScope": [
         "Expressly agreed unique first-party work: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
@@ -7250,8 +7322,8 @@
         "software",
         "specialist"
       ],
-      "summary": "Separately scoped acquisition-documentation and portfolio-record management work product.",
-      "overview": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+      "summary": "Tools for managing acquisition records, comparing project inventories and reviewing declared software components.",
+      "overview": "Tools for managing acquisition records, comparing project inventories and reviewing declared software components. Additional tooling inventories declared software components and reconciles source records against a review baseline.",
       "potentialBuyers": [
         "Technology acquisition teams",
         "IP portfolio managers",
@@ -7260,7 +7332,8 @@
       "capabilities": [
         "Maintain portfolio identity and reference records",
         "Reconcile historical and current acquisition documentation",
-        "Validate bounded portfolio-record consistency"
+        "Validate bounded portfolio-record consistency",
+        "Additional tooling inventories declared software components and reconciles source records against a review baseline."
       ],
       "outputTypes": [
         "Record-management tooling",
@@ -7268,11 +7341,11 @@
         "Consistency reports"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded.",
+      "maturityNote": "Only the independent review tools are included. Synthetic checks cover local fixtures. The holdings themselves, confidential records and a verified portfolio-wide component inventory are excluded.",
       "availability": "Defined AS IS first-party work; scope and rights review required",
-      "askingReferenceEUR": 3500,
+      "askingReferenceEUR": 6000,
       "materialBoundaries": [
-        "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+        "Only the independent review tools are included. Synthetic checks cover local fixtures. The holdings themselves, confidential records and a verified portfolio-wide component inventory are excluded."
       ],
       "offeredScope": [
         "Expressly agreed unique first-party work: Unique portfolio record and reference tooling; Independent validation and reconciliation utilities; Distinct acquisition workflow documentation",
@@ -7540,6 +7613,851 @@
       "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/",
       "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/factsheet.pdf",
       "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-143",
+      "slug": "interview-audio-production-engine",
+      "title": "Universal Narrative Audio Production Platform",
+      "referenceName": "Cecily",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "software"
+      ],
+      "summary": "Production tools that turn approved interviews and structured manuscripts into reviewable narration.",
+      "overview": "Production tools that turn approved interviews and structured manuscripts into reviewable narration. One complete interview has bounded listening approval. The additional interview and manuscript workflows remain candidates. Voices, manuscripts and third-party media rights are excluded.",
+      "potentialBuyers": [
+        "Digital publishers",
+        "Audio production studios",
+        "Accessibility teams"
+      ],
+      "capabilities": [
+        "Prepare dialogue for distinct speaking roles",
+        "Check narration timing and delivery levels",
+        "Review manuscript intake and casting proposals"
+      ],
+      "outputTypes": [
+        "Narration plans",
+        "Timing and quality reports",
+        "Production review packages"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "One complete interview has bounded listening approval. The additional interview and manuscript workflows remain candidates. Voices, manuscripts and third-party media rights are excluded.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 8000,
+      "materialBoundaries": [
+        "One complete interview has bounded listening approval. The additional interview and manuscript workflows remain candidates. Voices, manuscripts and third-party media rights are excluded."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including existing interview narration, timing and audio checks; WP8-B interview scope and production checks; A1 R1 structured manuscript intake and casting checks",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/interview-audio-production-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/interview-audio-production-engine/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-144",
+      "slug": "universal-personal-resonance-intelligence-platform",
+      "title": "Universal Personal Resonance Intelligence Platform",
+      "referenceName": "Amara",
+      "categoryId": "adaptive-intelligence",
+      "buyerGroupIds": [
+        "research",
+        "software"
+      ],
+      "summary": "A ranking prototype that shows how a recommendation follows from interests a person has chosen to share.",
+      "overview": "A ranking prototype that shows how a recommendation follows from interests a person has chosen to share. The branch contains a scorer, examples and tests. Recommendation quality with real users, catalogue rights and deployment remain open. Personal data is excluded.",
+      "potentialBuyers": [
+        "Discovery product teams",
+        "Cultural catalogues",
+        "Recommendation researchers"
+      ],
+      "capabilities": [
+        "Represent explicitly stated interests",
+        "Rank described items against a profile",
+        "Explain matched interests and missing evidence"
+      ],
+      "outputTypes": [
+        "Ranked examples",
+        "Match explanations",
+        "Coverage reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "The branch contains a scorer, examples and tests. Recommendation quality with real users, catalogue rights and deployment remain open. Personal data is excluded.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 2500,
+      "materialBoundaries": [
+        "The branch contains a scorer, examples and tests. Recommendation quality with real users, catalogue rights and deployment remain open. Personal data is excluded."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including profile and catalogue contracts; Ranking and explanation software; Synthetic examples and regression checks",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-personal-resonance-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-personal-resonance-intelligence-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-145",
+      "slug": "universal-acoustic-intelligence-signal-interpretation-platform",
+      "title": "Universal Acoustic Intelligence & Signal Interpretation Platform",
+      "referenceName": "Eulalia",
+      "categoryId": "scientific-observation",
+      "buyerGroupIds": [
+        "research",
+        "software",
+        "industrial"
+      ],
+      "summary": "An acoustic research toolkit for checking digital samples and inspecting simple spectra before attempting an interpretation.",
+      "overview": "An acoustic research toolkit for checking digital samples and inspecting simple spectra before attempting an interpretation. Only the digital reference functions, tests and domain specifications are present. No hardware calibration, field recognition or real-data performance is established.",
+      "potentialBuyers": [
+        "Acoustic research groups",
+        "Instrumentation teams",
+        "Audio software developers"
+      ],
+      "capabilities": [
+        "Check samples and sample rates",
+        "Summarise digital levels and clipping",
+        "Inspect small reference spectra"
+      ],
+      "outputTypes": [
+        "Sample checks",
+        "Level summaries",
+        "Reference frequency bins"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "Only the digital reference functions, tests and domain specifications are present. No hardware calibration, field recognition or real-data performance is established.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 2000,
+      "materialBoundaries": [
+        "Only the digital reference functions, tests and domain specifications are present. No hardware calibration, field recognition or real-data performance is established."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including acoustic application specifications and signal contracts; Sample checks and reference spectrum; Test cases and programme checks",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-acoustic-intelligence-signal-interpretation-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-146",
+      "slug": "universal-ai-incident-evidence-damage-assessment-platform",
+      "title": "Universal AI Incident, Evidence & Damage Assessment Platform",
+      "referenceName": "Irene",
+      "categoryId": "evidence-intelligence",
+      "buyerGroupIds": [
+        "assurance",
+        "enterprise",
+        "property"
+      ],
+      "summary": "Evidence review tools for studying the sequence of an AI incident and the completeness of a response record.",
+      "overview": "Evidence review tools for studying the sequence of an AI incident and the completeness of a response record. The response analysis is experimental and uses synthetic tests. It establishes no fault, legal liability, monetary loss or recoverable compensation.",
+      "potentialBuyers": [
+        "Incident review teams",
+        "Assurance specialists",
+        "Risk and claims analysts"
+      ],
+      "capabilities": [
+        "Check evidence record integrity",
+        "Compare bounded response times",
+        "Report missing disclosures and incomplete comparisons"
+      ],
+      "outputTypes": [
+        "Integrity checks",
+        "Timeline comparisons",
+        "Disclosure summaries"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "The response analysis is experimental and uses synthetic tests. It establishes no fault, legal liability, monetary loss or recoverable compensation.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 4000,
+      "materialBoundaries": [
+        "The response analysis is experimental and uses synthetic tests. It establishes no fault, legal liability, monetary loss or recoverable compensation."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including incident records, evidence specifications and integrity checks; Timing comparisons and case chronology; Response reporting and synthetic controls",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-ai-incident-evidence-damage-assessment-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-ai-incident-evidence-damage-assessment-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-147",
+      "slug": "ai-augmented-individual-research-development-platform",
+      "title": "AI-Augmented Individual Research & Development Platform",
+      "referenceName": "Eudora",
+      "categoryId": "scientific-observation",
+      "buyerGroupIds": [
+        "research",
+        "software"
+      ],
+      "summary": "A written framework for organising individual research, recording decisions and connecting development claims to evidence.",
+      "overview": "A written framework for organising individual research, recording decisions and connecting development claims to evidence. The candidate defines records and review requirements. Operational modules and productivity effects have yet to be demonstrated. Other frameworks and private working methods are excluded.",
+      "potentialBuyers": [
+        "Independent researchers",
+        "Research programme leads",
+        "Engineering governance teams"
+      ],
+      "capabilities": [
+        "Define the scope of a research case",
+        "Relate objectives to planned work",
+        "Specify evidence and decision records"
+      ],
+      "outputTypes": [
+        "Research templates",
+        "Record specifications",
+        "Traceability plans"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "The candidate defines records and review requirements. Operational modules and productivity effects have yet to be demonstrated. Other frameworks and private working methods are excluded.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 2000,
+      "materialBoundaries": [
+        "The candidate defines records and review requirements. Operational modules and productivity effects have yet to be demonstrated. Other frameworks and private working methods are excluded."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including research framework and programme specifications; New record contracts and objective traceability",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/ai-augmented-individual-research-development-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/ai-augmented-individual-research-development-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-148",
+      "slug": "universal-institutional-integrity-power-analysis-framework",
+      "title": "Universal Institutional Integrity & Power Analysis Framework",
+      "referenceName": "Eunomia",
+      "categoryId": "evidence-intelligence",
+      "buyerGroupIds": [
+        "research",
+        "assurance",
+        "enterprise"
+      ],
+      "summary": "A research framework for examining how authority, oversight and alternatives interact in fictional institutional cases.",
+      "overview": "A research framework for examining how authority, oversight and alternatives interact in fictional institutional cases. P4 covers synthetic provenance. P5 adds consistency checks pending full regression. The work makes no finding about a real person or institution.",
+      "potentialBuyers": [
+        "Governance researchers",
+        "Public policy schools",
+        "Assurance teams"
+      ],
+      "capabilities": [
+        "Represent decisions and oversight relationships",
+        "Compare controlled fictional cases",
+        "Check whether explanations agree with the recorded context"
+      ],
+      "outputTypes": [
+        "Scenario collections",
+        "Relationship graphs",
+        "Consistency reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "P4 covers synthetic provenance. P5 adds consistency checks pending full regression. The work makes no finding about a real person or institution.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 8000,
+      "materialBoundaries": [
+        "P4 covers synthetic provenance. P5 adds consistency checks pending full regression. The work makes no finding about a real person or institution."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including case definitions and controlled scenarios; Relationship modelling and comparative review; Traceability, reproducibility and checks; P5 consistency checks and regression cases",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-institutional-integrity-power-analysis-framework/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-institutional-integrity-power-analysis-framework/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-institutional-integrity-power-analysis-framework/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-institutional-integrity-power-analysis-framework/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-149",
+      "slug": "cinematic-audiobook-production-system",
+      "title": "Cinematic Audiobook Production System",
+      "referenceName": "Erato",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "software"
+      ],
+      "summary": "A reusable production engine for coordinating narration, sound, text cues and picture timing in an audiobook adaptation.",
+      "overview": "A reusable production engine for coordinating narration, sound, text cues and picture timing in an audiobook adaptation. Selected engineering and Windows checks are recorded. Recovery issues remain open and E05I is blocked. The book, voices, music, art and any shared narration technology are excluded.",
+      "potentialBuyers": [
+        "Audiobook studios",
+        "Independent publishers",
+        "Post-production teams"
+      ],
+      "capabilities": [
+        "Prepare chapter and cue plans",
+        "Review sound and image timing",
+        "Check production packages and recovery records"
+      ],
+      "outputTypes": [
+        "Cue sheets",
+        "Review timelines",
+        "Recovery reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Selected engineering and Windows checks are recorded. Recovery issues remain open and E05I is blocked. The book, voices, music, art and any shared narration technology are excluded.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 16500,
+      "materialBoundaries": [
+        "Selected engineering and Windows checks are recorded. Recovery issues remain open and E05I is blocked. The book, voices, music, art and any shared narration technology are excluded."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including production contracts and sequence assembly; Audio preparation and picture synchronisation; Delivery controls, recovery and replay; Regression checks and operator documentation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/cinematic-audiobook-production-system/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cinematic-audiobook-production-system/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cinematic-audiobook-production-system/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/cinematic-audiobook-production-system/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-150",
+      "slug": "she-era-magazine",
+      "title": "SHE·ERA MAGAZINE",
+      "referenceName": "Héloïse",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "specialist"
+      ],
+      "summary": "A digital magazine concept with editorial standards, a multimedia prototype and a review process for matching material to a brief.",
+      "overview": "A digital magazine concept with editorial standards, a multimedia prototype and a review process for matching material to a brief. Private brief production has a bounded baseline. AB-03 technical checks leave operational approval open. Reader validation, publication clearance and third-party content rights are outstanding.",
+      "potentialBuyers": [
+        "Magazine publishers",
+        "Creative directors",
+        "Digital editorial teams"
+      ],
+      "capabilities": [
+        "Define editorial and visual requirements",
+        "Review multimedia previews and asset records",
+        "Check whether proposed material fits a production brief"
+      ],
+      "outputTypes": [
+        "Editorial specifications",
+        "Preview packages",
+        "Asset review decisions"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Private brief production has a bounded baseline. AB-03 technical checks leave operational approval open. Reader validation, publication clearance and third-party content rights are outstanding.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 14500,
+      "materialBoundaries": [
+        "Private brief production has a bounded baseline. AB-03 technical checks leave operational approval open. Reader validation, publication clearance and third-party content rights are outstanding."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including editorial and design specifications; Preview assembly and media checks; Asset register and production briefs; Review fixtures and correction records; AB-03 brief suitability checks and counterexamples",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/she-era-magazine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/she-era-magazine/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/she-era-magazine/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/she-era-magazine/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-151",
+      "slug": "universal-cinematic-intelligence-production-platform",
+      "title": "Universal Cinematic Intelligence & Production Platform",
+      "referenceName": "Aletheia",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "software",
+        "assurance"
+      ],
+      "summary": "A documentary production prototype that links an account of a case to its sources and checks whether a sequence plays to time.",
+      "overview": "A documentary production prototype that links an account of a case to its sources and checks whether a sequence plays to time. P3 R6 records bounded MP3 timing regressions. Production isolation, resource enforcement, editorial clearance and release remain open. No case files or third-party media are included.",
+      "potentialBuyers": [
+        "Documentary studios",
+        "Investigative editors",
+        "Media engineering teams"
+      ],
+      "capabilities": [
+        "Organise sources and case material",
+        "Assemble and audit a timed sequence",
+        "Check media duration and end-of-stream behaviour"
+      ],
+      "outputTypes": [
+        "Case records",
+        "Sequence plans",
+        "Timing and regression reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "P3 R6 records bounded MP3 timing regressions. Production isolation, resource enforcement, editorial clearance and release remain open. No case files or third-party media are included.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 13500,
+      "materialBoundaries": [
+        "P3 R6 records bounded MP3 timing regressions. Production isolation, resource enforcement, editorial clearance and release remain open. No case files or third-party media are included."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including case and source records; Sequence and timing tools; Media checks and controlled execution; Regression and reproducibility tooling",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-cinematic-intelligence-production-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cinematic-intelligence-production-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cinematic-intelligence-production-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cinematic-intelligence-production-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-152",
+      "slug": "universal-research-innovation-intellectual-property-intelligence-platform",
+      "title": "Universal Research, Innovation & Intellectual Property Intelligence Platform",
+      "referenceName": "Metis",
+      "categoryId": "scientific-observation",
+      "buyerGroupIds": [
+        "research",
+        "enterprise",
+        "software"
+      ],
+      "summary": "Research software that records observations and asks which conclusions survive a change in the starting assumptions.",
+      "overview": "Research software that records observations and asks which conclusions survive a change in the starting assumptions. The implemented R1 scope is finite. R2 provides comparison tooling only. No participant study, innovation advantage, patentability opinion or accepted full P2 outcome is claimed.",
+      "potentialBuyers": [
+        "Research strategists",
+        "Innovation teams",
+        "Technology transfer offices"
+      ],
+      "capabilities": [
+        "Structure observation records",
+        "Compare bounded alternatives",
+        "Prepare blinded comparisons for review"
+      ],
+      "outputTypes": [
+        "Observation records",
+        "Alternative statements",
+        "Scoring and review material"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "The implemented R1 scope is finite. R2 provides comparison tooling only. No participant study, innovation advantage, patentability opinion or accepted full P2 outcome is claimed.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 5500,
+      "materialBoundaries": [
+        "The implemented R1 scope is finite. R2 provides comparison tooling only. No participant study, innovation advantage, patentability opinion or accepted full P2 outcome is claimed."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including research record and traceability contracts; Observation and alternative analysis; Finite validation and review controls; R2 study records, scoring and comparison tools",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-research-innovation-intellectual-property-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-research-innovation-intellectual-property-intelligence-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-research-innovation-intellectual-property-intelligence-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-research-innovation-intellectual-property-intelligence-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-153",
+      "slug": "universal-physical-asset-identity-transaction-integrity-platform",
+      "title": "Universal Physical Asset Identity & Transaction Integrity Platform",
+      "referenceName": "Fides",
+      "categoryId": "security-traceability",
+      "buyerGroupIds": [
+        "assurance",
+        "property",
+        "industrial"
+      ],
+      "summary": "A transaction review prototype for comparing evidence about a physical object across capture sessions.",
+      "overview": "A transaction review prototype for comparing evidence about a physical object across capture sessions. L-29 retains negative findings. Reliable physical identification remains unproven. The system cannot determine authenticity, fraud or legal ownership.",
+      "potentialBuyers": [
+        "Asset custodians",
+        "Inspection services",
+        "Transaction assurance teams"
+      ],
+      "capabilities": [
+        "Keep a history of assertions and review decisions",
+        "Check the origin of submitted records",
+        "Compare repeated observations and flag uncertain matches"
+      ],
+      "outputTypes": [
+        "Evidence records",
+        "Condition comparisons",
+        "Repeatability reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "L-29 retains negative findings. Reliable physical identification remains unproven. The system cannot determine authenticity, fraud or legal ownership.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 16500,
+      "materialBoundaries": [
+        "L-29 retains negative findings. Reliable physical identification remains unproven. The system cannot determine authenticity, fraud or legal ownership."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including review lifecycle, record integrity and history; Capture and trust controls; Condition and repeatability experiments; Diagnostic replay and validation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-physical-asset-identity-transaction-integrity-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-physical-asset-identity-transaction-integrity-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-physical-asset-identity-transaction-integrity-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-physical-asset-identity-transaction-integrity-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-154",
+      "slug": "the-architect-signature-collection",
+      "title": "THE ARCHITECT — SIGNATURE COLLECTION",
+      "referenceName": "Flora",
+      "categoryId": "specialist-verticals",
+      "buyerGroupIds": [
+        "specialist",
+        "media",
+        "industrial"
+      ],
+      "summary": "A collection design framework connecting original motifs to product families, edition briefs and visual review criteria.",
+      "overview": "A collection design framework connecting original motifs to product families, edition briefs and visual review criteria. The review covers design documentation and internal checks. Manufacturing feasibility, physical quality, commercial demand and separate rendering technology are outside scope.",
+      "potentialBuyers": [
+        "Design houses",
+        "Collection directors",
+        "Product development studios"
+      ],
+      "capabilities": [
+        "Document the origin of a design direction",
+        "Organise product and edition briefs",
+        "Review visual consistency and defects"
+      ],
+      "outputTypes": [
+        "Design references",
+        "Edition specifications",
+        "Review records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "The review covers design documentation and internal checks. Manufacturing feasibility, physical quality, commercial demand and separate rendering technology are outside scope.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 5000,
+      "materialBoundaries": [
+        "The review covers design documentation and internal checks. Manufacturing feasibility, physical quality, commercial demand and separate rendering technology are outside scope."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including collection-specific visual and design specifications; Edition briefs and production review criteria; Provenance records and consistency checks",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-architect-signature-collection/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-signature-collection/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-signature-collection/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-signature-collection/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-155",
+      "slug": "proprietary-jewelry-rendering-engine",
+      "title": "Proprietary Jewelry Rendering Engine",
+      "referenceName": "Chryseis",
+      "categoryId": "visual-multimodal",
+      "buyerGroupIds": [
+        "media",
+        "software",
+        "specialist"
+      ],
+      "summary": "A rendering engine for comparing how jewellery geometry and materials appear under controlled studio lighting.",
+      "overview": "A rendering engine for comparing how jewellery geometry and materials appear under controlled studio lighting. R2 has bounded studio checks. R3 adds integrated lighting studies with partial historical replay. Physical fidelity and commercial production quality require separate evidence. Collection designs are excluded.",
+      "potentialBuyers": [
+        "Jewellery design studios",
+        "Rendering software teams",
+        "Product visualisation specialists"
+      ],
+      "capabilities": [
+        "Describe scenes, surfaces and lighting",
+        "Generate controlled multi-view studies",
+        "Compare renders against reference tests"
+      ],
+      "outputTypes": [
+        "Scene descriptions",
+        "Render studies",
+        "Numerical review reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "R2 has bounded studio checks. R3 adds integrated lighting studies with partial historical replay. Physical fidelity and commercial production quality require separate evidence. Collection designs are excluded.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 18000,
+      "materialBoundaries": [
+        "R2 has bounded studio checks. R3 adds integrated lighting studies with partial historical replay. Physical fidelity and commercial production quality require separate evidence. Collection designs are excluded."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including scene, geometry and material handling; Studio lighting and view generation; Reference comparisons and reproducibility tooling; Integrated multi-view lighting studies; R3 numerical checks and replay tooling",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/proprietary-jewelry-rendering-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/proprietary-jewelry-rendering-engine/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/proprietary-jewelry-rendering-engine/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/proprietary-jewelry-rendering-engine/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-156",
+      "slug": "the-unseen-observer",
+      "title": "THE UNSEEN OBSERVER",
+      "referenceName": "Nyx",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "specialist",
+        "software"
+      ],
+      "summary": "An original fictional screen project with visual studies and tools for reviewing scene composition, voice timing and captions.",
+      "overview": "An original fictional screen project with visual studies and tools for reviewing scene composition, voice timing and captions. Technical signal review is documented. Artistic listening, final performance selection, media rights and publication remain open. No third-party model or voice entitlement is included.",
+      "potentialBuyers": [
+        "Animation studios",
+        "Narrative designers",
+        "Digital culture publishers"
+      ],
+      "capabilities": [
+        "Keep character and scene references consistent",
+        "Review sequences against creative direction",
+        "Assess timing of dialogue and captions"
+      ],
+      "outputTypes": [
+        "Reference studies",
+        "Sequence reviews",
+        "Voice and caption timing records"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Technical signal review is documented. Artistic listening, final performance selection, media rights and publication remain open. No third-party model or voice entitlement is included.",
+      "availability": "Defined AS IS work including separately identified development, subject to acceptance",
+      "askingReferenceEUR": 10500,
+      "materialBoundaries": [
+        "Technical signal review is documented. Artistic listening, final performance selection, media rights and publication remain open. No third-party model or voice entitlement is included."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including original setting and visual reference specifications; Composition and asset review tools; Reference checks and evidence packages; Scene intake and sequence review tools; Voice timing, caption and offline signal checks",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-unseen-observer/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-unseen-observer/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-unseen-observer/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-unseen-observer/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-157",
+      "slug": "harm-booij-horology",
+      "title": "Harm Booij Horology",
+      "referenceName": "Eos",
+      "categoryId": "specialist-verticals",
+      "buyerGroupIds": [
+        "specialist",
+        "industrial",
+        "media"
+      ],
+      "summary": "A watch design archive that separates the history of the house from the specification of an individual timepiece.",
+      "overview": "A watch design archive that separates the history of the house from the specification of an individual timepiece. The foundation records creative work and preliminary technical specifications. No tested movement, production watch, manufacturing agreement or shared house-style licence is offered.",
+      "potentialBuyers": [
+        "Watch designers",
+        "Horological workshops",
+        "Heritage product studios"
+      ],
+      "capabilities": [
+        "Trace design references to their origin",
+        "Distinguish a collection from its individual editions",
+        "Review a technical concept before prototyping"
+      ],
+      "outputTypes": [
+        "Design histories",
+        "Technical briefs",
+        "Media provenance records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "The foundation records creative work and preliminary technical specifications. No tested movement, production watch, manufacturing agreement or shared house-style licence is offered.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 5000,
+      "materialBoundaries": [
+        "The foundation records creative work and preliminary technical specifications. No tested movement, production watch, manufacturing agreement or shared house-style licence is offered."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including watch-specific design research and heritage records; Product briefs and technical specifications; Edition and provenance controls",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/harm-booij-horology/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/harm-booij-horology/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/harm-booij-horology/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/harm-booij-horology/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-158",
+      "slug": "fundamental-principles-of-autonomous-timekeeping",
+      "title": "Fundamental Principles of Autonomous Timekeeping",
+      "referenceName": "Ananke",
+      "categoryId": "physics-math-optimization",
+      "buyerGroupIds": [
+        "research",
+        "industrial",
+        "education"
+      ],
+      "summary": "A first-principles study of what an autonomous clock would need to observe, count and sustain.",
+      "overview": "A first-principles study of what an autonomous clock would need to observe, count and sustain. Exact arithmetic exercises idealised cases. Physical measurements, a working clock and performance claims are outside the evidence. No watch designs or shared branding are included.",
+      "potentialBuyers": [
+        "Metrology researchers",
+        "Timing-system engineers",
+        "Physics educators"
+      ],
+      "capabilities": [
+        "Define an autonomous timekeeping problem",
+        "Compare idealised resource limits",
+        "Check assumptions in synthetic examples"
+      ],
+      "outputTypes": [
+        "Feasibility study",
+        "Reference calculations",
+        "Review records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "Exact arithmetic exercises idealised cases. Physical measurements, a working clock and performance claims are outside the evidence. No watch designs or shared branding are included.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 4000,
+      "materialBoundaries": [
+        "Exact arithmetic exercises idealised cases. Physical measurements, a working clock and performance claims are outside the evidence. No watch designs or shared branding are included."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including timekeeping definitions and research framework; Observability and energy calculations; Synthetic cases and review tooling",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-principles-of-autonomous-timekeeping/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-principles-of-autonomous-timekeeping/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-principles-of-autonomous-timekeeping/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-principles-of-autonomous-timekeeping/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-159",
+      "slug": "universal-mathematical-proof-counterproof-platform",
+      "title": "Universal Mathematical Proof & Counterproof Platform",
+      "referenceName": "Emilie",
+      "categoryId": "physics-math-optimization",
+      "buyerGroupIds": [
+        "research",
+        "education",
+        "software"
+      ],
+      "summary": "A research framework for preserving the assumptions, references and arguments behind a mathematical claim and its possible refutation.",
+      "overview": "A research framework for preserving the assumptions, references and arguments behind a mathematical claim and its possible refutation. Only the written foundation and reference controls are assessed. No operational theorem prover, verified mathematical result or third-party source collection is offered.",
+      "potentialBuyers": [
+        "Mathematics researchers",
+        "Academic editors",
+        "Formal reasoning teams"
+      ],
+      "capabilities": [
+        "Document a claim and its dependencies",
+        "Track revisions to supporting references",
+        "Preserve unresolved arguments for later scrutiny"
+      ],
+      "outputTypes": [
+        "Research specifications",
+        "Reference registers",
+        "Reconstruction records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "Only the written foundation and reference controls are assessed. No operational theorem prover, verified mathematical result or third-party source collection is offered.",
+      "availability": "Defined AS IS first-party work, subject to scope and rights review",
+      "askingReferenceEUR": 2500,
+      "materialBoundaries": [
+        "Only the written foundation and reference controls are assessed. No operational theorem prover, verified mathematical result or third-party source collection is offered."
+      ],
+      "offeredScope": [
+        "Agreed first-party work including claim and evidence specifications; Reference review and revision controls; Context reconstruction and handover documents",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-mathematical-proof-counterproof-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-mathematical-proof-counterproof-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-mathematical-proof-counterproof-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-mathematical-proof-counterproof-platform/product-brief.md"
     }
   ]
 }

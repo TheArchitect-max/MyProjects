@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 An AI-resource coordination asset for reviewing capacity, workload placement and recoverability.
 
-Identified edition: 0.19.0
+Identified edition: 0.19.0 with 0.24.0 resource-control work and hardware qualification candidate
 
 An AI-resource coordination asset for reviewing capacity, workload placement and recoverability.
 
@@ -93,6 +93,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 0.19.0 with 0.24.0 resource-control work and hardware qualification candidate. Written distributed execution, model manifests, cgroup and GPU qualification tooling. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Distributed workload and resource-control domain; Execution isolation, resource admission and durable state; Scheduler interfaces, engine adapters and operator evidence. Written development: Written distributed execution, model manifests, cgroup and GPU qualification tooling. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Single T4 admission is not two-host distributed inference/VRAM pooling; pending multi-host tests and real worker failover remain unqualified.
@@ -106,7 +108,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/distributed-ai-resource-fabric/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/distributed-ai-resource-fabric/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

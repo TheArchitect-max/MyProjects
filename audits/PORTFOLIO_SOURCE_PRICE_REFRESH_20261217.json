@@ -1,0 +1,5057 @@
+{
+  "schema": "portfolio-branch-price-review-1",
+  "basisDate": "2026-12-17",
+  "baselineCommitSha": "e50e470c0d842316a34d5c5ca97ec7d9d63d290f",
+  "inventory": {
+    "accessibleRepositories": 164,
+    "privateRepositories": 161,
+    "publicRepositories": 3,
+    "excludedPublicationAndProfileRepositories": 4,
+    "projectRepositories": 160,
+    "projectBranches": 2760,
+    "previousListedAssets": 141,
+    "previousAdditionalRegister": 5,
+    "addedIdentities": 13,
+    "distinctProjects": 159,
+    "repricedExistingAssets": 16,
+    "unchangedPriceCount": 125
+  },
+  "scope": "All 159 projects have distinct IDs, feminine reference names and individual seller estimates. The 160 project repositories include two records of one design framework. Three public repositories and one private website project are outside the offer.",
+  "method": "The review compared default branches and other branches, including work outside open pull requests. It considered file inventories, revision history, selected implementation files and project records. No private product suite was rerun for this review.",
+  "policy": "Retain earlier seller references once. Estimate each distinct addition at EUR 94 per hour plus 15% for coordination and tooling. Round down to EUR 500, apply 30% and round the asking increment down to EUR 500. The portfolio discount is applied once to the sum of all individual asking references.",
+  "limits": "Estimates are seller inputs. Neither engineering acceptance, rights clearance nor market value follows from these calculations. Shared material, prior scope, reissued archives, third-party work and future plans add no separate amount.",
+  "baselineAskingEUR": 26216000,
+  "baselineRecreationEUR": 110001000,
+  "existingAskingIncrementEUR": 93500,
+  "newProjectAskingEUR": 146500,
+  "additionAskingEUR": 240000,
+  "existingRecreationIncrementEUR": 326000,
+  "newProjectRecreationEUR": 513000,
+  "additionRecreationEUR": 839000,
+  "currentAskingEUR": 26456000,
+  "currentRecreationEUR": 110840000,
+  "portfolio": {
+    "sellerAskEUR": 26456000,
+    "negotiationLowEUR": 21138100,
+    "negotiationHighEUR": 33123000,
+    "replacementCostEUR": 110840000,
+    "marketComparableProxyEUR": 124564498,
+    "incomeLicensingProxyEUR": 145833771,
+    "probabilityAdjustedStrategicValueEUR": 135350541,
+    "triangulatedEconomicReferenceEUR": 129162349
+  },
+  "portfolioUSD": {
+    "sellerAskUSD": 29016941,
+    "negotiationLowUSD": 23184268,
+    "negotiationHighUSD": 36329306,
+    "replacementCostUSD": 121569312,
+    "marketComparableProxyUSD": 136622341,
+    "incomeLicensingProxyUSD": 159950480,
+    "probabilityAdjustedStrategicValueUSD": 148452473,
+    "triangulatedEconomicReferenceUSD": 141665264
+  },
+  "offer": {
+    "projectCount": 159,
+    "discountPercent": 10,
+    "payablePercent": 90,
+    "individualAskingTotalEUR": 26456000,
+    "savingEUR": 2645600,
+    "packageAskingEUR": 23810400
+  },
+  "projects": [
+    {
+      "ref": "TA-IP-001",
+      "title": "Modular Aerospace Research Platform",
+      "referenceName": "Stella",
+      "edition": "v0.6.11",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 76500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 76500,
+      "baselineRecreationEUR": 256000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 256000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "8227ddcb80d354662831e71da27a7bc47b28ad48a25f26a1c40be0c689b11170",
+        "edition": "v0.6.11"
+      }
+    },
+    {
+      "ref": "TA-IP-002",
+      "title": "Adaptive Network Resilience Intelligence Platform",
+      "referenceName": "Elara",
+      "edition": "3.10 research extensions and S03A screening candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 106500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 106500,
+      "baselineRecreationEUR": 566000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 566000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 28,
+        "distinctHeads": 28,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "d3fdaa38b7eebb79d0747a4b41dd5af85565eb8d2e38bf5e1130768c55cb48f0",
+        "edition": "3.10 research extensions and S03A screening candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-003",
+      "title": "StabilityMesh",
+      "referenceName": "Ariadne",
+      "edition": "1.9.1 with 1.10.0 partial-observation candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 213000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 213000,
+      "baselineRecreationEUR": 899500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 899500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 12,
+        "distinctHeads": 12,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "b9889f01c61527c26b28b345926930fa6a220a2c4a270710b0d20e8507c46ed8",
+        "edition": "1.9.1 with 1.10.0 partial-observation candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-004",
+      "title": "Continuum State Integrity Platform",
+      "referenceName": "Elena",
+      "edition": "2.5.1",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 176500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 176500,
+      "baselineRecreationEUR": 806500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 806500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 11,
+        "distinctHeads": 11,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "5388b221a7a2179fe8b0b0e9757d4af5eaa1af7b43116c1997693674ce04fcc8",
+        "edition": "2.5.1"
+      }
+    },
+    {
+      "ref": "TA-IP-005",
+      "title": "Evidence Intelligence Operations Platform",
+      "referenceName": "Sophie",
+      "edition": "6.3.0 with 6.4.0 document connector candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 178500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 178500,
+      "baselineRecreationEUR": 932000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 932000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "fa70b6ad635b19f0740850d4dc91567254e86201d35d1e3cde6b8a17fbf24b86",
+        "edition": "6.3.0 with 6.4.0 document connector candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-006",
+      "title": "Faunometric",
+      "referenceName": "Fauna",
+      "edition": "5.7.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 275000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 275000,
+      "baselineRecreationEUR": 1200000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1200000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "db58ec4a1c41ce742bc6e3347c817213c7096a690d626bcbfe923df2a051cbb6",
+        "edition": "5.7.0"
+      }
+    },
+    {
+      "ref": "TA-IP-007",
+      "title": "ModularKey Cryptanalysis Platform",
+      "referenceName": "Alice",
+      "edition": "2.19.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 109500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 109500,
+      "baselineRecreationEUR": 507000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 507000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 39,
+        "distinctHeads": 39,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "0f26bbf2fa5274ea42793746fa4990b5dbd6ed7a5359990d727983a1c965c88f",
+        "edition": "2.19.0"
+      }
+    },
+    {
+      "ref": "TA-IP-008",
+      "title": "Plant Environment Decision Intelligence Platform",
+      "referenceName": "Florence",
+      "edition": "Retained assessment-comparison build",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 300000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 300000,
+      "baselineRecreationEUR": 1000000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1000000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 14,
+        "distinctHeads": 14,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "92011ed4362b2674705f0e41b0195545448d953afaef070c0a7ac29bb7b9b0f3",
+        "edition": "Retained assessment-comparison build"
+      }
+    },
+    {
+      "ref": "TA-IP-009",
+      "title": "Custody Integrity Assurance Platform",
+      "referenceName": "Justine",
+      "edition": "0.6.0 / synthetic pilot and executable recovery candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 140000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 140000,
+      "baselineRecreationEUR": 750000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 750000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 5,
+        "distinctHeads": 5,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "76cfd250bfab07c538562b42370d0a69a8476fcc70b7f19a6bf98ed673302884",
+        "edition": "0.6.0 / synthetic pilot and executable recovery candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-010",
+      "title": "TLS Virtual",
+      "referenceName": "Talia",
+      "edition": "1.0.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 195000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 195000,
+      "baselineRecreationEUR": 650000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 650000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "5cc48c0e533844a75e64921235156c95afc4b28fae4750c8350f49b42afb295f",
+        "edition": "1.0.0"
+      }
+    },
+    {
+      "ref": "TA-IP-011",
+      "title": "Research Intelligence Fabric",
+      "referenceName": "Dorothy",
+      "edition": "4.4.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 282000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 282000,
+      "baselineRecreationEUR": 856500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 856500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "2a99062b7f69f49c29b3e8506c003060eb3e9e512624c75471c5562928889245",
+        "edition": "4.4.0"
+      }
+    },
+    {
+      "ref": "TA-IP-012",
+      "title": "AEGIS Vision — Evidence-Governed Visual Intelligence Platform",
+      "referenceName": "Helena",
+      "edition": "2.9.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 354500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 354500,
+      "baselineRecreationEUR": 1165000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1165000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "a7b6b4f0104af3437a7adfbce6de5f49447a70621e703cd05318e391db7b3c70",
+        "edition": "2.9.0"
+      }
+    },
+    {
+      "ref": "TA-IP-013",
+      "title": "Advanced General-Purpose AI Systems Platform",
+      "referenceName": "Thalia",
+      "edition": "5.8.0-alpha.1 / current canonical product identity",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 310000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 310000,
+      "baselineRecreationEUR": 1040000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1040000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 19,
+        "distinctHeads": 19,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "a66907e71519707eb75139b01d689c0073eb3c4d6ca0b5260c5fb12485d78c79",
+        "edition": "5.8.0-alpha.1 / current canonical product identity"
+      }
+    },
+    {
+      "ref": "TA-IP-014",
+      "title": "Programmatic Search Fabric",
+      "referenceName": "Sasha",
+      "edition": "1.9.0 with 1.10 WP10A R1 candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 265000,
+      "askingIncrementEUR": 2000,
+      "currentAskingEUR": 267000,
+      "baselineRecreationEUR": 700000,
+      "recreationIncrementEUR": 9000,
+      "currentRecreationEUR": 709000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Recovery tooling and launch checks; Optional publishing extension and local tests",
+          "sourceEdition": "MAIN_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Recovery tooling and launch checks",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Optional publishing extension and local tests",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 56,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 5264,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6053.6,
+          "adoptedRecreationIncrementEUR": 6000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 700000,
+          "currentRecreationCostEUR": 706000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "WP10A operator approval contract and regression checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "WP10A operator approval contract and regression checks",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 32,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 3008,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 3459.2,
+          "adoptedRecreationIncrementEUR": 3000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 706000,
+          "currentRecreationCostEUR": 709000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 12,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "3e9e334a76b63a1b6831b3145fcd009af1bc9e5fab6fe44ca666244c2b34c9d1",
+        "edition": "1.9.0 with 1.10 WP10A R1 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-015",
+      "title": "Protein Structure Evidence Qualification Platform",
+      "referenceName": "Rosalind",
+      "edition": "Gate 1 evidence review, route v1 candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 100000,
+      "askingIncrementEUR": 1500,
+      "currentAskingEUR": 101500,
+      "baselineRecreationEUR": 1000000,
+      "recreationIncrementEUR": 5000,
+      "currentRecreationEUR": 1005000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Evidence intake contracts, reports and consistency tests",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Evidence intake contracts, reports and consistency tests",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 48,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 4512,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 5188.8,
+          "adoptedRecreationIncrementEUR": 5000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1000000,
+          "currentRecreationCostEUR": 1005000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 103,
+        "distinctHeads": 98,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "424a2de93bd4139d5f73492645445c4dade3f040b8f6b695be26c7faf20cec81",
+        "edition": "Gate 1 evidence review, route v1 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-016",
+      "title": "Signal Processing Universal Framework",
+      "referenceName": "Shannon",
+      "edition": "1.23.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 150000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 150000,
+      "baselineRecreationEUR": 500000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 500000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "dba9bb883d748a2b1ed3cad7bf7b008887628cbdaf47b4f76987514def08696c",
+        "edition": "1.23.0"
+      }
+    },
+    {
+      "ref": "TA-IP-017",
+      "title": "Air-to-Water Transition Vehicle",
+      "referenceName": "Marina",
+      "edition": "v8 Master",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 40000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 40000,
+      "baselineRecreationEUR": 400000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 400000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "bdf2edde8fd55c664a94a8ccd42ed5c0b59401844a7839122915c2256c6a225b",
+        "edition": "v8 Master"
+      }
+    },
+    {
+      "ref": "TA-IP-018",
+      "title": "Verifiable Execution Control Platform",
+      "referenceName": "Victoria",
+      "edition": "Go execution controls and Rust edge 0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 450000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 450000,
+      "baselineRecreationEUR": 1250000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1250000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 29,
+        "distinctHeads": 25,
+        "sourceRepositories": 1,
+        "openProposals": 5,
+        "headSetSHA256": "cd720b1ca3fcd75671c86cb07cea9308f3c07bc5b99c838c889b07342f2d624b",
+        "edition": "Go execution controls and Rust edge 0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-019",
+      "title": "Organizational Memory Engine",
+      "referenceName": "Mnemosyne",
+      "edition": "2.35 WP5 with WP6 checkpoint candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 717500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 717500,
+      "baselineRecreationEUR": 1957500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1957500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 55,
+        "distinctHeads": 55,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "6a477dbe3650ba0cd0b3c8d2245cae741a98f5cd5548fdc25836f815685e5af3",
+        "edition": "2.35 WP5 with WP6 checkpoint candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-020",
+      "title": "Machine Cognition Research Framework",
+      "referenceName": "Noa",
+      "edition": "0.8.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 85000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 85000,
+      "baselineRecreationEUR": 690000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 690000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "56ac9004599b7680f9ddf0acbba191362e9a4e164e3d75e492b4c8ae59d21f42",
+        "edition": "0.8.0"
+      }
+    },
+    {
+      "ref": "TA-IP-021",
+      "title": "Songwriting Intelligence & Creative Production Platform",
+      "referenceName": "Livia",
+      "edition": "v3.37.0 / separate v3.38 written candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 340000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 340000,
+      "baselineRecreationEUR": 1136000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1136000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 56,
+        "distinctHeads": 56,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "903f3f5b6e3c92c6bb4c7406f2fb552bca964ee84068f455bc5daf8a221bcaa1",
+        "edition": "v3.37.0 / separate v3.38 written candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-022",
+      "title": "Distributed AI Resource Fabric",
+      "referenceName": "Freya",
+      "edition": "0.19.0 with 0.24.0 resource-control work and hardware qualification candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 522500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 522500,
+      "baselineRecreationEUR": 1475500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1475500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 23,
+        "distinctHeads": 23,
+        "sourceRepositories": 1,
+        "openProposals": 7,
+        "headSetSHA256": "6e811614e86a6feae1401624a979b6945f2243ac7499ee0499c158a7de7d4866",
+        "edition": "0.19.0 with 0.24.0 resource-control work and hardware qualification candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-023",
+      "title": "DMT Laser Phenomenology Engine",
+      "referenceName": "Aurora",
+      "edition": "8.29.0 with B02 metadata verification candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 231000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 231000,
+      "baselineRecreationEUR": 1255500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1255500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 93,
+        "distinctHeads": 93,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "68ad181f23867261f42815123cbf2bbafa0f31b6bc37edb1f5302b8909c133aa",
+        "edition": "8.29.0 with B02 metadata verification candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-024",
+      "title": "Universal Kernel Machine",
+      "referenceName": "Kira",
+      "edition": "V59 / package 0.4.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 69000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 69000,
+      "baselineRecreationEUR": 584500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 584500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 5,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "39787f2fe322c801700f894becdeb7080b0b9cbf10b76771200a4db724e415cc",
+        "edition": "V59 / package 0.4.0"
+      }
+    },
+    {
+      "ref": "TA-IP-025",
+      "title": "Universal Sensor Fusion & Digital Twin Intelligence Platform",
+      "referenceName": "Artemis",
+      "edition": "1.8.0 with 1.8.1 control candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 247500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 247500,
+      "baselineRecreationEUR": 822500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 822500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 17,
+        "distinctHeads": 17,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "00e4aca3c4b1af08c6c2897ff8111e07dc65ece281ad12a314364103347afc93",
+        "edition": "1.8.0 with 1.8.1 control candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-026",
+      "title": "Dominus Kraken Execution Engine",
+      "referenceName": "Mara",
+      "edition": "3.8.0 package with 4.6 experimental paper-decision research",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 800000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 800000,
+      "baselineRecreationEUR": 3000000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 3000000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 27,
+        "distinctHeads": 27,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "255beac8fd3f7786ac887ead7642b2dc4108ba3eae6448edb8d418cffd233a01",
+        "edition": "3.8.0 package with 4.6 experimental paper-decision research"
+      }
+    },
+    {
+      "ref": "TA-IP-027",
+      "title": "Autonomous Adaptation Framework",
+      "referenceName": "Nora",
+      "edition": "0.25.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 362000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 362000,
+      "baselineRecreationEUR": 1660000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1660000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 35,
+        "distinctHeads": 34,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "1e3caff3fb52af55bade2152523c6e79f109538864a08d8d7b6f305bd9f7d749",
+        "edition": "0.25.0"
+      }
+    },
+    {
+      "ref": "TA-IP-028",
+      "title": "Resource-Aware Hybrid Model Orchestration Platform",
+      "referenceName": "Mia",
+      "edition": "0.1.7rc26 hybrid orchestration candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 94500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 94500,
+      "baselineRecreationEUR": 498500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 498500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "d87f561e8159636c5f5ccfebcfe5ed091da64759927e84c39101f5dec91d79fd",
+        "edition": "0.1.7rc26 hybrid orchestration candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-029",
+      "title": "Veritas Evidence Intelligence",
+      "referenceName": "Verity",
+      "edition": "0.24.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 650000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 650000,
+      "baselineRecreationEUR": 2000000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 2000000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 24,
+        "distinctHeads": 24,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "dd55ac23200835209ca5f3a64f10300cc194b0176561bb3d7abc71855dbd03c5",
+        "edition": "0.24.0"
+      }
+    },
+    {
+      "ref": "TA-IP-030",
+      "title": "Aerospace Mission Simulator",
+      "referenceName": "Celeste",
+      "edition": "2.9.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 216500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 216500,
+      "baselineRecreationEUR": 855000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 855000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 13,
+        "distinctHeads": 13,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "4a27a7f28c5439e3479aaa2e32b0c6b86d706141f6c67044111037f4cf23bb4f",
+        "edition": "2.9.0"
+      }
+    },
+    {
+      "ref": "TA-IP-031",
+      "title": "Advanced Systems Simulation & Evidence Qualification Platform",
+      "referenceName": "Valentina",
+      "edition": "0.15 WP1 with independent replay candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 260500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 260500,
+      "baselineRecreationEUR": 1236000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1236000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "8241adb201401740297504eff8ba5a4b72593d479e9d8793e13ae64db45fe10b",
+        "edition": "0.15 WP1 with independent replay candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-032",
+      "title": "Electric Flight Systems Simulation & Validation Platform",
+      "referenceName": "Amelia",
+      "edition": "0.2.0 with 0.10.0 simulation candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 50000,
+      "askingIncrementEUR": 11500,
+      "currentAskingEUR": 61500,
+      "baselineRecreationEUR": 450000,
+      "recreationIncrementEUR": 38500,
+      "currentRecreationEUR": 488500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Motion and powertrain simulation; Mission scenarios and operating envelope; Calibration and held-out comparisons; Coverage checks, evidence records and regression tests",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Motion and powertrain simulation",
+              "lowEffortHours": 104
+            },
+            {
+              "scope": "Mission scenarios and operating envelope",
+              "lowEffortHours": 80
+            },
+            {
+              "scope": "Calibration and held-out comparisons",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Coverage checks, evidence records and regression tests",
+              "lowEffortHours": 88
+            }
+          ],
+          "assumedHours": 360,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 33840,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 38916,
+          "adoptedRecreationIncrementEUR": 38500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 450000,
+          "currentRecreationCostEUR": 488500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 12,
+        "distinctHeads": 12,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "fea2bebfd49ced973b6f584bb2021187277af3754fa9b9cf9c5507dff0a713f1",
+        "edition": "0.2.0 with 0.10.0 simulation candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-033",
+      "title": "LegalOps NL",
+      "referenceName": "Julia",
+      "edition": "0.8.0 with 0.22 audit replay candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 113500,
+      "askingIncrementEUR": 13000,
+      "currentAskingEUR": 126500,
+      "baselineRecreationEUR": 595000,
+      "recreationIncrementEUR": 44000,
+      "currentRecreationEUR": 639000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Source changes and temporal references; Review cases and remediation workflows; Export verification and audit replay; Regression fixtures and release checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Source changes and temporal references",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Review cases and remediation workflows",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Export verification and audit replay",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Regression fixtures and release checks",
+              "lowEffortHours": 80
+            }
+          ],
+          "assumedHours": 408,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 38352,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 44104.8,
+          "adoptedRecreationIncrementEUR": 44000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 595000,
+          "currentRecreationCostEUR": 639000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 31,
+        "distinctHeads": 31,
+        "sourceRepositories": 1,
+        "openProposals": 2,
+        "headSetSHA256": "36ca9f646997f87f459905c631ec085edfe4d3df48d093ea53800a274d34f475",
+        "edition": "0.8.0 with 0.22 audit replay candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-034",
+      "title": "Advanced Ground Vehicle Engineering",
+      "referenceName": "Petra",
+      "edition": "0.13.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 60500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 60500,
+      "baselineRecreationEUR": 495000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 495000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 9,
+        "distinctHeads": 9,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "cf95f22b19a5b30256494d87c77dae8cd48978e38cc11657f524a986c4511547",
+        "edition": "0.13.0"
+      }
+    },
+    {
+      "ref": "TA-IP-035",
+      "title": "Biometric Systems Assurance Platform",
+      "referenceName": "Iris",
+      "edition": "0.3.0 with 1.0.9 assurance candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 240000,
+      "askingIncrementEUR": 9000,
+      "currentAskingEUR": 249000,
+      "baselineRecreationEUR": 800000,
+      "recreationIncrementEUR": 31500,
+      "currentRecreationEUR": 831500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Trial evidence and operational review; Release integrity, authenticity and packaging; Handover tooling and verification cases",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Trial evidence and operational review",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Release integrity, authenticity and packaging",
+              "lowEffortHours": 104
+            },
+            {
+              "scope": "Handover tooling and verification cases",
+              "lowEffortHours": 96
+            }
+          ],
+          "assumedHours": 296,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 27824,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 31997.6,
+          "adoptedRecreationIncrementEUR": 31500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 800000,
+          "currentRecreationCostEUR": 831500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 14,
+        "distinctHeads": 13,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "8764f727af5587cc8699e71209685a394587dcb02cd1ad6d4678f7da096e4156",
+        "edition": "0.3.0 with 1.0.9 assurance candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-036",
+      "title": "Engineering Intelligence & Mastery Platform (EIMP)",
+      "referenceName": "Minerva",
+      "edition": "0.61.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 85000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 85000,
+      "baselineRecreationEUR": 467000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 467000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 38,
+        "distinctHeads": 34,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "287a93f1c0b497e78e9de2e814692ccd02ebd0b345eac79885291f4ece0de6b8",
+        "edition": "0.61.0"
+      }
+    },
+    {
+      "ref": "TA-IP-037",
+      "title": "Adaptive Neurodynamics Engineering Platform",
+      "referenceName": "Eve",
+      "edition": "18.3 with 18.4 research candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 126000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 126000,
+      "baselineRecreationEUR": 670000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 670000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "65472eb167a813bd2afc98e232c9435723a94416f0b45076a10159b588fd0266",
+        "edition": "18.3 with 18.4 research candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-038",
+      "title": "Integrated Media Production Engine",
+      "referenceName": "Mira",
+      "edition": "0.24.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 457000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 457000,
+      "baselineRecreationEUR": 1275000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1275000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "1e1f8e63b7ca488d692a20d8f70ff2a986085e68600c4a9857fd7669abd4d899",
+        "edition": "0.24.0"
+      }
+    },
+    {
+      "ref": "TA-IP-039",
+      "title": "Evidence-Governed Software Assurance Platform",
+      "referenceName": "Grace",
+      "edition": "41.0.0 with 41.0.1 audit candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 478500,
+      "askingIncrementEUR": 1500,
+      "currentAskingEUR": 480000,
+      "baselineRecreationEUR": 1212500,
+      "recreationIncrementEUR": 5000,
+      "currentRecreationEUR": 1217500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Execution and failover checks; Repository integrity tests and replay",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Execution and failover checks",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Repository integrity tests and replay",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 48,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 4512,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 5188.8,
+          "adoptedRecreationIncrementEUR": 5000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1212500,
+          "currentRecreationCostEUR": 1217500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 68,
+        "distinctHeads": 43,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "ab4c04568b209b64006de6d6799cab2da4604336c21b143c37b099bd5599d0c4",
+        "edition": "41.0.0 with 41.0.1 audit candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-040",
+      "title": "ORACULUM INFINITUM",
+      "referenceName": "Sibyl",
+      "edition": "1.0.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 275000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 275000,
+      "baselineRecreationEUR": 700000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 700000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b0bc071136a9771717c0c82ad81cd276038fe8d6d838f46d32bb7bbabf25ef63",
+        "edition": "1.0.0"
+      }
+    },
+    {
+      "ref": "TA-IP-041",
+      "title": "CipherRouteDB",
+      "referenceName": "Vera",
+      "edition": "0.3.19",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 116000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 116000,
+      "baselineRecreationEUR": 858500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 858500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 5,
+        "distinctHeads": 5,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "66986161a65af21b7d0d307479fda874603e34367ff301261b500a689a88654f",
+        "edition": "0.3.19"
+      }
+    },
+    {
+      "ref": "TA-IP-042",
+      "title": "Quantum Cryptanalysis Engineering Platform",
+      "referenceName": "Hypatia",
+      "edition": "0.23.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 152000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 152000,
+      "baselineRecreationEUR": 710000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 710000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "6ce49d8f53932a5d8dfd93b9f66e806a19fe0fc34e7774fc0b3fd6ff5bd56f9f",
+        "edition": "0.23.0"
+      }
+    },
+    {
+      "ref": "TA-IP-043",
+      "title": "LatticeDepth",
+      "referenceName": "Gaia",
+      "edition": "0.0.23",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 256500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 256500,
+      "baselineRecreationEUR": 855000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 855000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "50ad7e2a86eda6e7816887198f833162395ce6107915f75f3ad42ed3892a9e7a",
+        "edition": "0.0.23"
+      }
+    },
+    {
+      "ref": "TA-IP-044",
+      "title": "ISBR SecureTrace",
+      "referenceName": "Noelle",
+      "edition": "2.4.0 package / accepted governance through 5.2; 5.3 R1 acceptance HOLD",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 663000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 663000,
+      "baselineRecreationEUR": 2845000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 2845000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 23,
+        "distinctHeads": 23,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "8aae8741d34a4dae7636473e37d5a1d5dd19dbcc171c62af4ae89f3f371bac25",
+        "edition": "2.4.0 package / accepted governance through 5.2; 5.3 R1 acceptance HOLD"
+      }
+    },
+    {
+      "ref": "TA-IP-045",
+      "title": "Mercorion Commerce Compiler",
+      "referenceName": "Mercia",
+      "edition": "1.0.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 340000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 340000,
+      "baselineRecreationEUR": 950000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 950000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "6acf4e289006e02cbde343a9825d4324530fff9350acf1c19a9ba9f50b98a1e8",
+        "edition": "1.0.0"
+      }
+    },
+    {
+      "ref": "TA-IP-046",
+      "title": "SonicFabric",
+      "referenceName": "Harmonia",
+      "edition": "0.2.0a33 with A34 routing candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 656000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 656000,
+      "baselineRecreationEUR": 1821500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1821500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 21,
+        "distinctHeads": 20,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f251c6e14f6a479d8a7b24020dd2cb224a6b4cb3d838a22c58117375fb35cbb1",
+        "edition": "0.2.0a33 with A34 routing candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-047",
+      "title": "Kinetic Logic Reconstructor",
+      "referenceName": "Keira",
+      "edition": "1.8.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 95000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 95000,
+      "baselineRecreationEUR": 600000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 600000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "3415ab78e0af6093861de8a0c34f390593ed6ab4107d50158db7b347599b9afa",
+        "edition": "1.8.0"
+      }
+    },
+    {
+      "ref": "TA-IP-048",
+      "title": "Adaptive Biofeedback Engine",
+      "referenceName": "Serena",
+      "edition": "1.1.0 with 041 campaign intake candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 308500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 308500,
+      "baselineRecreationEUR": 1229000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1229000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 50,
+        "distinctHeads": 41,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "ece108e283b1f73bd6e67beabbeb817b6d0596f604a713d3b990375c3933e6b6",
+        "edition": "1.1.0 with 041 campaign intake candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-049",
+      "title": "Aletheia Intelligence Fabric",
+      "referenceName": "Alina",
+      "edition": "1.4.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 206000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 206000,
+      "baselineRecreationEUR": 977500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 977500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "19b74b843677fe80cec1fbd203c154dbad2454f9a4d57227b15b94f2356ff00f",
+        "edition": "1.4.0"
+      }
+    },
+    {
+      "ref": "TA-IP-050",
+      "title": "TrueLane Ink-Core",
+      "referenceName": "Ines",
+      "edition": "Phase 3B / LSCM parameterization research",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 182500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 182500,
+      "baselineRecreationEUR": 730000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 730000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 14,
+        "distinctHeads": 14,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "22caa01d7cf8b34b5dde1786302ab70f334433e7865036e9ec5d0f3606218a4a",
+        "edition": "Phase 3B / LSCM parameterization research"
+      }
+    },
+    {
+      "ref": "TA-IP-051",
+      "title": "Visionair Research Engine",
+      "referenceName": "Vivian",
+      "edition": "0.12.0 / frozen external-baseline and SVDB inference protocol",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 260000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 260000,
+      "baselineRecreationEUR": 1200500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1200500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "55c359fa6da3e4cdaa9c575e77d8d6a60e0199087cc13351af1cac6819818d04",
+        "edition": "0.12.0 / frozen external-baseline and SVDB inference protocol"
+      }
+    },
+    {
+      "ref": "TA-IP-052",
+      "title": "Vision Evidence Governed Multimodal Perception Framework",
+      "referenceName": "Viola",
+      "edition": "40.0.0 WP5 with 41.0.0 WP6 candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 180500,
+      "askingIncrementEUR": 2500,
+      "currentAskingEUR": 183000,
+      "baselineRecreationEUR": 919000,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 928500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Independent measurement comparison and reporting; Precision controls, test cases and package checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Independent measurement comparison and reporting",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Precision controls, test cases and package checks",
+              "lowEffortHours": 40
+            }
+          ],
+          "assumedHours": 88,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8272,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9512.8,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 919000,
+          "currentRecreationCostEUR": 928500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 15,
+        "distinctHeads": 15,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "d70c9e0aee5c916d0d6a05943c5fb3bfe4a60a1fbed71a007b1b23f7d92f55f6",
+        "edition": "40.0.0 WP5 with 41.0.0 WP6 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-053",
+      "title": "Evidence-Grounded Multi-Expert Reasoning System",
+      "referenceName": "Eleanor",
+      "edition": "2.1.0 / engineering release",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 523500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 523500,
+      "baselineRecreationEUR": 1884000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1884000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 28,
+        "distinctHeads": 28,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "76e9d53ec0b8c290e67b77d1ddecfb3c766d64dc49d83c4b2050d99677b90813",
+        "edition": "2.1.0 / engineering release"
+      }
+    },
+    {
+      "ref": "TA-IP-054",
+      "title": "GoldenNet Signal Intelligence Platform",
+      "referenceName": "Aurelia",
+      "edition": "0.21.0 WP11 with 0.22.0 WP12 candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 452500,
+      "askingIncrementEUR": 2500,
+      "currentAskingEUR": 455000,
+      "baselineRecreationEUR": 1893000,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 1902500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Archive and restore operations; Recovery integrity and regression cases",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Archive and restore operations",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Recovery integrity and regression cases",
+              "lowEffortHours": 40
+            }
+          ],
+          "assumedHours": 88,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8272,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9512.8,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1893000,
+          "currentRecreationCostEUR": 1902500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 22,
+        "distinctHeads": 22,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "e2b684fa485427def6ba77c9f2d48c1a20b54c3a155a5a239cfe693278a027bc",
+        "edition": "0.21.0 WP11 with 0.22.0 WP12 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-055",
+      "title": "Autonomous Documentary Engine",
+      "referenceName": "Clara",
+      "edition": "0.9.21",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 631000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 631000,
+      "baselineRecreationEUR": 2520500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 2520500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 34,
+        "distinctHeads": 34,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "4a2beaea4ae5c82cf09c7fb33e1030f5eabcfdffd232c2060b3a52b2418faa35",
+        "edition": "0.9.21"
+      }
+    },
+    {
+      "ref": "TA-IP-056",
+      "title": "Multimodal Evidence Adaptive Systems Platform",
+      "referenceName": "Lena",
+      "edition": "0.7.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 126500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 126500,
+      "baselineRecreationEUR": 688500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 688500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "3c4d54e5bc443f878e2254899c1f6fa61d065b84b53ee1504855d66d9ee54c6a",
+        "edition": "0.7.0"
+      }
+    },
+    {
+      "ref": "TA-IP-057",
+      "title": "FusionLunar Energy Systems Engineering Platform",
+      "referenceName": "Luna",
+      "edition": "0.46.0 with 0.47.0 development candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 360000,
+      "askingIncrementEUR": 12000,
+      "currentAskingEUR": 372000,
+      "baselineRecreationEUR": 2900000,
+      "recreationIncrementEUR": 40500,
+      "currentRecreationEUR": 2940500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Reference inputs and consistency checks; Long-duration studies and tracking comparisons; Campaign restart, equivalence and regression tools",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Reference inputs and consistency checks",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Long-duration studies and tracking comparisons",
+              "lowEffortHours": 144
+            },
+            {
+              "scope": "Campaign restart, equivalence and regression tools",
+              "lowEffortHours": 112
+            }
+          ],
+          "assumedHours": 376,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 35344,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 40645.6,
+          "adoptedRecreationIncrementEUR": 40500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 2900000,
+          "currentRecreationCostEUR": 2940500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 19,
+        "distinctHeads": 17,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "150d6125527018c45eb7119bf5aac1237d77afd4f5cf55df294ddd7235189a0b",
+        "edition": "0.46.0 with 0.47.0 development candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-058",
+      "title": "Temporal Physics & Causality Research Platform",
+      "referenceName": "Eleni",
+      "edition": "0.17.0 / PTCG-1N",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 50500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 50500,
+      "baselineRecreationEUR": 1053000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1053000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 20,
+        "distinctHeads": 20,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "839cb28557ee8173daa109208e73034357014520766470b58cac5ecca7f333d0",
+        "edition": "0.17.0 / PTCG-1N"
+      }
+    },
+    {
+      "ref": "TA-IP-059",
+      "title": "Industrial Predictive Maintenance & RUL Platform",
+      "referenceName": "Rhea",
+      "edition": "0.2.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 360000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 360000,
+      "baselineRecreationEUR": 1000000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1000000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "7542c53cf7cedfec90dcc04763a1f25db6962dd61fbbc48b68466fabea41a275",
+        "edition": "0.2.0"
+      }
+    },
+    {
+      "ref": "TA-IP-060",
+      "title": "Adaptive Audio Production System",
+      "referenceName": "Melody",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 95000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 95000,
+      "baselineRecreationEUR": 600000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 600000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "609a54f0fcd65d3a0dbd69bbd3ccfaf07fee25176782ed0480c1f6355a0125d8",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-061",
+      "title": "Causal State Field Engine",
+      "referenceName": "Maya",
+      "edition": "0.8.0 retained scope / 0.9.0 key-lifecycle candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 115000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 115000,
+      "baselineRecreationEUR": 625000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 625000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 11,
+        "distinctHeads": 11,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b1d267ccf0451177b33f19af5ebffd2c7c35437d68257f29a367c3ca6b878699",
+        "edition": "0.8.0 retained scope / 0.9.0 key-lifecycle candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-062",
+      "title": "Evidence-Governed Analytical Reasoning Platform",
+      "referenceName": "Thea",
+      "edition": "0.5.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 165000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 165000,
+      "baselineRecreationEUR": 500000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 500000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "9e5449b7e66556e8181ea00f6668934f8cf1bf6ed15907fe45ed6bba32eaca42",
+        "edition": "0.5.0"
+      }
+    },
+    {
+      "ref": "TA-IP-063",
+      "title": "Software Asset Provenance & Qualification Platform",
+      "referenceName": "Beatrice",
+      "edition": "0.4.0 retained scope / 0.5.0 release-assurance candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 240000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 240000,
+      "baselineRecreationEUR": 850000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 850000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "fcd16c8430e8df7a44794b4307b61b1344cd11e2e59602bd68908ecdf3fc6323",
+        "edition": "0.4.0 retained scope / 0.5.0 release-assurance candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-064",
+      "title": "Adaptive General Reasoning Research Platform",
+      "referenceName": "Athena",
+      "edition": "1.57.0 with 1.58.0 R4B1 review candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 95500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 95500,
+      "baselineRecreationEUR": 1353500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1353500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 9,
+        "distinctHeads": 9,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "dae23c72fac703f679a7a512d7a4389bcab03f74da618dd055ddce601d84170b",
+        "edition": "1.57.0 with 1.58.0 R4B1 review candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-065",
+      "title": "TraceLine — Evidence-Governed Investigation Framework",
+      "referenceName": "Clio",
+      "edition": "0.6.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 295000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 295000,
+      "baselineRecreationEUR": 1195000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1195000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "f05f7e6544bf092ad00dfc54ac8cbc50181d1a244bd4d8bfa324831c6826959d",
+        "edition": "0.6.0"
+      }
+    },
+    {
+      "ref": "TA-IP-066",
+      "title": "Organismal State Dynamics Research Platform",
+      "referenceName": "Daphne",
+      "edition": "0.7.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 120000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 120000,
+      "baselineRecreationEUR": 900000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 900000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "673d411d3d43404e007e19cbbb9550be3ac1678aa85eb557a105eb7ecec0291c",
+        "edition": "0.7.0"
+      }
+    },
+    {
+      "ref": "TA-IP-067",
+      "title": "Chimera Spectral Perception System",
+      "referenceName": "Selene",
+      "edition": "0.15.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 125000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 125000,
+      "baselineRecreationEUR": 1200000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1200000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "72c8d37b360963dcd563f709cbf45aeb63d0b10aa331cfecae9151fa537edfbb",
+        "edition": "0.15.0"
+      }
+    },
+    {
+      "ref": "TA-IP-068",
+      "title": "Generative Media Production Platform",
+      "referenceName": "Nova",
+      "edition": "0.5.1",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 162000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 162000,
+      "baselineRecreationEUR": 910000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 910000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b0276c71ac4959023aed5521233d673bb680594d7c55b1ee5e9c313e9b242c64",
+        "edition": "0.5.1"
+      }
+    },
+    {
+      "ref": "TA-IP-069",
+      "title": "Adaptive Audio Synthesis Platform",
+      "referenceName": "Cadence",
+      "edition": "0.14.2",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 425000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 425000,
+      "baselineRecreationEUR": 1800000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1800000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 25,
+        "distinctHeads": 25,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "3de49f9b0263d5efe07ccbb4e5dd510a407f64485808177f1e446633b512dd9e",
+        "edition": "0.14.2"
+      }
+    },
+    {
+      "ref": "TA-IP-070",
+      "title": "Adaptive Cognitive Runtime",
+      "referenceName": "Sophia",
+      "edition": "0.4.6 / BICA 4.6",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 227500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 227500,
+      "baselineRecreationEUR": 860000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 860000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "5ef2c6eccb0357ae76ee2acfb68e110478904806694adc6c4227115e5da569b0",
+        "edition": "0.4.6 / BICA 4.6"
+      }
+    },
+    {
+      "ref": "TA-IP-071",
+      "title": "Content Integrity Assurance Platform",
+      "referenceName": "Verena",
+      "edition": "71.0.0 release candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 407500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 407500,
+      "baselineRecreationEUR": 1627000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1627000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 21,
+        "distinctHeads": 20,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "0c2c2d7341c993ec0e0c30e046cf4f308bb3f88ec1b0ef18ca78b47249b3ca20",
+        "edition": "71.0.0 release candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-072",
+      "title": "Radioastronomy Signal Validation Platform",
+      "referenceName": "Jocelyn",
+      "edition": "7.17.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 275000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 275000,
+      "baselineRecreationEUR": 1300000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1300000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "f96348012c1cc10ca67962cb809e0ee36f763abd96f1b30fe7ef64bd7b38b146",
+        "edition": "7.17.0"
+      }
+    },
+    {
+      "ref": "TA-IP-073",
+      "title": "Spatial Wearable Perception Platform",
+      "referenceName": "Skye",
+      "edition": "0.11.1",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 800000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 800000,
+      "baselineRecreationEUR": 3500000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 3500000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "5d22af611a7922324aeaf4e64f868dac95a1a5a1dcd0134ddb96169f1e457be0",
+        "edition": "0.11.1"
+      }
+    },
+    {
+      "ref": "TA-IP-074",
+      "title": "Telluric Actualization Research Platform",
+      "referenceName": "Terra",
+      "edition": "0.23.0.dev0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 55000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 55000,
+      "baselineRecreationEUR": 600000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 600000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "8f4e6841f00ed3e53a3ddaa828b47f248e5f2dbda88574e277e76eb133b03c9f",
+        "edition": "0.23.0.dev0"
+      }
+    },
+    {
+      "ref": "TA-IP-075",
+      "title": "QUBO Structural Analysis and Optimization Platform",
+      "referenceName": "Emmy",
+      "edition": "0.12.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 104500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 104500,
+      "baselineRecreationEUR": 699000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 699000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 22,
+        "distinctHeads": 22,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "37367fad986018894adb1a6da544de536b120bc342d33c95db2c75407f613d6a",
+        "edition": "0.12.0"
+      }
+    },
+    {
+      "ref": "TA-IP-076",
+      "title": "Adaptive Neural Architecture Platform",
+      "referenceName": "Ada",
+      "edition": "0.5.0 with 0.6.0 lifecycle candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 199500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 199500,
+      "baselineRecreationEUR": 1032000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1032000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "285d29560d9b1566646cea5bca0e0b91160607468fa681e0ebbdf40610bdf7ef",
+        "edition": "0.5.0 with 0.6.0 lifecycle candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-077",
+      "title": "Bio-Inspired Neural Dynamics & Active Inference Simulation Platform",
+      "referenceName": "Iona",
+      "edition": "P3t R19 with R20 verification candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 994500,
+      "askingIncrementEUR": 10500,
+      "currentAskingEUR": 1005000,
+      "baselineRecreationEUR": 3542000,
+      "recreationIncrementEUR": 38000,
+      "currentRecreationEUR": 3580000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "R15 clock-rate uncertainty; R16 independent timing checks; R17 paired timing comparisons; R18 recovery decisions; R19 integrity of copied records; Incremental replay and regression checks",
+          "sourceEdition": "MAIN_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "R15 clock-rate uncertainty",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "R16 independent timing checks",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "R17 paired timing comparisons",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "R18 recovery decisions",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "R19 integrity of copied records",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Incremental replay and regression checks",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 296,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 27824,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 31997.6,
+          "adoptedRecreationIncrementEUR": 31500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 3542000,
+          "currentRecreationCostEUR": 3573500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "R20 observation verification and comparison tests",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "R20 observation verification and comparison tests",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 3573500,
+          "currentRecreationCostEUR": 3580000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 88,
+        "distinctHeads": 88,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "55d6073b74c990d1e430d21ab6527ba28f540e483a98ebfc502109f24248bd7d",
+        "edition": "P3t R19 with R20 verification candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-078",
+      "title": "CardioSignal Intelligence Platform",
+      "referenceName": "Cora",
+      "edition": "0.32.0 with 0.32.1 R30 connectivity candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 265000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 265000,
+      "baselineRecreationEUR": 1301000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1301000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 34,
+        "distinctHeads": 34,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "5975e3a6626145f9e08b403fd749388c9e4b9fc86f6b6e367474fbfe247c21e1",
+        "edition": "0.32.0 with 0.32.1 R30 connectivity candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-079",
+      "title": "Secure Actuation Integrity Platform",
+      "referenceName": "Valeria",
+      "edition": "2.18.0 / merged R3 audit hardening",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 441500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 441500,
+      "baselineRecreationEUR": 1806000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1806000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 24,
+        "distinctHeads": 24,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "b1c3f36590a97b6e9deed23a82fd67063b97d386015021922a6e43b96acaa862",
+        "edition": "2.18.0 / merged R3 audit hardening"
+      }
+    },
+    {
+      "ref": "TA-IP-080",
+      "title": "TrueLane Studio: Apex Architect",
+      "referenceName": "Ava",
+      "edition": "2.0.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 306000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 306000,
+      "baselineRecreationEUR": 1221500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1221500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 21,
+        "distinctHeads": 21,
+        "sourceRepositories": 1,
+        "openProposals": 2,
+        "headSetSHA256": "502fd3f9b159ad062a2789d2ce961de134565de13dde2d8746fdaa4a909493b8",
+        "edition": "2.0.0"
+      }
+    },
+    {
+      "ref": "TA-IP-081",
+      "title": "VIORITH Mobile Camera Overlay",
+      "referenceName": "Violet",
+      "edition": "0.7.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 185500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 185500,
+      "baselineRecreationEUR": 875000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 875000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "d15e542daa074f523a6ee616bf44bc32f5320c2061717f8f6fbde7e90ede61ec",
+        "edition": "0.7.0"
+      }
+    },
+    {
+      "ref": "TA-IP-082",
+      "title": "Distributed Compute Fabric",
+      "referenceName": "Ingrid",
+      "edition": "0.11.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 229000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 229000,
+      "baselineRecreationEUR": 1250000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1250000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "707d36e2379adaa386778859081822fe53fbd30ba648ec7df936cd8acfacb80c",
+        "edition": "0.11.0"
+      }
+    },
+    {
+      "ref": "TA-IP-083",
+      "title": "Adaptive Systems Intelligence Platform",
+      "referenceName": "Nadia",
+      "edition": "0.2.0 package with RC1 local runtime",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 201500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 201500,
+      "baselineRecreationEUR": 1158500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1158500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "4631c53e78b05238ddca4c493d9b92e853d700f752c9c40bc5a6e636ff33548c",
+        "edition": "0.2.0 package with RC1 local runtime"
+      }
+    },
+    {
+      "ref": "TA-IP-084",
+      "title": "Interactive Piano Learning Platform",
+      "referenceName": "Allegra",
+      "edition": "1.0.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 700000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 700000,
+      "baselineRecreationEUR": 2700000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 2700000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "f918f5210bde22662b909a235971a9634c5ef08d02c7b36d3da27109668882fd",
+        "edition": "1.0.0"
+      }
+    },
+    {
+      "ref": "TA-IP-085",
+      "title": "Adaptive Audio MIDI Transcription Studio",
+      "referenceName": "Aria",
+      "edition": "0.2.0 with 0.3.0 audio candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 80000,
+      "askingIncrementEUR": 1500,
+      "currentAskingEUR": 81500,
+      "baselineRecreationEUR": 450000,
+      "recreationIncrementEUR": 5000,
+      "currentRecreationEUR": 455000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Waveform review and runtime handling; Validation and failure cases",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Waveform review and runtime handling",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Validation and failure cases",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 48,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 4512,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 5188.8,
+          "adoptedRecreationIncrementEUR": 5000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 450000,
+          "currentRecreationCostEUR": 455000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 5,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "ca821aaa65b6419c6f38a3a77b0939181d34181bd5a4c6e458f70040df70e097",
+        "edition": "0.2.0 with 0.3.0 audio candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-086",
+      "title": "VellumGrid Autonomous Commerce Platform",
+      "referenceName": "Vivienne",
+      "edition": "0.7.6.dev0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 575000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 575000,
+      "baselineRecreationEUR": 2400000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 2400000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "047bf7c0c8054ba9b8c6c20799a614a967a517b6b00ff53414997cc7dfd0b5d4",
+        "edition": "0.7.6.dev0"
+      }
+    },
+    {
+      "ref": "TA-IP-087",
+      "title": "Urban Digital Twin Intelligence & Simulation Platform",
+      "referenceName": "Mila",
+      "edition": "0.1.0 / paired scenario comparison and canonical identity",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 200000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 200000,
+      "baselineRecreationEUR": 1000000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1000000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "c332afd0ba3ee4f13c77c6178108db0af27878fb36407c6feeb842d0a470112c",
+        "edition": "0.1.0 / paired scenario comparison and canonical identity"
+      }
+    },
+    {
+      "ref": "TA-IP-088",
+      "title": "Maastricht Zero-Hour Simulator",
+      "referenceName": "Eva",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 120000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 120000,
+      "baselineRecreationEUR": 650000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 650000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "84608a7631c147debbdce0e38a56a440a0ec7884fdc8cea57140a7a33ef0734c",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-089",
+      "title": "HΛRM LYRA Automotive",
+      "referenceName": "Lydia",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 55000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 55000,
+      "baselineRecreationEUR": 450000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 450000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "1783609a38e58665046fc27140760dd6b9aed24bb0ef682af61d3327ecb1bfb5",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-090",
+      "title": "LYRA-AERO eVTOL",
+      "referenceName": "Lucia",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 50000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 50000,
+      "baselineRecreationEUR": 450000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 450000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "89fc25b98e297b4b9d7755f700a2773e39dbc9659785af8a19d9862707c6b4e2",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-091",
+      "title": "Universal Capability Synthesis Engine (UCSE)",
+      "referenceName": "Ursula",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 150000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 150000,
+      "baselineRecreationEUR": 800000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 800000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 5,
+        "distinctHeads": 5,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "262d818b439cb61b8f0bc20beda2a0b7b2fd3775d4b20aa2e7626a4b6616538d",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-092",
+      "title": "Aurynthiq Autonomous DJ Intelligence Platform",
+      "referenceName": "Isadora",
+      "edition": "0.12.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 46000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 46000,
+      "baselineRecreationEUR": 290000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 290000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "09971c856467197be3a45fac96aa4d1841ecfdaebc7756627e98538b786e0ae8",
+        "edition": "0.12.0"
+      }
+    },
+    {
+      "ref": "TA-IP-093",
+      "title": "Universal Vehicle Configuration Database",
+      "referenceName": "Celine",
+      "edition": "0.5.6.dev0 / merged offline milestones through PR29",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 134000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 134000,
+      "baselineRecreationEUR": 1081000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 1081000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 31,
+        "distinctHeads": 31,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "ff83be5f10f8ba1af928a2640f06672907884ae0ccd71bbea5c7b489aeef07c1",
+        "edition": "0.5.6.dev0 / merged offline milestones through PR29"
+      }
+    },
+    {
+      "ref": "TA-IP-094",
+      "title": "LEARNPIANO",
+      "referenceName": "Elise",
+      "edition": "R22 with V17 R81B-G and R81B-E R1 research",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 249000,
+      "askingIncrementEUR": 3500,
+      "currentAskingEUR": 252500,
+      "baselineRecreationEUR": 1033000,
+      "recreationIncrementEUR": 12000,
+      "currentRecreationEUR": 1045000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "R81B-G generated controls and physical support checks; R81B-E measurement and comparison candidate; Preflight and independent consistency checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "R81B-G generated controls and physical support checks",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "R81B-E measurement and comparison candidate",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Preflight and independent consistency checks",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 112,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 10528,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 12107.2,
+          "adoptedRecreationIncrementEUR": 12000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 1033000,
+          "currentRecreationCostEUR": 1045000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 77,
+        "distinctHeads": 77,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "924521570b887496768f7b4cf8542520079f631457b9b8957f7c555807c21d77",
+        "edition": "R22 with V17 R81B-G and R81B-E R1 research"
+      }
+    },
+    {
+      "ref": "TA-IP-095",
+      "title": "Evidence-Governed Intelligence Platform",
+      "referenceName": "Ivy",
+      "edition": "R7 / package 0.5.0.dev1",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 30000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 30000,
+      "baselineRecreationEUR": 101500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 101500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 19,
+        "distinctHeads": 19,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "b878f1e5aa71c40ae81cbe897cd886d0b8f4b364718b1212106defd641ef2c7f",
+        "edition": "R7 / package 0.5.0.dev1"
+      }
+    },
+    {
+      "ref": "TA-IP-096",
+      "title": "Universal-Systems-Intelligence-Engine",
+      "referenceName": "Vespera",
+      "edition": "0.7.0 Q2-C6 with Q2-C7 handover candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 69500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 69500,
+      "baselineRecreationEUR": 232000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 232000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 46,
+        "distinctHeads": 46,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "401e4fda000f7bf9f5bc2982605b96aa5e56e3629604b1b16fa6b955b99d4008",
+        "edition": "0.7.0 Q2-C6 with Q2-C7 handover candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-097",
+      "title": "Software Asset Engineering Platform",
+      "referenceName": "Octavia",
+      "edition": "0.1.0 with 0.2 control plane candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 88500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 88500,
+      "baselineRecreationEUR": 295000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 295000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "d8a2b02f0ba075bc9aa57116d27895f898be7d85fd017e66b686598665146e08",
+        "edition": "0.1.0 with 0.2 control plane candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-098",
+      "title": "Launch & Cislunar Transportation Engineering Platform",
+      "referenceName": "Astrid",
+      "edition": "0.1.0.dev0 with 0.2 refuelling candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 26500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 26500,
+      "baselineRecreationEUR": 88500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 88500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f65a72c2df9038f99f313f04a6abc9391733d204070b1fe42b4569d2348d989f",
+        "edition": "0.1.0.dev0 with 0.2 refuelling candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-099",
+      "title": "Synthetic Consciousness Engineering Platform",
+      "referenceName": "Elysia",
+      "edition": "v0.4.0.dev0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 60000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 60000,
+      "baselineRecreationEUR": 200000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 200000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 5,
+        "distinctHeads": 5,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "f84b07ea73b9379bb9a676275b77cc321f1bc82fdae1807bae36e4954f007ef2",
+        "edition": "v0.4.0.dev0"
+      }
+    },
+    {
+      "ref": "TA-IP-100",
+      "title": "Universal Video Intelligence Platform",
+      "referenceName": "Ophelia",
+      "edition": "0.9.8 with 0.9.9 integrity candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 42000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 42000,
+      "baselineRecreationEUR": 141500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 141500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f7203856356b0b756d7b274f7a337e39f6ef8442dff11575cc51d7c7487a0db3",
+        "edition": "0.9.8 with 0.9.9 integrity candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-101",
+      "title": "Universal Remote Perception Intelligence Platform",
+      "referenceName": "Pallas",
+      "edition": "0.4.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 40000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 40000,
+      "baselineRecreationEUR": 133500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 133500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "a46b3c340c27020e39f79f7020b23e01de3f53afea5c6b3a3d34d524418d75e2",
+        "edition": "0.4.0"
+      }
+    },
+    {
+      "ref": "TA-IP-102",
+      "title": "Universal Operations Orchestration & Intelligence Platform",
+      "referenceName": "Diana",
+      "edition": "0.4.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 27000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 27000,
+      "baselineRecreationEUR": 90000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 90000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "3c8b34fcb131fb3bc8a69a986a39d788b901e4faf1cd85c2fe6a22a09eeb42f2",
+        "edition": "0.4.0"
+      }
+    },
+    {
+      "ref": "TA-IP-103",
+      "title": "Collective Reality Engine",
+      "referenceName": "Calliope",
+      "edition": "0.4.0a0 G2 R7 with 0.5 G2 R8 candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 39000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 39000,
+      "baselineRecreationEUR": 131500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 131500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 16,
+        "distinctHeads": 16,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "b360abe8a6f6b2c33a3136e032ca2d578f565f726e78d28c122c252f77fa3fca",
+        "edition": "0.4.0a0 G2 R7 with 0.5 G2 R8 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-104",
+      "title": "Mission-to-Execution Engineering Framework",
+      "referenceName": "Hestia",
+      "edition": "0.1.0 with 0.5.0 engineering candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 48500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 48500,
+      "baselineRecreationEUR": 163000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 163000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 4,
+        "headSetSHA256": "0731e28d393a56465bf2db0fbbaf83e56f553a8175e8f393ccc741c5fd21986b",
+        "edition": "0.1.0 with 0.5.0 engineering candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-105",
+      "title": "Manuscript Integrity & Publishing Platform",
+      "referenceName": "Euterpe",
+      "edition": "0.1.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 21000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 21000,
+      "baselineRecreationEUR": 70000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 70000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "71f7f5310ee90bb7ae4f896b4c2b00e4cfb84930275246c7d63b2553c62e0080",
+        "edition": "0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-106",
+      "title": "Universal Property Intelligence Platform",
+      "referenceName": "Vesta",
+      "edition": "0.2.0",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 6000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 6000,
+      "baselineRecreationEUR": 18500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 18500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "2aa79841ef75644a42b7fa36a924b873b0f4b27551a8404d354177eeb4087311",
+        "edition": "0.2.0"
+      }
+    },
+    {
+      "ref": "TA-IP-107",
+      "title": "Visual-Effects-Spatial-Computing-Platform",
+      "referenceName": "Asteria",
+      "edition": "0.4.0 / R3 development alpha",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 8500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 8500,
+      "baselineRecreationEUR": 29000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 29000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b5c6ccd52e978706e6365dff870636d48b7b7158871f0127232e4d6b6ecea5a4",
+        "edition": "0.4.0 / R3 development alpha"
+      }
+    },
+    {
+      "ref": "TA-IP-108",
+      "title": "Narrative Collectibles Platform",
+      "referenceName": "Scheherazade",
+      "edition": "0.8.0 / R7",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 17500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 17500,
+      "baselineRecreationEUR": 57500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 57500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "f66c76b933bafd7b66d21ea48768a82341ba54655bb71271d7a5936433071f69",
+        "edition": "0.8.0 / R7"
+      }
+    },
+    {
+      "ref": "TA-IP-109",
+      "title": "Gossquibble",
+      "referenceName": "Lucinda",
+      "edition": "R5.45 with R5.46 reconciliation candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 51500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 51500,
+      "baselineRecreationEUR": 172000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 172000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 61,
+        "distinctHeads": 61,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "7c9d902459262973d442b1bf887812e048dd4ab8bd50165295e85b98f05aa08c",
+        "edition": "R5.45 with R5.46 reconciliation candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-110",
+      "title": "Reality Substrate Hypothesis Testing Platform",
+      "referenceName": "Urania",
+      "edition": "0.18.0 W2C8-G with W2C8-H candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 34000,
+      "askingIncrementEUR": 11500,
+      "currentAskingEUR": 45500,
+      "baselineRecreationEUR": 114500,
+      "recreationIncrementEUR": 38500,
+      "currentRecreationEUR": 153000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Reference acquisition, lineage and coverage checks beyond W2C7-Q; W2C8 comparison studies and numerical diagnostics; Replay and regression checks",
+          "sourceEdition": "MAIN_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Reference acquisition, lineage and coverage checks beyond W2C7-Q",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "W2C8 comparison studies and numerical diagnostics",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Replay and regression checks",
+              "lowEffortHours": 72
+            }
+          ],
+          "assumedHours": 312,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 29328,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 33727.2,
+          "adoptedRecreationIncrementEUR": 33500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 114500,
+          "currentRecreationCostEUR": 148000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "W2C8-H constraint feasibility study and tests",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "W2C8-H constraint feasibility study and tests",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 48,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 4512,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 5188.8,
+          "adoptedRecreationIncrementEUR": 5000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 148000,
+          "currentRecreationCostEUR": 153000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 131,
+        "distinctHeads": 131,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "06d2a2515ab126429c3eb6f346e0d3ccca944200cee34c4e4245712682ed52f2",
+        "edition": "0.18.0 W2C8-G with W2C8-H candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-111",
+      "title": "Chess Strategic Intelligence Platform",
+      "referenceName": "Caissa",
+      "edition": "1.28.0 / native research scope",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 20000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 20000,
+      "baselineRecreationEUR": 67000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 67000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 46,
+        "distinctHeads": 46,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "30f1618067c5f8b201e013ac8e4a3f533762efee36d5afa08a77357ef4ebf3de",
+        "edition": "1.28.0 / native research scope"
+      }
+    },
+    {
+      "ref": "TA-IP-112",
+      "title": "Fundamental Reality Research Platform",
+      "referenceName": "Astraea",
+      "edition": "0.3.1 / R2A observational-source parser and governance",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 16500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 16500,
+      "baselineRecreationEUR": 53500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 53500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b84ee15c2058ea3a1a03b1527c9f6de028df31ab8135c339c59904e6ee540f9f",
+        "edition": "0.3.1 / R2A observational-source parser and governance"
+      }
+    },
+    {
+      "ref": "TA-IP-113",
+      "title": "Temporal Causality Breakthrough Research Platform",
+      "referenceName": "Clotho",
+      "edition": "0.1.0 / custody v3 and CR-OPEN-22 research review",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 14000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 14000,
+      "baselineRecreationEUR": 45500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 45500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 23,
+        "distinctHeads": 23,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "27a5216c0f04cb83b4bfcf76e15654a195176c35dfb63c9a30ca40ae31860117",
+        "edition": "0.1.0 / custody v3 and CR-OPEN-22 research review"
+      }
+    },
+    {
+      "ref": "TA-IP-114",
+      "title": "Cosmological Structure and Expansion Research Platform",
+      "referenceName": "Caroline",
+      "edition": "Python 0.1.0 / native 0.10.0 / S10 anisotropic reference",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 27000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 27000,
+      "baselineRecreationEUR": 90500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 90500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "ae809bdf5ef873fbc83274fe09d48d73f63b75b501cc1433a45b4b07b1d4b3ef",
+        "edition": "Python 0.1.0 / native 0.10.0 / S10 anisotropic reference"
+      }
+    },
+    {
+      "ref": "TA-IP-115",
+      "title": "Digital Template Commerce Platform",
+      "referenceName": "Estelle",
+      "edition": "0.7.0 accepted / 0.8.0 development",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 10500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 10500,
+      "baselineRecreationEUR": 34500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 34500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "a416f83fbe23b3b269f427fb6fa93742fff8efb1b94b97294e0a03496660f362",
+        "edition": "0.7.0 accepted / 0.8.0 development"
+      }
+    },
+    {
+      "ref": "TA-IP-116",
+      "title": "Closed-Cycle Energy Research & Verification Platform",
+      "referenceName": "Agnes",
+      "edition": "0.2.0a0 / R3A adversarial energy envelopes",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 22500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 22500,
+      "baselineRecreationEUR": 74500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 74500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "c8ca187db2c5ab1696efb5690671bae38014265bd9c97404b96546ce57a4eb37",
+        "edition": "0.2.0a0 / R3A adversarial energy envelopes"
+      }
+    },
+    {
+      "ref": "TA-IP-117",
+      "title": "The Stone Universe Research Framework",
+      "referenceName": "Petronella",
+      "edition": "R2l with R2m covariance candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 33500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 33500,
+      "baselineRecreationEUR": 113500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 113500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 32,
+        "distinctHeads": 32,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "14ee50e3d503540d782acfbf4d228f438e0c730e391869508817ff44c922fe61",
+        "edition": "R2l with R2m covariance candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-118",
+      "title": "Universal Independent Reasoning Framework",
+      "referenceName": "Diotima",
+      "edition": "0.8.0 / R8",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 15500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 15500,
+      "baselineRecreationEUR": 53000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 53000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 18,
+        "distinctHeads": 18,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "d99bc6c3f009f7ac908fb642c4e534a10d5b8801172b3ce47c9cf0c0be299b22",
+        "edition": "0.8.0 / R8"
+      }
+    },
+    {
+      "ref": "TA-IP-119",
+      "title": "Foundational Existence Research Framework",
+      "referenceName": "Simone",
+      "edition": "R8C / finite semantics and evidence-integrity contracts",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 18000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 18000,
+      "baselineRecreationEUR": 61500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 61500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 20,
+        "distinctHeads": 20,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "43182fcd388240ab795e13add69dbefdfdf1aca71b627b69328a0a0b4fb795d6",
+        "edition": "R8C / finite semantics and evidence-integrity contracts"
+      }
+    },
+    {
+      "ref": "TA-IP-120",
+      "title": "Intelligent Media Acquisition & Production Engine",
+      "referenceName": "Lotte",
+      "edition": "0.1.0 R0 with R1 image processing candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 86500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 86500,
+      "baselineRecreationEUR": 289500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 289500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "1a6daff4878bc0848d286fc97bb45e194cc1a1f2f510be57e1e1818779bff24d",
+        "edition": "0.1.0 R0 with R1 image processing candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-121",
+      "title": "Higher-Dimensional Geometry Visualization Platform",
+      "referenceName": "Maryam",
+      "edition": "P4 R3",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 18000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 18000,
+      "baselineRecreationEUR": 60500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 60500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 29,
+        "distinctHeads": 29,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "e9b7e127d84ff6a4c75bedff74fee8addb2b9671a1d982157919bf52f2276349",
+        "edition": "P4 R3"
+      }
+    },
+    {
+      "ref": "TA-IP-122",
+      "title": "Fractal Physics Discovery Platform",
+      "referenceName": "Lise",
+      "edition": "0.2.6 package / R3N research engineering",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 20000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 20000,
+      "baselineRecreationEUR": 68500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 68500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 44,
+        "distinctHeads": 44,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "6fac8bb08ab05ad6369f895a315931170c565fc4c2d8443c85b385aeaa1e8bd8",
+        "edition": "0.2.6 package / R3N research engineering"
+      }
+    },
+    {
+      "ref": "TA-IP-123",
+      "title": "Fundamental Dark Sector Research Platform",
+      "referenceName": "Cecilia",
+      "edition": "R3B2D3C with R3B2D3D0 comparison candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 22000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 22000,
+      "baselineRecreationEUR": 75000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 75000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 24,
+        "distinctHeads": 24,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "5f4cd201f07226ceff7d764c8e2b0784ce136912eb737c3579ced58bac8689f0",
+        "edition": "R3B2D3C with R3B2D3D0 comparison candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-124",
+      "title": "Universal Digital Cloning Platform",
+      "referenceName": "Cressida",
+      "edition": "R2 WP2 with WP3 source qualification candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 17000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 17000,
+      "baselineRecreationEUR": 57500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 57500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f71ddae6b62daa6ef95b6aeba258b1aafbd46d99c995889df08234f491d90ce0",
+        "edition": "R2 WP2 with WP3 source qualification candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-125",
+      "title": "Universal Cognitive Intelligence Architecture",
+      "referenceName": "Honoria",
+      "edition": "R2 WP5B R1 with WP5B R2 candidate",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 10000,
+      "askingIncrementEUR": 1500,
+      "currentAskingEUR": 11500,
+      "baselineRecreationEUR": 34500,
+      "recreationIncrementEUR": 6500,
+      "currentRecreationEUR": 41000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Edition comparison rules and evidence records; Ambiguity and negative test cases",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Edition comparison rules and evidence records",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Ambiguity and negative test cases",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 34500,
+          "currentRecreationCostEUR": 41000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 15,
+        "distinctHeads": 15,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "312f7770675d6d81bef2f267e5d6ccd418408894bc043726d384cd0c198de2e8",
+        "edition": "R2 WP5B R1 with WP5B R2 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-126",
+      "title": "Autonomous Financial Value Creation Platform",
+      "referenceName": "Aveline",
+      "edition": "Genesis research through A18",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 7500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 7500,
+      "baselineRecreationEUR": 25500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 25500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 16,
+        "distinctHeads": 16,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "fc1b55205e4db0d6d52f84552bfc5460d0c35e80d04ba34f0e3948c40ef645a1",
+        "edition": "Genesis research through A18"
+      }
+    },
+    {
+      "ref": "TA-IP-127",
+      "title": "Three Card Poker Decision Platform",
+      "referenceName": "Sabina",
+      "edition": "6.4.0 P2A with P2B interface candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 27000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 27000,
+      "baselineRecreationEUR": 92500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 92500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "0169f68bd87310886e16a46f37c867e4463cc396991a1f29ddadcc6a5497c9af",
+        "edition": "6.4.0 P2A with P2B interface candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-128",
+      "title": "Art Direction & Visual Design Research Framework",
+      "referenceName": "Leonora",
+      "edition": "R5 S4 WP1 and house style v1.0.0, with R0A restoration records",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 8500,
+      "currentAskingEUR": 8500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 28500,
+      "currentRecreationEUR": 28500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Design language and original visual studies; Digital reference tooling and browser checks; Print preflight and reference targets; Distinct restoration inventory and reconciliation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Design language and original visual studies",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Digital reference tooling and browser checks",
+              "lowEffortHours": 104
+            },
+            {
+              "scope": "Print preflight and reference targets",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Distinct restoration inventory and reconciliation",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 264,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 24816,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 28538.4,
+          "adoptedRecreationIncrementEUR": 28500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 28500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 23,
+        "distinctHeads": 23,
+        "sourceRepositories": 2,
+        "openProposals": 0,
+        "headSetSHA256": "ecff1c7a356feeffe96d19f33cf04c881e1abb8e3a4f4d7e6b7d24068732a778",
+        "edition": "R5 S4 WP1 and house style v1.0.0, with R0A restoration records"
+      }
+    },
+    {
+      "ref": "TA-IP-129",
+      "title": "Universal Engineering & Governance Engine",
+      "referenceName": "Althea",
+      "edition": "P0 specification candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 5000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 17000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "645c9f0c5ce2a83ee95b8b6b89f19dfc6c451562479fb0a99c82aa920df99fa8",
+        "edition": "P0 specification candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-130",
+      "title": "Universal Computational Discovery Platform",
+      "referenceName": "Cassia",
+      "edition": "P3-WP4 R7 bounded synthesis acceptance",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 38500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 38500,
+      "baselineRecreationEUR": 129500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 129500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 25,
+        "distinctHeads": 25,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "5a5d7050ffce34d5cfd21bad1a18853f4dae61e2dc4c634ffc3ef2339b1b12ea",
+        "edition": "P3-WP4 R7 bounded synthesis acceptance"
+      }
+    },
+    {
+      "ref": "TA-IP-131",
+      "title": "Universal API Aggregation & Integration Platform",
+      "referenceName": "Dahlia",
+      "edition": "R0 accepted; R1 offline core candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 5000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 17000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "e314504c86aa3080617b1f08bf0819d9ecbf58673d6300cad379e4e9d6dec9fa",
+        "edition": "R0 accepted; R1 offline core candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-132",
+      "title": "VESPER — The Gilded Archive",
+      "referenceName": "Isolde",
+      "edition": "WP11C1 / 2D campaign design qualification",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 42500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 42500,
+      "baselineRecreationEUR": 142500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 142500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 90,
+        "distinctHeads": 90,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "7d990742b571da2e556d3c5635dbd2bc6f785dc3ebc087b7f3f988f23022fe91",
+        "edition": "WP11C1 / 2D campaign design qualification"
+      }
+    },
+    {
+      "ref": "TA-IP-133",
+      "title": "The Dark Is Spoken For",
+      "referenceName": "Melisande",
+      "edition": "D2-06c accepted scoped vertical slice",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 32000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 32000,
+      "baselineRecreationEUR": 108000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 108000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 49,
+        "distinctHeads": 49,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "8e1935ec7b7c3181154ea8bc80ac47ae763dab78095a425eaa8235a0abbad666",
+        "edition": "D2-06c accepted scoped vertical slice"
+      }
+    },
+    {
+      "ref": "TA-IP-134",
+      "title": "Universal Product Realization & Commercialization Platform",
+      "referenceName": "Lavinia",
+      "edition": "P0/P1 v0.1.0 written candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 3000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 10500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 10500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "e03d4435ecb15e5402ebb08b7b30cd30db9510a860f5fee63a04ab16bcf504b4",
+        "edition": "P0/P1 v0.1.0 written candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-135",
+      "title": "Sovereign Cyber Intelligence & Systems Architecture",
+      "referenceName": "Anthea",
+      "edition": "1.0.0 RC8, P11 WP3",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 20500,
+      "askingIncrementEUR": 7000,
+      "currentAskingEUR": 27500,
+      "baselineRecreationEUR": 69000,
+      "recreationIncrementEUR": 24000,
+      "currentRecreationEUR": 93000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "P10 WP4 and WP5 evidence views and handover; P11 WP1 through WP3 offline source comparison; Native comparison and packaging checks",
+          "sourceEdition": "MAIN_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "P10 WP4 and WP5 evidence views and handover",
+              "lowEffortHours": 72
+            },
+            {
+              "scope": "P11 WP1 through WP3 offline source comparison",
+              "lowEffortHours": 96
+            },
+            {
+              "scope": "Native comparison and packaging checks",
+              "lowEffortHours": 56
+            }
+          ],
+          "assumedHours": 224,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 21056,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 24214.4,
+          "adoptedRecreationIncrementEUR": 24000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 69000,
+          "currentRecreationCostEUR": 93000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 25,
+        "distinctHeads": 25,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "94708dfec34e693ea64a0145153aa13e8ea5c0a92f31da7a7eff0ed974f57057",
+        "edition": "1.0.0 RC8, P11 WP3"
+      }
+    },
+    {
+      "ref": "TA-IP-136",
+      "title": "Architectural Furniture & Spatial Design Framework",
+      "referenceName": "Cordelia",
+      "edition": "Physical design research and concept definition",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 5000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 17000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 15,
+        "distinctHeads": 15,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "e42685ce505131ab3d16a6c951eef77868b3c92f69462902a92ed1b6c79dc3a7",
+        "edition": "Physical design research and concept definition"
+      }
+    },
+    {
+      "ref": "TA-IP-137",
+      "title": "Strategic Software IP Acquisition Portfolio",
+      "referenceName": "Cassandra",
+      "edition": "Portfolio records with audit engine 0.1.0",
+      "decision": "BASELINE_PLUS_SCOPED_WORK",
+      "baselineAskingEUR": 3500,
+      "askingIncrementEUR": 2500,
+      "currentAskingEUR": 6000,
+      "baselineRecreationEUR": 12500,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 22000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Static inventory and record comparison; Local test fixtures and repeatable review reports",
+          "sourceEdition": "MAIN_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Static inventory and record comparison",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Local test fixtures and repeatable review reports",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 88,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8272,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9512.8,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 12500,
+          "currentRecreationCostEUR": 22000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 21,
+        "distinctHeads": 21,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "c3d565e1c391fd730a12fc66ac490ddb238446c0546f9acf3a03edfef6414b09",
+        "edition": "Portfolio records with audit engine 0.1.0"
+      }
+    },
+    {
+      "ref": "TA-IP-138",
+      "title": "Commercial Intelligence & Revenue Architecture Platform",
+      "referenceName": "Seraphina",
+      "edition": "P0 accepted; P1 asset-registry candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 4500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 4500,
+      "baselineRecreationEUR": 16500,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 16500,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "984aabfb169c1917a6dc795dc70d35eab90b02ebf924d19748327f207bc2a627",
+        "edition": "P0 accepted; P1 asset-registry candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-139",
+      "title": "Repo Orbit",
+      "referenceName": "Ariadna",
+      "edition": "R9/R10 bounded native baseline; remediation candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 21000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 21000,
+      "baselineRecreationEUR": 72000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 72000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f927c34314f1e79e3569f114aa738b3d8e31d87652705eebbd0e165107044d32",
+        "edition": "R9/R10 bounded native baseline; remediation candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-140",
+      "title": "The Bell That Owes",
+      "referenceName": "Bellona",
+      "edition": "D09 qualified; D10 lighting candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 22500,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 22500,
+      "baselineRecreationEUR": 76000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 76000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 27,
+        "distinctHeads": 27,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "2fb2fe80fa1bb7998760f0a1d30b38ce51e00cb9d08d78d2b4b79af040a1eb0d",
+        "edition": "D09 qualified; D10 lighting candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-141",
+      "title": "Universal Embodied Artificial Intelligence Platform",
+      "referenceName": "Galatea",
+      "edition": "R0 foundation documentation candidate",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 3000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 10000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 10000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "f4b41f4cfc79ff314c593c3c43048d95425d9cbb4aacefd70ca20c45dcd26b73",
+        "edition": "R0 foundation documentation candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-142",
+      "title": "The Architect — Game Department",
+      "referenceName": "Calista",
+      "edition": "Studio organisation and independent catalogue documentation",
+      "decision": "BASELINE_RETAINED",
+      "baselineAskingEUR": 3000,
+      "askingIncrementEUR": 0,
+      "currentAskingEUR": 3000,
+      "baselineRecreationEUR": 10000,
+      "recreationIncrementEUR": 0,
+      "currentRecreationEUR": 10000,
+      "additionalWork": [],
+      "acceptance": "NO_NEW_ACCEPTANCE_CLAIM",
+      "coverage": {
+        "branchCount": 10,
+        "distinctHeads": 10,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "7ca4157f0e442a9799ad35977b0968ed65a6b7b65b7700a13a493a95cf8a7e9d",
+        "edition": "Studio organisation and independent catalogue documentation"
+      }
+    },
+    {
+      "ref": "TA-IP-143",
+      "title": "Universal Narrative Audio Production Platform",
+      "referenceName": "Cecily",
+      "edition": "IAPE 0.2 WP8-A with WP8-B and UNAPP A1 R1 candidates",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 8000,
+      "currentAskingEUR": 8000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 28500,
+      "currentRecreationEUR": 28500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-10",
+          "scope": "Existing interview narration, timing and audio checks",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261210",
+          "workPackages": [
+            {
+              "scope": "Existing interview narration, timing and audio checks",
+              "lowEffortHours": 180
+            }
+          ],
+          "assumedHours": 180,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 16920,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 19458,
+          "adoptedRecreationIncrementEUR": 19000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 19000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "WP8-B interview scope and production checks; A1 R1 structured manuscript intake and casting checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "WP8-B interview scope and production checks",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "A1 R1 structured manuscript intake and casting checks",
+              "lowEffortHours": 56
+            }
+          ],
+          "assumedHours": 88,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8272,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9512.8,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 19000,
+          "currentRecreationCostEUR": 28500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 10,
+        "distinctHeads": 10,
+        "sourceRepositories": 1,
+        "openProposals": 2,
+        "headSetSHA256": "be4fdce0b82d3e1833739d9ad3577b05654de4b98e5277e09d33c0f685c0f1c0",
+        "edition": "IAPE 0.2 WP8-A with WP8-B and UNAPP A1 R1 candidates"
+      }
+    },
+    {
+      "ref": "TA-IP-144",
+      "title": "Universal Personal Resonance Intelligence Platform",
+      "referenceName": "Amara",
+      "edition": "0.1.0 P0/P1 candidate with design revision 1.1",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 2500,
+      "currentAskingEUR": 2500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 9500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Profile and catalogue contracts; Ranking and explanation software; Synthetic examples and regression checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Profile and catalogue contracts",
+              "lowEffortHours": 28
+            },
+            {
+              "scope": "Ranking and explanation software",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Synthetic examples and regression checks",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 92,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8648,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9945.2,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 9500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 2,
+        "headSetSHA256": "e493ac909eab76c3c96d1283fe36da65e732c105ece06fb634e24875f0cbaa60",
+        "edition": "0.1.0 P0/P1 candidate with design revision 1.1"
+      }
+    },
+    {
+      "ref": "TA-IP-145",
+      "title": "Universal Acoustic Intelligence & Signal Interpretation Platform",
+      "referenceName": "Eulalia",
+      "edition": "P0 signal reference candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 2000,
+      "currentAskingEUR": 2000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 7500,
+      "currentRecreationEUR": 7500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Acoustic application specifications and signal contracts; Sample checks and reference spectrum; Test cases and programme checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Acoustic application specifications and signal contracts",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Sample checks and reference spectrum",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Test cases and programme checks",
+              "lowEffortHours": 16
+            }
+          ],
+          "assumedHours": 72,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6768,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 7783.2,
+          "adoptedRecreationIncrementEUR": 7500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 7500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 2,
+        "distinctHeads": 2,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "90fa81437a51d88d34f18ff5ab3d5fc0fa061d25d28db34c5a770162cec674e7",
+        "edition": "P0 signal reference candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-146",
+      "title": "Universal AI Incident, Evidence & Damage Assessment Platform",
+      "referenceName": "Irene",
+      "edition": "P0/P1 specification with response analysis candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 4000,
+      "currentAskingEUR": 4000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 15000,
+      "currentRecreationEUR": 15000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-10",
+          "scope": "Incident records, evidence specifications and integrity checks",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261210",
+          "workPackages": [
+            {
+              "scope": "Incident records, evidence specifications and integrity checks",
+              "lowEffortHours": 84
+            }
+          ],
+          "assumedHours": 84,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 7896,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9080.4,
+          "adoptedRecreationIncrementEUR": 9000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 9000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Timing comparisons and case chronology; Response reporting and synthetic controls",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Timing comparisons and case chronology",
+              "lowEffortHours": 24
+            },
+            {
+              "scope": "Response reporting and synthetic controls",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 56,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 5264,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6053.6,
+          "adoptedRecreationIncrementEUR": 6000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 9000,
+          "currentRecreationCostEUR": 15000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 4,
+        "distinctHeads": 4,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "434983eab8292d77be3514dfe4c085de342ee613a26a1804787da4dae5cd5529",
+        "edition": "P0/P1 specification with response analysis candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-147",
+      "title": "AI-Augmented Individual Research & Development Platform",
+      "referenceName": "Eudora",
+      "edition": "P00 foundation v0.3 candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 2000,
+      "currentAskingEUR": 2000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 9500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-10",
+          "scope": "Research framework and programme specifications",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261210",
+          "workPackages": [
+            {
+              "scope": "Research framework and programme specifications",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 6500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "New record contracts and objective traceability",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "New record contracts and objective traceability",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 32,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 3008,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 3459.2,
+          "adoptedRecreationIncrementEUR": 3000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 6500,
+          "currentRecreationCostEUR": 9500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 3,
+        "distinctHeads": 3,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "3b3f7df715d5a2784d0acc6a277418542e4a42bc4ec273e88df0eb9dae3e0611",
+        "edition": "P00 foundation v0.3 candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-148",
+      "title": "Universal Institutional Integrity & Power Analysis Framework",
+      "referenceName": "Eunomia",
+      "edition": "0.1.0 P4 RC04 with P5 consistency candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 8000,
+      "currentAskingEUR": 8000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 28000,
+      "currentRecreationEUR": 28000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Case definitions and controlled scenarios; Relationship modelling and comparative review; Traceability, reproducibility and checks",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Case definitions and controlled scenarios",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Relationship modelling and comparative review",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Traceability, reproducibility and checks",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 216,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 20304,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 23349.6,
+          "adoptedRecreationIncrementEUR": 23000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 23000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "P5 consistency checks and regression cases",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "P5 consistency checks and regression cases",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 48,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 4512,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 5188.8,
+          "adoptedRecreationIncrementEUR": 5000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 23000,
+          "currentRecreationCostEUR": 28000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "edd17c61d726a998cd3225780c517a3932a2c634e1cbf719b792898293bc147d",
+        "edition": "0.1.0 P4 RC04 with P5 consistency candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-149",
+      "title": "Cinematic Audiobook Production System",
+      "referenceName": "Erato",
+      "edition": "E05H R5 engineering and recovery edition",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 16500,
+      "currentAskingEUR": 16500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 55000,
+      "currentRecreationEUR": 55000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Production contracts and sequence assembly; Audio preparation and picture synchronisation; Delivery controls, recovery and replay; Regression checks and operator documentation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Production contracts and sequence assembly",
+              "lowEffortHours": 144
+            },
+            {
+              "scope": "Audio preparation and picture synchronisation",
+              "lowEffortHours": 152
+            },
+            {
+              "scope": "Delivery controls, recovery and replay",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Regression checks and operator documentation",
+              "lowEffortHours": 104
+            }
+          ],
+          "assumedHours": 512,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 48128,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 55347.2,
+          "adoptedRecreationIncrementEUR": 55000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 55000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 18,
+        "distinctHeads": 18,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "b42e17fffb93cd868056ae36df0cd22789d7c7260613d197ec2ffa6d1b86a3b7",
+        "edition": "E05H R5 engineering and recovery edition"
+      }
+    },
+    {
+      "ref": "TA-IP-150",
+      "title": "SHE·ERA MAGAZINE",
+      "referenceName": "Héloïse",
+      "edition": "AB-02 R3 with AB-03 R2 production review candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 14500,
+      "currentAskingEUR": 14500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 50000,
+      "currentRecreationEUR": 50000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Editorial and design specifications; Preview assembly and media checks; Asset register and production briefs; Review fixtures and correction records",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Editorial and design specifications",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Preview assembly and media checks",
+              "lowEffortHours": 104
+            },
+            {
+              "scope": "Asset register and production briefs",
+              "lowEffortHours": 112
+            },
+            {
+              "scope": "Review fixtures and correction records",
+              "lowEffortHours": 72
+            }
+          ],
+          "assumedHours": 408,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 38352,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 44104.8,
+          "adoptedRecreationIncrementEUR": 44000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 44000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "AB-03 brief suitability checks and counterexamples",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "AB-03 brief suitability checks and counterexamples",
+              "lowEffortHours": 56
+            }
+          ],
+          "assumedHours": 56,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 5264,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6053.6,
+          "adoptedRecreationIncrementEUR": 6000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 44000,
+          "currentRecreationCostEUR": 50000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 48,
+        "distinctHeads": 46,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "ed08264fbf2771e49ec86f4cd15103d62387b8743208cb90663deedf7995c17c",
+        "edition": "AB-02 R3 with AB-03 R2 production review candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-151",
+      "title": "Universal Cinematic Intelligence & Production Platform",
+      "referenceName": "Aletheia",
+      "edition": "P3 R6 documentary engineering baseline",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 13500,
+      "currentAskingEUR": 13500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 46500,
+      "currentRecreationEUR": 46500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Case and source records; Sequence and timing tools; Media checks and controlled execution; Regression and reproducibility tooling",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Case and source records",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Sequence and timing tools",
+              "lowEffortHours": 120
+            },
+            {
+              "scope": "Media checks and controlled execution",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Regression and reproducibility tooling",
+              "lowEffortHours": 96
+            }
+          ],
+          "assumedHours": 432,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 40608,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 46699.2,
+          "adoptedRecreationIncrementEUR": 46500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 46500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 20,
+        "distinctHeads": 20,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "2eafc1a04a506de7dff02d85e52d3577fff673cac9ac597bbfa46d07ff307b8f",
+        "edition": "P3 R6 documentary engineering baseline"
+      }
+    },
+    {
+      "ref": "TA-IP-152",
+      "title": "Universal Research, Innovation & Intellectual Property Intelligence Platform",
+      "referenceName": "Metis",
+      "edition": "P2 R1 with P2 R2 comparative study candidate",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5500,
+      "currentAskingEUR": 5500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 21000,
+      "currentRecreationEUR": 21000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Research record and traceability contracts; Observation and alternative analysis; Finite validation and review controls",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Research record and traceability contracts",
+              "lowEffortHours": 40
+            },
+            {
+              "scope": "Observation and alternative analysis",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Finite validation and review controls",
+              "lowEffortHours": 40
+            }
+          ],
+          "assumedHours": 136,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12784,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 14701.6,
+          "adoptedRecreationIncrementEUR": 14500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 14500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "R2 study records, scoring and comparison tools",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "R2 study records, scoring and comparison tools",
+              "lowEffortHours": 64
+            }
+          ],
+          "assumedHours": 64,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 6016,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 6918.4,
+          "adoptedRecreationIncrementEUR": 6500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 14500,
+          "currentRecreationCostEUR": 21000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 13,
+        "distinctHeads": 13,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "9492bea0e6670dfb4fbb10f298f61e89f6badd2693fc2da1a64eb106f57ac071",
+        "edition": "P2 R1 with P2 R2 comparative study candidate"
+      }
+    },
+    {
+      "ref": "TA-IP-153",
+      "title": "Universal Physical Asset Identity & Transaction Integrity Platform",
+      "referenceName": "Fides",
+      "edition": "0.8.2 reference platform with L-29 repeatability diagnostics",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 16500,
+      "currentAskingEUR": 16500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 56000,
+      "currentRecreationEUR": 56000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Review lifecycle, record integrity and history; Capture and trust controls; Condition and repeatability experiments; Diagnostic replay and validation",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Review lifecycle, record integrity and history",
+              "lowEffortHours": 128
+            },
+            {
+              "scope": "Capture and trust controls",
+              "lowEffortHours": 136
+            },
+            {
+              "scope": "Condition and repeatability experiments",
+              "lowEffortHours": 152
+            },
+            {
+              "scope": "Diagnostic replay and validation",
+              "lowEffortHours": 104
+            }
+          ],
+          "assumedHours": 520,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 48880,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 56212,
+          "adoptedRecreationIncrementEUR": 56000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 56000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 48,
+        "distinctHeads": 48,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "0a876bf1374f221afb53bec217b6db1ab71c2d739cd464c7e15a2d4f29345506",
+        "edition": "0.8.2 reference platform with L-29 repeatability diagnostics"
+      }
+    },
+    {
+      "ref": "TA-IP-154",
+      "title": "THE ARCHITECT — SIGNATURE COLLECTION",
+      "referenceName": "Flora",
+      "edition": "P0 B07 R1 with GOV-04 R1 documentation",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Collection-specific visual and design specifications; Edition briefs and production review criteria; Provenance records and consistency checks",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Collection-specific visual and design specifications",
+              "lowEffortHours": 72
+            },
+            {
+              "scope": "Edition briefs and production review criteria",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Provenance records and consistency checks",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 12,
+        "distinctHeads": 12,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "18ddbb7a267575770eaf5bb0a99c7bb6fe104381074937ff6278c5adc8e51892",
+        "edition": "P0 B07 R1 with GOV-04 R1 documentation"
+      }
+    },
+    {
+      "ref": "TA-IP-155",
+      "title": "Proprietary Jewelry Rendering Engine",
+      "referenceName": "Chryseis",
+      "edition": "P3 B01 R2 v0.1.15 with R3 checkpoint 09",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 18000,
+      "currentAskingEUR": 18000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 62500,
+      "currentRecreationEUR": 62500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Scene, geometry and material handling; Studio lighting and view generation; Reference comparisons and reproducibility tooling",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Scene, geometry and material handling",
+              "lowEffortHours": 152
+            },
+            {
+              "scope": "Studio lighting and view generation",
+              "lowEffortHours": 168
+            },
+            {
+              "scope": "Reference comparisons and reproducibility tooling",
+              "lowEffortHours": 128
+            }
+          ],
+          "assumedHours": 448,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 42112,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 48428.8,
+          "adoptedRecreationIncrementEUR": 48000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 48000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Integrated multi-view lighting studies; R3 numerical checks and replay tooling",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Integrated multi-view lighting studies",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "R3 numerical checks and replay tooling",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 136,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12784,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 14701.6,
+          "adoptedRecreationIncrementEUR": 14500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 48000,
+          "currentRecreationCostEUR": 62500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 22,
+        "distinctHeads": 22,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "1d2f87f71c3011e1d9232806f74132f578344f0b54e5546a42c3a9f8ef39c5f0",
+        "edition": "P3 B01 R2 v0.1.15 with R3 checkpoint 09"
+      }
+    },
+    {
+      "ref": "TA-IP-156",
+      "title": "THE UNSEEN OBSERVER",
+      "referenceName": "Nyx",
+      "edition": "P3 R4 reference with P4 R3 A offline review",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 10500,
+      "currentAskingEUR": 10500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 37500,
+      "currentRecreationEUR": 37500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Original setting and visual reference specifications; Composition and asset review tools; Reference checks and evidence packages",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Original setting and visual reference specifications",
+              "lowEffortHours": 88
+            },
+            {
+              "scope": "Composition and asset review tools",
+              "lowEffortHours": 80
+            },
+            {
+              "scope": "Reference checks and evidence packages",
+              "lowEffortHours": 48
+            }
+          ],
+          "assumedHours": 216,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 20304,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 23349.6,
+          "adoptedRecreationIncrementEUR": 23000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 23000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        },
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Scene intake and sequence review tools; Voice timing, caption and offline signal checks",
+          "sourceEdition": "WRITTEN_CANDIDATE_DELTA_20261217",
+          "workPackages": [
+            {
+              "scope": "Scene intake and sequence review tools",
+              "lowEffortHours": 64
+            },
+            {
+              "scope": "Voice timing, caption and offline signal checks",
+              "lowEffortHours": 72
+            }
+          ],
+          "assumedHours": 136,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12784,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 14701.6,
+          "adoptedRecreationIncrementEUR": 14500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 23000,
+          "currentRecreationCostEUR": 37500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "WRITTEN_DEVELOPMENT_ACCEPTANCE_SEPARATE",
+      "coverage": {
+        "branchCount": 11,
+        "distinctHeads": 11,
+        "sourceRepositories": 1,
+        "openProposals": 1,
+        "headSetSHA256": "3ccfce8653898b7af1d91058a2bd074564d47028f3534070b7fd8782943c8b32",
+        "edition": "P3 R4 reference with P4 R3 A offline review"
+      }
+    },
+    {
+      "ref": "TA-IP-157",
+      "title": "Harm Booij Horology",
+      "referenceName": "Eos",
+      "edition": "Foundation R04 with product and technical design records",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 5000,
+      "currentAskingEUR": 5000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 17000,
+      "currentRecreationEUR": 17000,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Watch-specific design research and heritage records; Product briefs and technical specifications; Edition and provenance controls",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Watch-specific design research and heritage records",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Product briefs and technical specifications",
+              "lowEffortHours": 72
+            },
+            {
+              "scope": "Edition and provenance controls",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 160,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 15040,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 17296,
+          "adoptedRecreationIncrementEUR": 17000,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 17000,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 8,
+        "distinctHeads": 8,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "3511992e061501a0bbde0e2e5545683a0c38b2934dc2bcaed96c9d35aac725b1",
+        "edition": "Foundation R04 with product and technical design records"
+      }
+    },
+    {
+      "ref": "TA-IP-158",
+      "title": "Fundamental Principles of Autonomous Timekeeping",
+      "referenceName": "Ananke",
+      "edition": "P00 R01 feasibility study and R02D presentation",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 4000,
+      "currentAskingEUR": 4000,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 14500,
+      "currentRecreationEUR": 14500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Timekeeping definitions and research framework; Observability and energy calculations; Synthetic cases and review tooling",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Timekeeping definitions and research framework",
+              "lowEffortHours": 56
+            },
+            {
+              "scope": "Observability and energy calculations",
+              "lowEffortHours": 48
+            },
+            {
+              "scope": "Synthetic cases and review tooling",
+              "lowEffortHours": 32
+            }
+          ],
+          "assumedHours": 136,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 12784,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 14701.6,
+          "adoptedRecreationIncrementEUR": 14500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 14500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 6,
+        "distinctHeads": 6,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "31e6ced2a6612f8c8447bf318eba8c654247a9bab826a3cb53047eb768b19b4f",
+        "edition": "P00 R01 feasibility study and R02D presentation"
+      }
+    },
+    {
+      "ref": "TA-IP-159",
+      "title": "Universal Mathematical Proof & Counterproof Platform",
+      "referenceName": "Emilie",
+      "edition": "P00 KA R4 and CTX R1 documentary foundation",
+      "decision": "NEW_STANDALONE_SCOPED_WORK",
+      "baselineAskingEUR": 0,
+      "askingIncrementEUR": 2500,
+      "currentAskingEUR": 2500,
+      "baselineRecreationEUR": 0,
+      "recreationIncrementEUR": 9500,
+      "currentRecreationEUR": 9500,
+      "additionalWork": [
+        {
+          "kind": "Scoped implementation reproduction budget",
+          "economicAssessmentAt": "2026-12-17",
+          "scope": "Claim and evidence specifications; Reference review and revision controls; Context reconstruction and handover documents",
+          "sourceEdition": "MAIN_INITIAL_SCOPE_20261217",
+          "workPackages": [
+            {
+              "scope": "Claim and evidence specifications",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Reference review and revision controls",
+              "lowEffortHours": 32
+            },
+            {
+              "scope": "Context reconstruction and handover documents",
+              "lowEffortHours": 24
+            }
+          ],
+          "assumedHours": 88,
+          "hourlyRateEUR": 94,
+          "rawEngineeringCostEUR": 8272,
+          "coordinationToolingAllowance": 0.15,
+          "withAllowanceEUR": 9512.8,
+          "adoptedRecreationIncrementEUR": 9500,
+          "rounding": "DOWN_TO_EUR_500",
+          "previousRecreationCostEUR": 0,
+          "currentRecreationCostEUR": 9500,
+          "boundary": "Equivalent effort to reproduce the identified first-party work. Earlier work, shared material, third-party rights, unbuilt plans and acceptance of a candidate are excluded.",
+          "sellerAskRule": "Apply 30% to the adopted increment and round down to EUR 500."
+        }
+      ],
+      "acceptance": "DOCUMENTARY_SCOPE_REVIEW",
+      "coverage": {
+        "branchCount": 7,
+        "distinctHeads": 7,
+        "sourceRepositories": 1,
+        "openProposals": 0,
+        "headSetSHA256": "24672e46a5770a9bb769e7b027a9439497eaa3aacb38d2b6fc0330b3a3f06d4c",
+        "edition": "P00 KA R4 and CTX R1 documentary foundation"
+      }
+    }
+  ]
+}

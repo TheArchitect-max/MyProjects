@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 Adds portable study archives and strict manifest serialization to the simulation and evidence-qualification workbench; the product and repository name are now Advanced Systems Simulation & Evidence Qualification Platform.
 
-Identified edition: 0.14.0 package / merged 0.15 WP1 portable archives
+Identified edition: 0.15 WP1 with independent replay candidate
 
 Adds portable study archives and strict manifest serialization to the simulation and evidence-qualification workbench; the product and repository name are now Advanced Systems Simulation & Evidence Qualification Platform.
 
@@ -89,6 +89,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 0.15 WP1 with independent replay candidate. Independent replay admission and portable-archive verification controls. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Dynamics, uncertainty and parameter-profile models; Evidence qualification, replay and trust-policy controls; Simulation interfaces, archive portability and analysis reports. Written development: Independent replay admission and portable-archive verification controls. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: The package still identifies 0.14.0; portable-archive WP1 is merged development. Independent replay admission is pending. Simulation output is not physical certification or evidence for speculative dynamics.
@@ -102,7 +104,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/mt2050-experimental-dynamics/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/mt2050-experimental-dynamics/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence

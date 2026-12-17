@@ -2,15 +2,15 @@
 
 TA-IP-054 | Reference name: Aurelia
 
-Assessment date: 2026-12-09
+Assessment date: 2026-12-17
 
 ## Product overview
 
-Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Benchmark source and admission integrity, replay and evidence review; Bounded observation ingestion, journalling and segmented persistence; Transactional local segment orchestration, idempotency and audit.
+Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration.
 
-Identified edition: v0.21.0
+Identified edition: 0.21.0 WP11 with 0.22.0 WP12 candidate
 
-Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
+Previously identified first-party work with the following additions. The WP12 branch adds controlled archive and restore operations, with checks for history, request identity and quotas. Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval.
 
 ## Potential acquirers
 
@@ -29,6 +29,7 @@ Signal intelligence and maintenance research with qualified benchmark admission,
 - Bounded observation ingestion, journalling and segmented persistence
 - Transactional local segment orchestration, idempotency and audit
 - File intake, bounded local intake service and persistent storage-governance improvements
+- The WP12 branch adds controlled archive and restore operations, with checks for history, request identity and quotas.
 
 ## Output types
 
@@ -40,19 +41,19 @@ Signal intelligence and maintenance research with qualified benchmark admission,
 
 - Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
-- No physical storage bound, external dataset admission or field qualification.
+- Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.
-- Evidence and validation: E4 — Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance. No fresh source execution in this website review.
-- Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
-- Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
+- Technical scope · V — Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval.
+- Evidence and validation · E4 — Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance. No fresh source execution in this website review.
+- Rights and component obligations · R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
+- Commercial basis · C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
+- Delivery and handover · T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance. No physical storage bound, external dataset admission or field qualification.
+Offered first-party scope: The specifically agreed first-party software or research work product. Associated first-party product documentation and retained evaluation material. The expressly agreed transferable first-party rights.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: The assessed branch adds Archive and restore operations, Recovery integrity and regression cases. Release acceptance remains separate.
 
 ## Conditions before handover
 
@@ -73,45 +74,45 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 452,500 | 496,302 |
-| Negotiation reference - low | 362,000 | 397,042 |
-| Negotiation reference - high | 569,375 | 624,491 |
-| Recreation cost estimate | 1,893,000 | 2,076,242 |
-| Marketability cost scenario | 2,285,798 | 2,507,063 |
-| Monetisation cost scenario | 2,811,105 | 3,083,220 |
-| Risk-adjusted strategic reference | 2,306,224 | 2,529,466 |
-| Weighted economic reference | 2,299,809 | 2,522,431 |
+| Seller asking reference | 455,000 | 499,044 |
+| Negotiation reference - low | 364,000 | 399,235 |
+| Negotiation reference - high | 572,500 | 627,918 |
+| Recreation cost estimate | 1,902,500 | 2,086,662 |
+| Marketability cost scenario | 2,297,269 | 2,519,645 |
+| Monetisation cost scenario | 2,825,213 | 3,098,694 |
+| Risk-adjusted strategic reference | 2,317,797 | 2,542,160 |
+| Weighted economic reference | 2,311,350 | 2,535,089 |
 
-Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+Prior seller reference EUR 452,500 and reproduction estimate EUR 1,893,000. Distinct work adds EUR 9,500 in estimated reproduction cost and EUR 2,500 to the asking reference. Prior estimates retain their original evidence limits.
 
 Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968 · ECB 2026-11-18. EUR is authoritative. Market value is not established.
 
 ### Baseline and additional-work reconciliation
 
-Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+- Archive and restore operations — 48 assumed hours
+- Recovery integrity and regression cases — 40 assumed hours
 
-- Benchmark integrity and reference replay; External source qualification and benchmark admission; Bounded industrial observation intake; Persistent observation journal; Segmented observation packages and verification; Transactional segment orchestration and idempotent recovery; Integrated regression, concurrency and release qualification — 736 assumed hours; NEW_MAIN_DELTA_20261129
-- File ingestion; Local intake service; Storage governance; Integrated verification — 128 assumed hours; NEW_MAIN_DELTA_20261209
+Branch work · 88 hours × EUR 94 plus 15%, rounded down to EUR 9,500. The 30% asking share rounds down to EUR 2,500.
 
 ## Individual source review
 
-Source-reported WP8 R2 CPU acceptance: scoped CPU step, gate and regression acceptance. Additional work: File intake, bounded local intake service and persistent storage-governance improvements; recorded Colab and native matrix acceptance.
+The WP12 branch adds controlled archive and restore operations, with checks for history, request identity and quotas.
 
-Remaining limits: No physical storage bound, external dataset admission or field qualification.
+Remaining limits: Archive checks cover a bounded storage workflow. They establish no field performance, physical capacity guarantee or external dataset approval.
 
-Price decision: Preserved seller baseline EUR 448,500 and recreation EUR 1,879,500. Distinct new work adds EUR 13,500 recreation and EUR 4,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+Price decision: Prior seller reference EUR 452,500 and reproduction estimate EUR 1,893,000. Distinct work adds EUR 9,500 in estimated reproduction cost and EUR 2,500 to the asking reference. Prior estimates retain their original evidence limits.
 
-Documentary review only; private product tests were not re-executed in this website update.
+Private product tests were not re-executed in this website review.
 
 The seller offers only the expressly agreed first-party rights it owns or controls, to the extent transferable. Third-party materials retain their own terms. Independent title and freedom-to-operate opinions are not established.
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/goldennet-signal-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/goldennet-signal-intelligence-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
-- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html) — WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78) — EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/) — Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
 

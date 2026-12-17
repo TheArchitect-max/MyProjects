@@ -8,7 +8,7 @@ Assessment date: 2026-11-19
 
 A domain-neutral twin software foundation for operational observation and supervised review.
 
-Identified edition: 1.8.0
+Identified edition: 1.8.0 with 1.8.1 control candidate
 
 The v1.8.0 software provides a coordinated single-writer runtime, fencing and idempotency controls, scenario decisions, deterministic multi-source telemetry alignment and replayable provenance. All Physical-system and production qualification are separate. The unmerged v1.8.1 hardening candidate is excluded from the v1.8.0 financial scope.
 
@@ -88,6 +88,8 @@ Previously published asking and recreation references retained. No separately pr
 
 ## Individual source review
 
+Main and branch review · 17 December 2026. 1.8.0 with 1.8.1 control candidate. Finite-input hardening and repository-wide fusion runtime corrections. Written first-party work; release acceptance remains unresolved. The individual price is unchanged.
+
 Reviewed first-party work: Sensor-fusion state, decision and control models; Calibration, pinned-model admission and retry health; Sensor adapters, experiment interfaces and evidence output. Written development: Finite-input hardening and repository-wide fusion runtime corrections. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No production safety, calibrated RUL or live multi-source clock synchronization; no automatic actuation; v1.8.1 remains unmerged.
@@ -101,7 +103,7 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-sensor-fusion-digital-twin-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-sensor-fusion-digital-twin-intelligence-platform/)
 
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
-- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Knab](https://assets-eu-01.kc-usercontent.com/35355cb5-f8a5-0105-c237-9bab7d11ff84/65a2b4ba-dbac-43c5-babe-a249dd79b778/Knab%20Zzp%20Uurtarievenboekje%202026.pdf#page=78): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
 
 ## Product Naming & Commercial Brand Independence
